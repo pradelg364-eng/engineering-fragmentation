@@ -1,0 +1,7 @@
+# never let source extracts into this repo
+*.csv
+*.xlsx
+*.xls
+*.pkl
+*.docx
+*.pptx
