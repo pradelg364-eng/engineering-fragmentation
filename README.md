@@ -23,6 +23,17 @@ count as an interruption. The two measures are unrelated, correlating at
 r = -0.03, so the bubbles move a long way when you flip the axis: the at-risk
 quadrant holds 1 unit on switching and 30 on prioritisation changes.
 
+*Productivity* is hours booked against hours available. Available hours come
+from the Finance productivity workbook, which sets them per cost centre from
+contractual days and hours a day: 1,512 a year at Octeville, 1,680 at Parma,
+Mantova and Verona, 1,736 at Pune, 1,800 at Beijing. Each person's figure is
+scaled by their part-time factor and pro-rated across 217 of the 261 weekdays in
+2026. The line sits at 85%. 223 of the 254 carry a figure; joiners and leavers
+mid-year are excluded. Read it as directional: 53 people book more than their
+available hours, which is overtime or a part-time factor recorded as of today
+rather than averaged, and the denominator is available hours where Finance uses
+hours actually present.
+
 Switching counts project codes touched per
 working day. Bottom to top is the share of hours on product and technology
 development. Colour is the quadrant: *Protected* does deep work without
@@ -50,6 +61,7 @@ split the roster into four groups.
 | `codes` | Distinct project codes booked in the year. |
 | `h` | Productive hours booked in the year. |
 | Minimum booking | A code counts for a person-month only at 5 hours or more. |
+| Productivity | Booked hours over available hours, Finance basis, part-time scaled. Pooled figure across the 223: 89.1%. |
 | Interruption | A development project stopped for a whole month or more and later resumed, excluding single long gaps. Company-wide: 266 of 1,221 development person-project pairs, 380 events, with 171 single long pauses set aside. |
 
 Switching and multitasking only exist for people who book under their own
