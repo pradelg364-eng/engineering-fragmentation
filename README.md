@@ -49,6 +49,37 @@ order fulfilment, taken against development. Colour is discipline.
 bubble size is productive hours. The dashed lines at three years and skill 4
 split the roster into four groups.
 
+## What the catalogues are
+
+Every hour booked in 2026 is charged to one of seven catalogues. **The four
+catalogues**, the phrase used throughout the page, means all of them except the
+three service ones.
+
+| Catalogue | Hours, Jan to Oct 2026 | Share |
+|---|---:|---:|
+| PDAL | 197,635 | 46.7% |
+| Order fulfilment (New Equipment) | 128,110 | 30.3% |
+| Product Development | 73,520 | 17.4% |
+| Techno Development | 10,201 | 2.4% |
+| **The four catalogues** | **409,466** | **96.7%** |
+| Line Improvement | 12,457 | 2.9% |
+| Line Conversion | 1,287 | 0.3% |
+| Out of Warranty | 13 | 0.0% |
+| **Service** | **13,757** | **3.3%** |
+
+Two ratios on the page use them differently, and the difference is deliberate.
+**Bubble size** on the multitasking tab is PDAL plus order fulfilment against all
+four catalogues, 79.6% across the organisation, with the three service catalogues
+outside both halves. **Deep work** on the fragmentation tab is Product Development
+plus Techno Development against *every* booked hour, service included, 19.8%
+across the organisation. The two are therefore not complements of each other, and
+a unit can sit differently on each. The tooltip says which is which: "of the four
+catalogues" against "of all hours".
+
+Worth reading on its own: **PDAL alone is 46.7% of the year**, nearly half of all
+engineering hours and almost five times what Product Development and Techno
+Development receive together.
+
 ## How the measures are defined
 
 | Measure | Definition |
