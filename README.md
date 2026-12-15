@@ -11,7 +11,19 @@ anything here.
 ## The three views
 
 **Fragmentation and deep work.** Each bubble is a person, team or department.
-Left to right is switching, the number of distinct project codes touched per
+The horizontal axis switches between two measures.
+
+*Switching* is the number of distinct project codes touched per working day.
+
+*Changes in prioritisation* is the share of a person's development projects that
+were stopped for a month or more and then restarted. Gaps are split by shape: a
+single long gap counts as a likely phase pause (a tollgate, a prototype build, a
+supplier lead time) and is excluded; repeated gaps, or a single one-month gap,
+count as an interruption. The two measures are unrelated, correlating at
+r = -0.03, so the bubbles move a long way when you flip the axis: the at-risk
+quadrant holds 1 unit on switching and 30 on prioritisation changes.
+
+Switching counts project codes touched per
 working day. Bottom to top is the share of hours on product and technology
 development. Colour is the quadrant: *Protected* does deep work without
 interruption, *At risk* does deep work while being interrupted, *Churn* is
@@ -38,6 +50,7 @@ split the roster into four groups.
 | `codes` | Distinct project codes booked in the year. |
 | `h` | Productive hours booked in the year. |
 | Minimum booking | A code counts for a person-month only at 5 hours or more. |
+| Interruption | A development project stopped for a whole month or more and later resumed, excluding single long gaps. Company-wide: 266 of 1,221 development person-project pairs, 380 events, with 171 single long pauses set aside. |
 
 Switching and multitasking only exist for people who book under their own
 resource ID. Contractors book to pooled vendor accounts, which is why they carry
@@ -77,6 +90,21 @@ per-person rows accordingly.
 
 Site names are real. The company is not named anywhere, but the set of sites
 would let an industry reader work out which organisation this is.
+
+## Reading the rings and exporting
+
+A dark ring round a bubble marks a team or department that is more than a quarter
+contractor on the roster; a thicker ring, more than half. 15 of the 32
+departments carry one. Rings never appear in the people view, where everyone
+plotted is internal. Because contractors book to pooled vendor accounts rather
+than under their own name, the ring also shows roughly how much of that unit
+never appears as a bubble of its own: the two figures are identical in 24 of the
+32 departments.
+
+Every tab has a **Download PDF** button. It prints the current view through the
+browser's print dialog, with a details block giving the active view and axis, any
+filters, the headline numbers, the source and period, the population and its
+coverage limits, and a timestamp. Two pages: details and chart, then method.
 
 ## Running it
 

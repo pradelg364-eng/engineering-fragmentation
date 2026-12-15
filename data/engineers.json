@@ -17,7 +17,16 @@
    "codes": 35,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E081",
@@ -36,7 +45,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 42.5
+   "pdtdb": 42.5,
+   "pc": 28.6,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 7,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E142",
@@ -55,7 +73,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.1
+   "pdtdb": 0.1,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E054",
@@ -74,7 +101,16 @@
    "codes": 94,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 24.8
+   "pdtdb": 24.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E007",
@@ -93,7 +129,16 @@
    "codes": 6,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 63.3
+   "pdtdb": 63.3,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E010",
@@ -112,7 +157,16 @@
    "codes": 12,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 25.8
+   "pdtdb": 25.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E011",
@@ -131,7 +185,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E015",
@@ -150,7 +213,16 @@
    "codes": 35,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 2.1
+   "pdtdb": 2.1,
+   "pc": 11.1,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 9,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E016",
@@ -169,7 +241,16 @@
    "codes": 6,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E018",
@@ -188,7 +269,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 2.3
+   "pdtdb": 2.3,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E022",
@@ -207,7 +297,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E023",
@@ -226,7 +325,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 3.7
+   "pdtdb": 3.7,
+   "pc": 16.7,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 6,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E027",
@@ -245,7 +353,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 46.0
+   "pdtdb": 46.0,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E028",
@@ -264,7 +381,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E034",
@@ -283,7 +409,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 50.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E039",
@@ -302,7 +437,16 @@
    "codes": 41,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 0.7
+   "pdtdb": 0.7,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E042",
@@ -321,7 +465,16 @@
    "codes": 17,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 13.8
+   "pdtdb": 13.8,
+   "pc": 60.0,
+   "pci": 3,
+   "pce": 6,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E043",
@@ -340,7 +493,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E044",
@@ -359,7 +521,16 @@
    "codes": 889,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E045",
@@ -378,7 +549,16 @@
    "codes": 25,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 13.1
+   "pdtdb": 13.1,
+   "pc": 33.3,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E048",
@@ -397,7 +577,16 @@
    "codes": 29,
    "lvl": "RED",
    "quad": "Steady",
-   "pdtdb": 11.9
+   "pdtdb": 11.9,
+   "pc": 40.0,
+   "pci": 4,
+   "pce": 5,
+   "pcd": 10,
+   "pcp": 5,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E069",
@@ -416,7 +605,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 21.6
+   "pdtdb": 21.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E075",
@@ -435,7 +633,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 13.4
+   "pdtdb": 13.4,
+   "pc": 44.4,
+   "pci": 4,
+   "pce": 6,
+   "pcd": 9,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E083",
@@ -454,7 +661,16 @@
    "codes": 20,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E087",
@@ -473,7 +689,16 @@
    "codes": 7,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 13.6
+   "pdtdb": 13.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E088",
@@ -492,7 +717,16 @@
    "codes": 38,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.1
+   "pdtdb": 0.1,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E091",
@@ -511,7 +745,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E147",
@@ -530,7 +773,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 1.8
+   "pdtdb": 1.8,
+   "pc": 33.3,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 6,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E148",
@@ -549,7 +801,16 @@
    "codes": 58,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E154",
@@ -568,7 +829,16 @@
    "codes": 11,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 16.7,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 6,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E156",
@@ -587,7 +857,16 @@
    "codes": 8,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 3.7
+   "pdtdb": 3.7,
+   "pc": 42.9,
+   "pci": 3,
+   "pce": 4,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E164",
@@ -606,7 +885,16 @@
    "codes": 15,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 8.0
+   "pdtdb": 8.0,
+   "pc": 18.2,
+   "pci": 2,
+   "pce": 4,
+   "pcd": 11,
+   "pcp": 4,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E165",
@@ -625,7 +913,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E166",
@@ -644,7 +941,16 @@
    "codes": 57,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E169",
@@ -663,7 +969,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E176",
@@ -682,7 +997,16 @@
    "codes": 46,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 2.0
+   "pdtdb": 2.0,
+   "pc": 16.7,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E180",
@@ -701,7 +1025,16 @@
    "codes": 12,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E186",
@@ -720,7 +1053,16 @@
    "codes": 12,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E189",
@@ -739,7 +1081,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E192",
@@ -758,7 +1109,16 @@
    "codes": 37,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 5.9
+   "pdtdb": 5.9,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E196",
@@ -777,7 +1137,16 @@
    "codes": 37,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 40.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E201",
@@ -796,7 +1165,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E206",
@@ -815,7 +1193,16 @@
    "codes": 30,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E208",
@@ -834,7 +1221,16 @@
    "codes": 21,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 30.9
+   "pdtdb": 30.9,
+   "pc": 25.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E218",
@@ -853,7 +1249,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E230",
@@ -872,7 +1277,16 @@
    "codes": 43,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E239",
@@ -891,7 +1305,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E240",
@@ -910,7 +1333,16 @@
    "codes": 26,
    "lvl": "RED",
    "quad": "Protected",
-   "pdtdb": 47.3
+   "pdtdb": 47.3,
+   "pc": 31.8,
+   "pci": 7,
+   "pce": 10,
+   "pcd": 22,
+   "pcp": 3,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E107",
@@ -929,7 +1361,16 @@
    "codes": 48,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 36.6
+   "pdtdb": 36.6,
+   "pc": 40.0,
+   "pci": 4,
+   "pce": 5,
+   "pcd": 10,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E146",
@@ -948,7 +1389,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E162",
@@ -967,7 +1417,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 4.0
+   "pdtdb": 4.0,
+   "pc": 25.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 8,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E226",
@@ -986,7 +1445,16 @@
    "codes": 56,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 2.3
+   "pdtdb": 2.3,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E235",
@@ -1005,7 +1473,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E050",
@@ -1024,7 +1501,16 @@
    "codes": 18,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 36.4
+   "pdtdb": 36.4,
+   "pc": 50.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E103",
@@ -1043,7 +1529,16 @@
    "codes": 52,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 50.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 2,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E035",
@@ -1062,7 +1557,16 @@
    "codes": 216,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.3
+   "pdtdb": 0.3,
+   "pc": 100.0,
+   "pci": 2,
+   "pce": 4,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E060",
@@ -1081,7 +1585,16 @@
    "codes": 22,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 44.1
+   "pdtdb": 44.1,
+   "pc": 40.0,
+   "pci": 4,
+   "pce": 7,
+   "pcd": 10,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E062",
@@ -1100,7 +1613,16 @@
    "codes": 195,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E070",
@@ -1119,7 +1641,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 12.9
+   "pdtdb": 12.9,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E071",
@@ -1138,7 +1669,16 @@
    "codes": 79,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E072",
@@ -1157,7 +1697,16 @@
    "codes": 71,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 12.6
+   "pdtdb": 12.6,
+   "pc": 22.2,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 9,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E130",
@@ -1176,7 +1725,16 @@
    "codes": 294,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E125",
@@ -1195,7 +1753,16 @@
    "codes": 337,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 2.6
+   "pdtdb": 2.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E126",
@@ -1214,7 +1781,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 15.9
+   "pdtdb": 15.9,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E127",
@@ -1233,7 +1809,16 @@
    "codes": 39,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 11.9
+   "pdtdb": 11.9,
+   "pc": 16.7,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E129",
@@ -1252,7 +1837,16 @@
    "codes": 296,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E139",
@@ -1271,7 +1865,16 @@
    "codes": 15,
    "lvl": "RED",
    "quad": "Steady",
-   "pdtdb": 4.0
+   "pdtdb": 4.0,
+   "pc": 46.7,
+   "pci": 7,
+   "pce": 7,
+   "pcd": 15,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E170",
@@ -1290,7 +1893,16 @@
    "codes": 18,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 49.3
+   "pdtdb": 49.3,
+   "pc": 37.5,
+   "pci": 3,
+   "pce": 5,
+   "pcd": 8,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E185",
@@ -1309,7 +1921,16 @@
    "codes": 217,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E193",
@@ -1328,7 +1949,16 @@
    "codes": 44,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 18.1
+   "pdtdb": 18.1,
+   "pc": 33.3,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 6,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E213",
@@ -1347,7 +1977,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 85.5
+   "pdtdb": 85.5,
+   "pc": 66.7,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E232",
@@ -1366,7 +2005,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 83.0
+   "pdtdb": 83.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E234",
@@ -1385,7 +2033,16 @@
    "codes": 1,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 100.0
+   "pdtdb": 100.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E242",
@@ -1404,7 +2061,16 @@
    "codes": 43,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 3.4
+   "pdtdb": 3.4,
+   "pc": 37.5,
+   "pci": 3,
+   "pce": 4,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E080",
@@ -1423,7 +2089,16 @@
    "codes": 2,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 98.7
+   "pdtdb": 98.7,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E124",
@@ -1442,7 +2117,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 95.6
+   "pdtdb": 95.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E248",
@@ -1461,7 +2145,16 @@
    "codes": 81,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 8.6
+   "pdtdb": 8.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E149",
@@ -1480,7 +2173,16 @@
    "codes": 179,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E190",
@@ -1499,7 +2201,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 17.8
+   "pdtdb": 17.8,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 3,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E073",
@@ -1518,7 +2229,16 @@
    "codes": 13,
    "lvl": "RED",
    "quad": "Steady",
-   "pdtdb": 4.1
+   "pdtdb": 4.1,
+   "pc": 36.4,
+   "pci": 4,
+   "pce": 8,
+   "pcd": 11,
+   "pcp": 3,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E064",
@@ -1537,7 +2257,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 49.0
+   "pdtdb": 49.0,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E032",
@@ -1556,7 +2285,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 5.1
+   "pdtdb": 5.1,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E160",
@@ -1575,7 +2313,16 @@
    "codes": 15,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 1.2
+   "pdtdb": 1.2,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 3,
+   "pcd": 7,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E220",
@@ -1594,7 +2341,16 @@
    "codes": 179,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 3.5
+   "pdtdb": 3.5,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E051",
@@ -1613,7 +2369,16 @@
    "codes": 21,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 25.5
+   "pdtdb": 25.5,
+   "pc": 45.5,
+   "pci": 5,
+   "pce": 9,
+   "pcd": 11,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E215",
@@ -1632,7 +2397,16 @@
    "codes": 218,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.7
+   "pdtdb": 0.7,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E099",
@@ -1651,7 +2425,16 @@
    "codes": 2,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E167",
@@ -1670,7 +2453,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 33.5
+   "pdtdb": 33.5,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E059",
@@ -1689,7 +2481,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 15.3
+   "pdtdb": 15.3,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E117",
@@ -1708,7 +2509,16 @@
    "codes": 24,
    "lvl": "RED",
    "quad": "Protected",
-   "pdtdb": 21.8
+   "pdtdb": 21.8,
+   "pc": 35.3,
+   "pci": 6,
+   "pce": 9,
+   "pcd": 17,
+   "pcp": 4,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E252",
@@ -1727,7 +2537,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E249",
@@ -1746,7 +2565,16 @@
    "codes": 116,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E061",
@@ -1765,7 +2593,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 23.5
+   "pdtdb": 23.5,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E047",
@@ -1784,7 +2621,16 @@
    "codes": 15,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E108",
@@ -1803,7 +2649,16 @@
    "codes": 26,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 44.9
+   "pdtdb": 44.9,
+   "pc": 37.5,
+   "pci": 3,
+   "pce": 5,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E133",
@@ -1822,7 +2677,16 @@
    "codes": 12,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 79.9
+   "pdtdb": 79.9,
+   "pc": 66.7,
+   "pci": 2,
+   "pce": 6,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E122",
@@ -1841,7 +2705,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 33.5
+   "pdtdb": 33.5,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E233",
@@ -1860,7 +2733,16 @@
    "codes": 26,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E123",
@@ -1879,7 +2761,16 @@
    "codes": 8,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 2.6
+   "pdtdb": 2.6,
+   "pc": 28.6,
+   "pci": 2,
+   "pce": 4,
+   "pcd": 7,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E171",
@@ -1898,7 +2789,16 @@
    "codes": 19,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 41.4
+   "pdtdb": 41.4,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E106",
@@ -1917,7 +2817,16 @@
    "codes": 17,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 7.0
+   "pdtdb": 7.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E177",
@@ -1936,7 +2845,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E019",
@@ -1955,7 +2873,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 10.0
+   "pdtdb": 10.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E184",
@@ -1974,7 +2901,16 @@
    "codes": 15,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 72.9
+   "pdtdb": 72.9,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 7,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E131",
@@ -1993,7 +2929,16 @@
    "codes": 1,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 100.0
+   "pdtdb": 100.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E207",
@@ -2012,7 +2957,16 @@
    "codes": 11,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 36.4,
+   "pci": 4,
+   "pce": 7,
+   "pcd": 11,
+   "pcp": 3,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E245",
@@ -2031,7 +2985,16 @@
    "codes": 42,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E241",
@@ -2050,7 +3013,16 @@
    "codes": 38,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.3
+   "pdtdb": 0.3,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E140",
@@ -2069,7 +3041,16 @@
    "codes": 45,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E253",
@@ -2088,7 +3069,16 @@
    "codes": 13,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E214",
@@ -2107,7 +3097,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 57.1,
+   "pci": 4,
+   "pce": 6,
+   "pcd": 7,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E046",
@@ -2126,7 +3125,16 @@
    "codes": 19,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E210",
@@ -2145,7 +3153,16 @@
    "codes": 27,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 29.9
+   "pdtdb": 29.9,
+   "pc": 40.0,
+   "pci": 4,
+   "pce": 6,
+   "pcd": 10,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E144",
@@ -2164,7 +3181,16 @@
    "codes": 87,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E194",
@@ -2183,7 +3209,16 @@
    "codes": 2,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 98.8
+   "pdtdb": 98.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E097",
@@ -2202,7 +3237,16 @@
    "codes": 13,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 5.8
+   "pdtdb": 5.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E112",
@@ -2221,7 +3265,16 @@
    "codes": 19,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 8.1
+   "pdtdb": 8.1,
+   "pc": 25.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E247",
@@ -2240,7 +3293,16 @@
    "codes": 29,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E203",
@@ -2259,7 +3321,16 @@
    "codes": 59,
    "lvl": "AMBER",
    "quad": "At risk",
-   "pdtdb": 35.9
+   "pdtdb": 35.9,
+   "pc": 27.3,
+   "pci": 3,
+   "pce": 4,
+   "pcd": 11,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E076",
@@ -2278,7 +3349,16 @@
    "codes": 18,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 9.3
+   "pdtdb": 9.3,
+   "pc": 16.7,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 12,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E221",
@@ -2297,7 +3377,16 @@
    "codes": 16,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 1.6
+   "pdtdb": 1.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E187",
@@ -2316,7 +3405,16 @@
    "codes": 14,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 5.7
+   "pdtdb": 5.7,
+   "pc": 33.3,
+   "pci": 3,
+   "pce": 4,
+   "pcd": 9,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E040",
@@ -2335,7 +3433,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 44.0
+   "pdtdb": 44.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E179",
@@ -2354,7 +3461,16 @@
    "codes": 25,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 17.1
+   "pdtdb": 17.1,
+   "pc": 26.3,
+   "pci": 5,
+   "pce": 7,
+   "pcd": 19,
+   "pcp": 3,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E161",
@@ -2373,7 +3489,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 30.9
+   "pdtdb": 30.9,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E092",
@@ -2392,7 +3517,16 @@
    "codes": 12,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E153",
@@ -2411,7 +3545,16 @@
    "codes": 63,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.5
+   "pdtdb": 0.5,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E174",
@@ -2430,7 +3573,16 @@
    "codes": 6,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 17.4
+   "pdtdb": 17.4,
+   "pc": 16.7,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E155",
@@ -2449,7 +3601,16 @@
    "codes": 78,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 2.6
+   "pdtdb": 2.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E145",
@@ -2468,7 +3629,16 @@
    "codes": 52,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 80.6
+   "pdtdb": 80.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E067",
@@ -2487,7 +3657,16 @@
    "codes": 43,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E224",
@@ -2506,7 +3685,16 @@
    "codes": 29,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E238",
@@ -2525,7 +3713,16 @@
    "codes": 2,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E009",
@@ -2544,7 +3741,16 @@
    "codes": 19,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E090",
@@ -2563,7 +3769,16 @@
    "codes": 11,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 40.0,
+   "pci": 2,
+   "pce": 5,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E086",
@@ -2582,7 +3797,16 @@
    "codes": 20,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 9.9
+   "pdtdb": 9.9,
+   "pc": 38.5,
+   "pci": 5,
+   "pce": 7,
+   "pcd": 13,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E013",
@@ -2601,7 +3825,16 @@
    "codes": 27,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E137",
@@ -2620,7 +3853,16 @@
    "codes": 6,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E172",
@@ -2639,7 +3881,16 @@
    "codes": 26,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E222",
@@ -2658,7 +3909,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E021",
@@ -2677,7 +3937,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 13.0
+   "pdtdb": 13.0,
+   "pc": 22.2,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 9,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E231",
@@ -2696,7 +3965,16 @@
    "codes": 40,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 0.2
+   "pdtdb": 0.2,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E041",
@@ -2715,7 +3993,16 @@
    "codes": 11,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E077",
@@ -2734,7 +4021,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 13.8
+   "pdtdb": 13.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E199",
@@ -2753,7 +4049,16 @@
    "codes": 25,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 17.0
+   "pdtdb": 17.0,
+   "pc": 50.0,
+   "pci": 4,
+   "pce": 6,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E005",
@@ -2772,7 +4077,16 @@
    "codes": 235,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E026",
@@ -2791,7 +4105,16 @@
    "codes": 20,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 20.0
+   "pdtdb": 20.0,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 7,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E093",
@@ -2810,7 +4133,16 @@
    "codes": 13,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 41.8
+   "pdtdb": 41.8,
+   "pc": 11.1,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 9,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E100",
@@ -2829,7 +4161,16 @@
    "codes": 8,
    "lvl": "RED",
    "quad": "Protected",
-   "pdtdb": 60.4
+   "pdtdb": 60.4,
+   "pc": 25.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 8,
+   "pcp": 3,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E246",
@@ -2848,7 +4189,16 @@
    "codes": 64,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E120",
@@ -2867,7 +4217,16 @@
    "codes": 32,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 43.3
+   "pdtdb": 43.3,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E036",
@@ -2886,7 +4245,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 74.4
+   "pdtdb": 74.4,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E063",
@@ -2905,7 +4273,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 5.2
+   "pdtdb": 5.2,
+   "pc": 37.5,
+   "pci": 3,
+   "pce": 4,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E074",
@@ -2924,7 +4301,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 18.9
+   "pdtdb": 18.9,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 7,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E188",
@@ -2943,7 +4329,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E200",
@@ -2962,7 +4357,16 @@
    "codes": 6,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 12.8
+   "pdtdb": 12.8,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E037",
@@ -2981,7 +4385,16 @@
    "codes": 28,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E025",
@@ -3000,7 +4413,16 @@
    "codes": 19,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E058",
@@ -3019,7 +4441,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 85.2
+   "pdtdb": 85.2,
+   "pc": 75.0,
+   "pci": 3,
+   "pce": 6,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E030",
@@ -3038,7 +4469,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E254",
@@ -3057,7 +4497,16 @@
    "codes": 30,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 14.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 7,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E244",
@@ -3076,7 +4525,16 @@
    "codes": 31,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E085",
@@ -3095,7 +4553,16 @@
    "codes": 22,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 0,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E079",
@@ -3114,7 +4581,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 1.5
+   "pdtdb": 1.5,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E157",
@@ -3133,7 +4609,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E225",
@@ -3152,7 +4637,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 3.6
+   "pdtdb": 3.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E038",
@@ -3171,7 +4665,16 @@
    "codes": 23,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E114",
@@ -3190,7 +4693,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 8.4
+   "pdtdb": 8.4,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E098",
@@ -3209,7 +4721,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 45.9
+   "pdtdb": 45.9,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E229",
@@ -3228,7 +4749,16 @@
    "codes": 12,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 58.3
+   "pdtdb": 58.3,
+   "pc": 36.4,
+   "pci": 4,
+   "pce": 6,
+   "pcd": 11,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E118",
@@ -3247,7 +4777,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E191",
@@ -3266,7 +4805,16 @@
    "codes": 15,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 38.8
+   "pdtdb": 38.8,
+   "pc": 33.3,
+   "pci": 3,
+   "pce": 7,
+   "pcd": 9,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E158",
@@ -3285,7 +4833,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 17.3
+   "pdtdb": 17.3,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E182",
@@ -3304,7 +4861,16 @@
    "codes": 14,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E094",
@@ -3323,7 +4889,16 @@
    "codes": 15,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 72.4
+   "pdtdb": 72.4,
+   "pc": 8.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 12,
+   "pcp": 3,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E014",
@@ -3342,7 +4917,16 @@
    "codes": 15,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.7
+   "pdtdb": 0.7,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E237",
@@ -3361,7 +4945,16 @@
    "codes": 35,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 1.9
+   "pdtdb": 1.9,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E068",
@@ -3380,7 +4973,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E205",
@@ -3399,7 +5001,16 @@
    "codes": 233,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E128",
@@ -3418,7 +5029,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E143",
@@ -3437,7 +5057,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 4.2
+   "pdtdb": 4.2,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E243",
@@ -3456,7 +5085,16 @@
    "codes": 9,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 37.6
+   "pdtdb": 37.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E102",
@@ -3475,7 +5113,16 @@
    "codes": 11,
    "lvl": "RED",
    "quad": "Steady",
-   "pdtdb": 7.8
+   "pdtdb": 7.8,
+   "pc": 40.0,
+   "pci": 4,
+   "pce": 6,
+   "pcd": 10,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E084",
@@ -3494,7 +5141,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E104",
@@ -3513,7 +5169,16 @@
    "codes": 11,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E136",
@@ -3532,7 +5197,16 @@
    "codes": 19,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 8.9
+   "pdtdb": 8.9,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E211",
@@ -3551,7 +5225,16 @@
    "codes": 18,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 12.2
+   "pdtdb": 12.2,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E057",
@@ -3570,7 +5253,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 44.4
+   "pdtdb": 44.4,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E216",
@@ -3589,7 +5281,16 @@
    "codes": 11,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 4.5
+   "pdtdb": 4.5,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E008",
@@ -3608,7 +5309,16 @@
    "codes": 10,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 50.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E135",
@@ -3627,7 +5337,16 @@
    "codes": 22,
    "lvl": "RED",
    "quad": "Churn",
-   "pdtdb": 2.9
+   "pdtdb": 2.9,
+   "pc": 28.6,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 7,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E033",
@@ -3646,7 +5365,16 @@
    "codes": 35,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 43.9
+   "pdtdb": 43.9,
+   "pc": 12.5,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E116",
@@ -3665,7 +5393,16 @@
    "codes": 27,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 66.7,
+   "pci": 4,
+   "pce": 4,
+   "pcd": 6,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E209",
@@ -3684,7 +5421,16 @@
    "codes": 10,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.2
+   "pdtdb": 0.2,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 8,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E111",
@@ -3703,7 +5449,16 @@
    "codes": 14,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 64.1
+   "pdtdb": 64.1,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E017",
@@ -3722,7 +5477,16 @@
    "codes": 6,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 65.6
+   "pdtdb": 65.6,
+   "pc": 66.7,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E065",
@@ -3741,7 +5505,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 94.0
+   "pdtdb": 94.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E121",
@@ -3760,7 +5533,16 @@
    "codes": 24,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 13.7
+   "pdtdb": 13.7,
+   "pc": 33.3,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 6,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E178",
@@ -3779,7 +5561,16 @@
    "codes": 1,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E002",
@@ -3798,7 +5589,16 @@
    "codes": 1,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E031",
@@ -3817,7 +5617,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 63.8
+   "pdtdb": 63.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E105",
@@ -3836,7 +5645,16 @@
    "codes": 53,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E181",
@@ -3855,7 +5673,16 @@
    "codes": 20,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E096",
@@ -3874,7 +5701,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 42.0
+   "pdtdb": 42.0,
+   "pc": 42.9,
+   "pci": 3,
+   "pce": 4,
+   "pcd": 7,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E056",
@@ -3893,7 +5729,16 @@
    "codes": 17,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 6.1
+   "pdtdb": 6.1,
+   "pc": 33.3,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E055",
@@ -3912,7 +5757,16 @@
    "codes": 85,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E003",
@@ -3931,7 +5785,16 @@
    "codes": 22,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 4.7
+   "pdtdb": 4.7,
+   "pc": 7.7,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 13,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E236",
@@ -3950,7 +5813,16 @@
    "codes": 14,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E219",
@@ -3969,7 +5841,16 @@
    "codes": 14,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E006",
@@ -3988,7 +5869,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 2.2
+   "pdtdb": 2.2,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E212",
@@ -4007,7 +5897,16 @@
    "codes": 142,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.3
+   "pdtdb": 0.3,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E012",
@@ -4026,7 +5925,16 @@
    "codes": 12,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 25.1
+   "pdtdb": 25.1,
+   "pc": 50.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E202",
@@ -4045,7 +5953,16 @@
    "codes": 12,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 2.2
+   "pdtdb": 2.2,
+   "pc": 25.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 8,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E197",
@@ -4064,7 +5981,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 39.8
+   "pdtdb": 39.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E066",
@@ -4083,7 +6009,16 @@
    "codes": 11,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 30.0
+   "pdtdb": 30.0,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E152",
@@ -4102,7 +6037,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 90.2
+   "pdtdb": 90.2,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E095",
@@ -4121,7 +6065,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 84.0
+   "pdtdb": 84.0,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E134",
@@ -4140,7 +6093,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 50.0,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E113",
@@ -4159,7 +6121,16 @@
    "codes": 13,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 66.1
+   "pdtdb": 66.1,
+   "pc": 40.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E173",
@@ -4178,7 +6149,16 @@
    "codes": 29,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.7
+   "pdtdb": 0.7,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E198",
@@ -4197,7 +6177,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 26.1
+   "pdtdb": 26.1,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E109",
@@ -4216,7 +6205,16 @@
    "codes": 31,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 54.5
+   "pdtdb": 54.5,
+   "pc": 31.2,
+   "pci": 5,
+   "pce": 8,
+   "pcd": 16,
+   "pcp": 3,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E024",
@@ -4235,7 +6233,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 78.4
+   "pdtdb": 78.4,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E132",
@@ -4254,7 +6261,16 @@
    "codes": 6,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 31.0
+   "pdtdb": 31.0,
+   "pc": 33.3,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 6,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E204",
@@ -4273,7 +6289,16 @@
    "codes": 8,
    "lvl": "AMBER",
    "quad": "Churn",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E250",
@@ -4292,7 +6317,16 @@
    "codes": 24,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E228",
@@ -4311,7 +6345,16 @@
    "codes": 11,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 10.0
+   "pdtdb": 10.0,
+   "pc": 20.0,
+   "pci": 2,
+   "pce": 3,
+   "pcd": 10,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E020",
@@ -4330,7 +6373,16 @@
    "codes": 15,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 13.3
+   "pdtdb": 13.3,
+   "pc": 36.4,
+   "pci": 4,
+   "pce": 6,
+   "pcd": 11,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E251",
@@ -4349,7 +6401,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 12.5,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 8,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E138",
@@ -4368,7 +6429,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 33.3,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E053",
@@ -4387,7 +6457,16 @@
    "codes": 5,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 16.3
+   "pdtdb": 16.3,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 2,
+   "pcd": 5,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E052",
@@ -4406,7 +6485,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 9.0
+   "pdtdb": 9.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E029",
@@ -4425,7 +6513,16 @@
    "codes": 28,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E223",
@@ -4444,7 +6541,16 @@
    "codes": 6,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 40.0,
+   "pci": 2,
+   "pce": 2,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E049",
@@ -4463,7 +6569,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 74.8
+   "pdtdb": 74.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E101",
@@ -4482,7 +6597,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 5.9
+   "pdtdb": 5.9,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 6,
+   "pcp": 2,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E110",
@@ -4501,7 +6625,16 @@
    "codes": 2,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 91.1
+   "pdtdb": 91.1,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E004",
@@ -4520,7 +6653,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 94.1
+   "pdtdb": 94.1,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E151",
@@ -4539,7 +6681,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 25.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E082",
@@ -4558,7 +6709,16 @@
    "codes": 9,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 5.5
+   "pdtdb": 5.5,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E183",
@@ -4577,7 +6737,16 @@
    "codes": 17,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E217",
@@ -4596,7 +6765,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 100.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E175",
@@ -4615,7 +6793,16 @@
    "codes": 1,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 100.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E195",
@@ -4634,7 +6821,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 78.8
+   "pdtdb": 78.8,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E141",
@@ -4653,7 +6849,16 @@
    "codes": 15,
    "lvl": "AMBER",
    "quad": "Steady",
-   "pdtdb": 4.2
+   "pdtdb": 4.2,
+   "pc": 57.1,
+   "pci": 4,
+   "pce": 4,
+   "pcd": 7,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E227",
@@ -4672,7 +6877,16 @@
    "codes": 3,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 98.6
+   "pdtdb": 98.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E150",
@@ -4691,7 +6905,16 @@
    "codes": 4,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 89.6
+   "pdtdb": 89.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 4,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E078",
@@ -4710,7 +6933,16 @@
    "codes": 11,
    "lvl": "AMBER",
    "quad": "Protected",
-   "pdtdb": 29.8
+   "pdtdb": 29.8,
+   "pc": 11.1,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 9,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E168",
@@ -4729,7 +6961,16 @@
    "codes": 1,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E115",
@@ -4748,7 +6989,16 @@
    "codes": 7,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 35.6
+   "pdtdb": 35.6,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 3,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E119",
@@ -4767,7 +7017,16 @@
    "codes": 1,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 1,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E163",
@@ -4786,7 +7045,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 9.9
+   "pdtdb": 9.9,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E159",
@@ -4805,7 +7073,16 @@
    "codes": 8,
    "lvl": "GREEN",
    "quad": "Protected",
-   "pdtdb": 47.0
+   "pdtdb": 47.0,
+   "pc": 20.0,
+   "pci": 1,
+   "pce": 1,
+   "pcd": 5,
+   "pcp": 1,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "E089",
@@ -4824,7 +7101,16 @@
    "codes": 2,
    "lvl": "GREEN",
    "quad": "Steady",
-   "pdtdb": 0.0
+   "pdtdb": 0.0,
+   "pc": 0.0,
+   "pci": 0,
+   "pce": 0,
+   "pcd": 2,
+   "pcp": 0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   }
  ],
  "team": [
@@ -4845,7 +7131,16 @@
    "sust": 85.9,
    "codes": 127,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 42,
+   "pci": 6,
+   "pce": 9,
+   "pcp": 4,
+   "pc": 14.3,
+   "hc": 15,
+   "extn": 3,
+   "extpc": 20.0,
+   "unmeas": 20.0
   },
   {
    "name": "Team 02",
@@ -4864,7 +7159,16 @@
    "sust": 49.9,
    "codes": 272,
    "red": 3,
-   "amb": 7
+   "amb": 7,
+   "pcd": 172,
+   "pci": 40,
+   "pce": 58,
+   "pcp": 21,
+   "pc": 23.3,
+   "hc": 44,
+   "extn": 12,
+   "extpc": 27.3,
+   "unmeas": 31.8
   },
   {
    "name": "Team 03",
@@ -4883,7 +7187,16 @@
    "sust": 99.5,
    "codes": 511,
    "red": 1,
-   "amb": 1
+   "amb": 1,
+   "pcd": 17,
+   "pci": 2,
+   "pce": 2,
+   "pcp": 3,
+   "pc": 11.8,
+   "hc": 13,
+   "extn": 5,
+   "extpc": 38.5,
+   "unmeas": 53.8
   },
   {
    "name": "Team 04",
@@ -4902,7 +7215,16 @@
    "sust": 79.6,
    "codes": 333,
    "red": 2,
-   "amb": 4
+   "amb": 4,
+   "pcd": 172,
+   "pci": 42,
+   "pce": 59,
+   "pcp": 23,
+   "pc": 24.4,
+   "hc": 42,
+   "extn": 13,
+   "extpc": 31.0,
+   "unmeas": 31.0
   },
   {
    "name": "Team 05",
@@ -4921,7 +7243,16 @@
    "sust": 86.7,
    "codes": 427,
    "red": 1,
-   "amb": 1
+   "amb": 1,
+   "pcd": 56,
+   "pci": 10,
+   "pce": 13,
+   "pcp": 6,
+   "pc": 17.9,
+   "hc": 26,
+   "extn": 4,
+   "extpc": 15.4,
+   "unmeas": 26.9
   },
   {
    "name": "Team 06",
@@ -4940,7 +7271,16 @@
    "sust": 92.4,
    "codes": 312,
    "red": 1,
-   "amb": 0
+   "amb": 0,
+   "pcd": 69,
+   "pci": 18,
+   "pce": 27,
+   "pcp": 11,
+   "pc": 26.1,
+   "hc": 18,
+   "extn": 5,
+   "extpc": 27.8,
+   "unmeas": 33.3
   },
   {
    "name": "Team 07",
@@ -4959,7 +7299,16 @@
    "sust": 89.9,
    "codes": 132,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 36,
+   "pci": 10,
+   "pce": 17,
+   "pcp": 3,
+   "pc": 27.8,
+   "hc": 15,
+   "extn": 6,
+   "extpc": 40.0,
+   "unmeas": 46.7
   },
   {
    "name": "Team 08",
@@ -4978,7 +7327,16 @@
    "sust": 100.0,
    "codes": 179,
    "red": 1,
-   "amb": 0
+   "amb": 0,
+   "pcd": 0,
+   "pci": 0,
+   "pce": 0,
+   "pcp": 0,
+   "pc": 0.0,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Team 09",
@@ -4997,7 +7355,16 @@
    "sust": 62.1,
    "codes": 33,
    "red": 0,
-   "amb": 2
+   "amb": 2,
+   "pcd": 22,
+   "pci": 6,
+   "pce": 8,
+   "pcp": 2,
+   "pc": 27.3,
+   "hc": 7,
+   "extn": 1,
+   "extpc": 14.3,
+   "unmeas": 28.6
   },
   {
    "name": "Team 10",
@@ -5016,7 +7383,16 @@
    "sust": 99.9,
    "codes": 901,
    "red": 4,
-   "amb": 0
+   "amb": 0,
+   "pcd": 6,
+   "pci": 3,
+   "pce": 6,
+   "pcp": 1,
+   "pc": 50.0,
+   "hc": 6,
+   "extn": 2,
+   "extpc": 33.3,
+   "unmeas": 33.3
   },
   {
    "name": "Team 11",
@@ -5035,7 +7411,16 @@
    "sust": 97.7,
    "codes": 63,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 34,
+   "pci": 4,
+   "pce": 6,
+   "pcp": 4,
+   "pc": 11.8,
+   "hc": 14,
+   "extn": 7,
+   "extpc": 50.0,
+   "unmeas": 50.0
   },
   {
    "name": "Team 12",
@@ -5054,7 +7439,16 @@
    "sust": 87.8,
    "codes": 29,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 17,
+   "pci": 2,
+   "pce": 3,
+   "pcp": 5,
+   "pc": 11.8,
+   "hc": 11,
+   "extn": 5,
+   "extpc": 45.5,
+   "unmeas": 45.5
   },
   {
    "name": "Team 13",
@@ -5073,7 +7467,16 @@
    "sust": 99.7,
    "codes": 566,
    "red": 1,
-   "amb": 2
+   "amb": 2,
+   "pcd": 23,
+   "pci": 4,
+   "pce": 5,
+   "pcp": 5,
+   "pc": 17.4,
+   "hc": 14,
+   "extn": 3,
+   "extpc": 21.4,
+   "unmeas": 21.4
   },
   {
    "name": "Team 14",
@@ -5092,7 +7495,16 @@
    "sust": 94.8,
    "codes": 8,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 8,
+   "pci": 3,
+   "pce": 4,
+   "pcp": 1,
+   "pc": 37.5,
+   "hc": 1,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Team 15",
@@ -5111,7 +7523,16 @@
    "sust": 91.1,
    "codes": 35,
    "red": 0,
-   "amb": 2
+   "amb": 2,
+   "pcd": 24,
+   "pci": 7,
+   "pce": 11,
+   "pcp": 6,
+   "pc": 29.2,
+   "hc": 2,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Team 16",
@@ -5130,7 +7551,16 @@
    "sust": 86.3,
    "codes": 127,
    "red": 0,
-   "amb": 2
+   "amb": 2,
+   "pcd": 61,
+   "pci": 15,
+   "pce": 22,
+   "pcp": 7,
+   "pc": 24.6,
+   "hc": 23,
+   "extn": 10,
+   "extpc": 43.5,
+   "unmeas": 52.2
   },
   {
    "name": "Team 17",
@@ -5149,7 +7579,16 @@
    "sust": 100.0,
    "codes": 13,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 11,
+   "pci": 2,
+   "pce": 2,
+   "pcp": 2,
+   "pc": 18.2,
+   "hc": 4,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 50.0
   },
   {
    "name": "Team 18",
@@ -5168,7 +7607,16 @@
    "sust": 72.1,
    "codes": 128,
    "red": 0,
-   "amb": 3
+   "amb": 3,
+   "pcd": 42,
+   "pci": 12,
+   "pce": 19,
+   "pcp": 4,
+   "pc": 28.6,
+   "hc": 18,
+   "extn": 11,
+   "extpc": 61.1,
+   "unmeas": 61.1
   },
   {
    "name": "Team 19",
@@ -5187,7 +7635,16 @@
    "sust": 95.1,
    "codes": 815,
    "red": 2,
-   "amb": 2
+   "amb": 2,
+   "pcd": 17,
+   "pci": 2,
+   "pce": 2,
+   "pcp": 0,
+   "pc": 11.8,
+   "hc": 5,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Team 20",
@@ -5206,7 +7663,16 @@
    "sust": 66.8,
    "codes": 45,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 13,
+   "pci": 2,
+   "pce": 3,
+   "pcp": 2,
+   "pc": 15.4,
+   "hc": 6,
+   "extn": 2,
+   "extpc": 33.3,
+   "unmeas": 33.3
   },
   {
    "name": "Team 21",
@@ -5225,7 +7691,16 @@
    "sust": 79.5,
    "codes": 138,
    "red": 1,
-   "amb": 1
+   "amb": 1,
+   "pcd": 34,
+   "pci": 7,
+   "pce": 10,
+   "pcp": 10,
+   "pc": 20.6,
+   "hc": 12,
+   "extn": 4,
+   "extpc": 33.3,
+   "unmeas": 33.3
   },
   {
    "name": "Team 22",
@@ -5244,7 +7719,16 @@
    "sust": 80.7,
    "codes": 48,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 31,
+   "pci": 7,
+   "pce": 11,
+   "pcp": 3,
+   "pc": 22.6,
+   "hc": 10,
+   "extn": 4,
+   "extpc": 40.0,
+   "unmeas": 40.0
   },
   {
    "name": "Team 23",
@@ -5263,7 +7747,16 @@
    "sust": 92.8,
    "codes": 1753,
    "red": 2,
-   "amb": 4
+   "amb": 4,
+   "pcd": 62,
+   "pci": 13,
+   "pce": 16,
+   "pcp": 7,
+   "pc": 21.0,
+   "hc": 23,
+   "extn": 8,
+   "extpc": 34.8,
+   "unmeas": 43.5
   },
   {
    "name": "Team 24",
@@ -5282,7 +7775,16 @@
    "sust": 87.4,
    "codes": 156,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 18,
+   "pci": 3,
+   "pce": 3,
+   "pcp": 3,
+   "pc": 16.7,
+   "hc": 6,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Team 25",
@@ -5301,7 +7803,16 @@
    "sust": 73.4,
    "codes": 70,
    "red": 1,
-   "amb": 0
+   "amb": 0,
+   "pcd": 53,
+   "pci": 4,
+   "pce": 6,
+   "pcp": 10,
+   "pc": 7.5,
+   "hc": 14,
+   "extn": 4,
+   "extpc": 28.6,
+   "unmeas": 28.6
   },
   {
    "name": "Team 26",
@@ -5320,7 +7831,16 @@
    "sust": 98.5,
    "codes": 95,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 21,
+   "pci": 3,
+   "pce": 4,
+   "pcp": 3,
+   "pc": 14.3,
+   "hc": 7,
+   "extn": 1,
+   "extpc": 14.3,
+   "unmeas": 14.3
   },
   {
    "name": "Team 27",
@@ -5339,7 +7859,16 @@
    "sust": 76.9,
    "codes": 107,
    "red": 2,
-   "amb": 1
+   "amb": 1,
+   "pcd": 61,
+   "pci": 19,
+   "pce": 28,
+   "pcp": 12,
+   "pc": 31.1,
+   "hc": 9,
+   "extn": 1,
+   "extpc": 11.1,
+   "unmeas": 11.1
   },
   {
    "name": "Team 28",
@@ -5358,7 +7887,16 @@
    "sust": 48.5,
    "codes": 201,
    "red": 0,
-   "amb": 3
+   "amb": 3,
+   "pcd": 52,
+   "pci": 13,
+   "pce": 18,
+   "pcp": 6,
+   "pc": 25.0,
+   "hc": 6,
+   "extn": 1,
+   "extpc": 16.7,
+   "unmeas": 16.7
   },
   {
    "name": "Team 29",
@@ -5377,7 +7915,16 @@
    "sust": 100.0,
    "codes": 339,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 47,
+   "pci": 7,
+   "pce": 8,
+   "pcp": 7,
+   "pc": 14.9,
+   "hc": 10,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   }
  ],
  "dep": [
@@ -5398,7 +7945,16 @@
    "sust": 54.1,
    "codes": 157,
    "red": 3,
-   "amb": 4
+   "amb": 4,
+   "pcd": 95,
+   "pci": 31,
+   "pce": 47,
+   "pcp": 14,
+   "pc": 32.6,
+   "hc": 31,
+   "extn": 15,
+   "extpc": 48.4,
+   "unmeas": 54.8
   },
   {
    "name": "Architecture and Module Owner (Octeville 2)",
@@ -5417,7 +7973,16 @@
    "sust": 46.4,
    "codes": 115,
    "red": 0,
-   "amb": 3
+   "amb": 3,
+   "pcd": 77,
+   "pci": 9,
+   "pce": 11,
+   "pcp": 7,
+   "pc": 11.7,
+   "hc": 17,
+   "extn": 1,
+   "extpc": 5.9,
+   "unmeas": 5.9
   },
   {
    "name": "Automation - HLI-HMI",
@@ -5436,7 +8001,16 @@
    "sust": 81.5,
    "codes": 56,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 42,
+   "pci": 12,
+   "pce": 17,
+   "pcp": 5,
+   "pc": 28.6,
+   "hc": 12,
+   "extn": 5,
+   "extpc": 41.7,
+   "unmeas": 41.7
   },
   {
    "name": "Automation 4.0",
@@ -5455,7 +8029,16 @@
    "sust": 53.6,
    "codes": 13,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 5,
+   "pci": 3,
+   "pce": 4,
+   "pcp": 0,
+   "pc": 60.0,
+   "hc": 2,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "B&S - CTO Equipment & Line Improvement",
@@ -5474,7 +8057,16 @@
    "sust": 97.6,
    "codes": 1061,
    "red": 5,
-   "amb": 0
+   "amb": 0,
+   "pcd": 22,
+   "pci": 5,
+   "pce": 8,
+   "pcp": 2,
+   "pc": 22.7,
+   "hc": 9,
+   "extn": 2,
+   "extpc": 22.2,
+   "unmeas": 22.2
   },
   {
    "name": "B&S - CTO Global Technical Documentation",
@@ -5493,7 +8085,16 @@
    "sust": 100.0,
    "codes": 964,
    "red": 3,
-   "amb": 1
+   "amb": 1,
+   "pcd": 6,
+   "pci": 1,
+   "pce": 1,
+   "pcp": 1,
+   "pc": 16.7,
+   "hc": 4,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "B&S - Documentation",
@@ -5512,7 +8113,16 @@
    "sust": 93.6,
    "codes": 189,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 24,
+   "pci": 6,
+   "pce": 7,
+   "pcp": 4,
+   "pc": 25.0,
+   "hc": 6,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 16.7
   },
   {
    "name": "BEA Overwrapping",
@@ -5531,7 +8141,16 @@
    "sust": 66.8,
    "codes": 45,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 13,
+   "pci": 2,
+   "pce": 3,
+   "pcp": 2,
+   "pc": 15.4,
+   "hc": 5,
+   "extn": 2,
+   "extpc": 40.0,
+   "unmeas": 40.0
   },
   {
    "name": "Beijing - CTO Engineering",
@@ -5550,7 +8169,16 @@
    "sust": 100.0,
    "codes": 198,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 19,
+   "pci": 1,
+   "pce": 1,
+   "pcp": 4,
+   "pc": 5.3,
+   "hc": 4,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Beijing - CTO Engineering EOL",
@@ -5569,7 +8197,16 @@
    "sust": 100.0,
    "codes": 141,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 28,
+   "pci": 6,
+   "pce": 7,
+   "pcp": 3,
+   "pc": 21.4,
+   "hc": 6,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Blowers Automation",
@@ -5588,7 +8225,16 @@
    "sust": 83.5,
    "codes": 176,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 57,
+   "pci": 17,
+   "pce": 29,
+   "pcp": 6,
+   "pc": 29.8,
+   "hc": 19,
+   "extn": 6,
+   "extpc": 31.6,
+   "unmeas": 36.8
   },
   {
    "name": "Blowers Electrical",
@@ -5607,7 +8253,16 @@
    "sust": 72.8,
    "codes": 152,
    "red": 1,
-   "amb": 3
+   "amb": 3,
+   "pcd": 59,
+   "pci": 18,
+   "pce": 28,
+   "pcp": 8,
+   "pc": 30.5,
+   "hc": 19,
+   "extn": 11,
+   "extpc": 57.9,
+   "unmeas": 57.9
   },
   {
    "name": "CTO Equipment & LI (Parma)",
@@ -5626,7 +8281,16 @@
    "sust": 99.7,
    "codes": 566,
    "red": 1,
-   "amb": 2
+   "amb": 2,
+   "pcd": 23,
+   "pci": 4,
+   "pce": 5,
+   "pcp": 5,
+   "pc": 17.4,
+   "hc": 17,
+   "extn": 6,
+   "extpc": 35.3,
+   "unmeas": 35.3
   },
   {
    "name": "CTO Equipment & LI (Verona)",
@@ -5645,7 +8309,16 @@
    "sust": 100.0,
    "codes": 60,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 7,
+   "pci": 0,
+   "pce": 0,
+   "pcp": 0,
+   "pc": 0.0,
+   "hc": 3,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "CTO Equipment & LI (Mantova)",
@@ -5664,7 +8337,16 @@
    "sust": 97.8,
    "codes": 242,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 21,
+   "pci": 2,
+   "pce": 2,
+   "pcp": 3,
+   "pc": 9.5,
+   "hc": 11,
+   "extn": 7,
+   "extpc": 63.6,
+   "unmeas": 72.7
   },
   {
    "name": "CTO Equipment & LI EOL",
@@ -5683,7 +8365,16 @@
    "sust": 90.3,
    "codes": 1050,
    "red": 1,
-   "amb": 1
+   "amb": 1,
+   "pcd": 23,
+   "pci": 4,
+   "pce": 4,
+   "pcp": 3,
+   "pc": 17.4,
+   "hc": 11,
+   "extn": 3,
+   "extpc": 27.3,
+   "unmeas": 27.3
   },
   {
    "name": "Design management Overwrapping",
@@ -5702,7 +8393,16 @@
    "sust": 79.5,
    "codes": 138,
    "red": 1,
-   "amb": 1
+   "amb": 1,
+   "pcd": 34,
+   "pci": 7,
+   "pce": 10,
+   "pcp": 10,
+   "pc": 20.6,
+   "hc": 8,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "EPI-AE VR TUN AUTO",
@@ -5721,7 +8421,16 @@
    "sust": 97.7,
    "codes": 75,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 15,
+   "pci": 2,
+   "pce": 3,
+   "pcp": 2,
+   "pc": 13.3,
+   "hc": 7,
+   "extn": 1,
+   "extpc": 14.3,
+   "unmeas": 14.3
   },
   {
    "name": "EPI-DES EOL PC PACK",
@@ -5740,7 +8449,16 @@
    "sust": 73.4,
    "codes": 70,
    "red": 1,
-   "amb": 0
+   "amb": 0,
+   "pcd": 53,
+   "pci": 4,
+   "pce": 6,
+   "pcp": 10,
+   "pc": 7.5,
+   "hc": 14,
+   "extn": 4,
+   "extpc": 28.6,
+   "unmeas": 28.6
   },
   {
    "name": "Equipment and Services Engineering (Parma 1)",
@@ -5759,7 +8477,16 @@
    "sust": 87.4,
    "codes": 464,
    "red": 2,
-   "amb": 1
+   "amb": 1,
+   "pcd": 74,
+   "pci": 15,
+   "pce": 19,
+   "pcp": 12,
+   "pc": 20.3,
+   "hc": 31,
+   "extn": 6,
+   "extpc": 19.4,
+   "unmeas": 29.0
   },
   {
    "name": "Equipment and Services Engineering (Mantova 1)",
@@ -5778,7 +8505,16 @@
    "sust": 71.6,
    "codes": 28,
    "red": 0,
-   "amb": 2
+   "amb": 2,
+   "pcd": 25,
+   "pci": 6,
+   "pce": 8,
+   "pcp": 3,
+   "pc": 24.0,
+   "hc": 5,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 20.0
   },
   {
    "name": "Equipment and Services Engineering (Parma 2)",
@@ -5797,7 +8533,16 @@
    "sust": 90.5,
    "codes": 127,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 31,
+   "pci": 9,
+   "pce": 13,
+   "pcp": 4,
+   "pc": 29.0,
+   "hc": 9,
+   "extn": 3,
+   "extpc": 33.3,
+   "unmeas": 33.3
   },
   {
    "name": "Equipment and Services Engineering (Parma 3)",
@@ -5816,7 +8561,16 @@
    "sust": 89.1,
    "codes": 37,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 23,
+   "pci": 2,
+   "pce": 3,
+   "pcp": 6,
+   "pc": 8.7,
+   "hc": 15,
+   "extn": 7,
+   "extpc": 46.7,
+   "unmeas": 46.7
   },
   {
    "name": "Equipment and Services Engineering (Verona)",
@@ -5835,7 +8589,16 @@
    "sust": 100.0,
    "codes": 20,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 6,
+   "pci": 1,
+   "pce": 1,
+   "pcp": 1,
+   "pc": 16.7,
+   "hc": 7,
+   "extn": 1,
+   "extpc": 14.3,
+   "unmeas": 14.3
   },
   {
    "name": "Equipment and Services Engineering (Mantova 2)",
@@ -5854,7 +8617,16 @@
    "sust": 60.3,
    "codes": 301,
    "red": 1,
-   "amb": 3
+   "amb": 3,
+   "pcd": 93,
+   "pci": 23,
+   "pce": 33,
+   "pcp": 12,
+   "pc": 24.7,
+   "hc": 12,
+   "extn": 4,
+   "extpc": 33.3,
+   "unmeas": 33.3
   },
   {
    "name": "Equipment and Services Engineering (Parma 4)",
@@ -5873,7 +8645,16 @@
    "sust": 89.1,
    "codes": 277,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 57,
+   "pci": 9,
+   "pce": 14,
+   "pcp": 5,
+   "pc": 15.8,
+   "hc": 20,
+   "extn": 3,
+   "extpc": 15.0,
+   "unmeas": 15.0
   },
   {
    "name": "Lab Innovation",
@@ -5892,7 +8673,16 @@
    "sust": 82.0,
    "codes": 63,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 42,
+   "pci": 9,
+   "pce": 15,
+   "pcp": 7,
+   "pc": 21.4,
+   "hc": 11,
+   "extn": 4,
+   "extpc": 36.4,
+   "unmeas": 36.4
   },
   {
    "name": "PC Filling Design (Parma)",
@@ -5911,7 +8701,16 @@
    "sust": 79.6,
    "codes": 333,
    "red": 2,
-   "amb": 4
+   "amb": 4,
+   "pcd": 172,
+   "pci": 42,
+   "pce": 59,
+   "pcp": 23,
+   "pc": 24.4,
+   "hc": 40,
+   "extn": 11,
+   "extpc": 27.5,
+   "unmeas": 27.5
   },
   {
    "name": "PC Filling Design (Verona)",
@@ -5930,7 +8729,16 @@
    "sust": 96.9,
    "codes": 83,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 47,
+   "pci": 9,
+   "pce": 13,
+   "pcp": 6,
+   "pc": 19.1,
+   "hc": 15,
+   "extn": 7,
+   "extpc": 46.7,
+   "unmeas": 46.7
   },
   {
    "name": "Prod Care Automation",
@@ -5949,7 +8757,16 @@
    "sust": 76.1,
    "codes": 15,
    "red": 0,
-   "amb": 1
+   "amb": 1,
+   "pcd": 14,
+   "pci": 5,
+   "pce": 7,
+   "pcp": 1,
+   "pc": 35.7,
+   "hc": 2,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 0.0
   },
   {
    "name": "Product Customisation",
@@ -5968,7 +8785,16 @@
    "sust": 97.8,
    "codes": 734,
    "red": 1,
-   "amb": 2
+   "amb": 2,
+   "pcd": 3,
+   "pci": 0,
+   "pce": 0,
+   "pcp": 0,
+   "pc": 0.0,
+   "hc": 4,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 25.0
   },
   {
    "name": "Beijing Engineering",
@@ -5987,7 +8813,16 @@
    "sust": 100.0,
    "codes": 13,
    "red": 0,
-   "amb": 0
+   "amb": 0,
+   "pcd": 11,
+   "pci": 2,
+   "pce": 2,
+   "pcp": 2,
+   "pc": 18.2,
+   "hc": 4,
+   "extn": 0,
+   "extpc": 0.0,
+   "unmeas": 50.0
   }
  ],
  "disc": [
@@ -6010,6 +8845,23 @@
    "Protected": 71,
    "Churn": 26,
    "At risk": 1
+  },
+  "quadpc": {
+   "Protected": 42,
+   "At risk": 30,
+   "Churn": 66,
+   "Steady": 116
+  },
+  "pctot": {
+   "pcd": 1221,
+   "pci": 266,
+   "pce": 380,
+   "pcp": 171,
+   "pc": 21.8
+  },
+  "mix": {
+   "depover": 15,
+   "teamover": 15
   }
  }
 }
