@@ -93,6 +93,44 @@ Every measure, distribution and aggregate is unchanged. The headline figures
 match the source exactly: 254 engineers, 32 departments, 293,682 hours, mean
 skill 3.82, quadrants 156 / 71 / 26 / 1.
 
+### Where the published research comes in
+
+Two of the lines on the charts are now tied to measured results rather than to
+thresholds picked from the distribution.
+
+**The productivity axis is split into three bands**, below 70%, 70 to 85% and at
+or above 85%. Queueing theory says a system with variable work has a practical
+ceiling well below full utilisation, because waiting time goes as utilisation
+divided by one minus utilisation: a factor of 2.3 at 70%, 5.7 at 85%, 19 at 95%.
+The chart carries a small curve showing that. But the bands are labelled for what
+they actually measure, which is booking completeness, not load. The queueing
+prediction was tested against this data and does not hold on this axis: the
+correlation between booked-over-available and the rate at which development work
+gets interrupted is +0.11 across engineers and +0.20 across departments, and the
+middle band carries the highest interruption rate of the three rather than the top
+one. Booked over available saturates near 100% by construction.
+
+**The multitasking line sits at 5.16 projects with a band from 3.57 to 6.19.**
+That is the turning point of the inverted U between simultaneous projects and
+on-time delivery, measured on 9,649 project-month-employee observations across 42
+development projects and 580 engineers inside another equipment manufacturer of
+comparable size (Colicev, Hakkarainen and Pedersen 2022,
+https://doi.org/10.1002/smj.3443). The working threshold of 5 used here falls
+inside that interval. In this data each extra development project adds 3.8 points
+to the share of a person's development projects that get stopped and restarted,
+and the 19 people at or above 5 projects run a 27.2% interruption rate against
+17.6% below it.
+
+That study also reports three moderators that flatten the multitasking penalty:
+specialised experience, project similarity and working with familiar colleagues.
+All three were tested here, with project similarity measured as the share of a
+person's development hours in their largest equipment family and familiarity as
+the share of their development colleagues met on more than one project. Project
+similarity and familiarity point the predicted way and specialised experience
+barely does, but none reaches significance in an interaction model (p = 0.81, 0.68
+and 0.16), and only 19 people sit above the turning point, so the split-half cells
+are too small to call. They are therefore **not** drawn on the charts.
+
 ### Limits you should know about
 
 This is **pseudonymised, not anonymous**. Some teams hold only a handful of

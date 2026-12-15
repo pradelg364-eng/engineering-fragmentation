@@ -41,6 +41,9 @@ th{font-weight:600;font-size:12px;color:var(--ink2)}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .hide{display:none}
 .explain{background:var(--surf);border-radius:10px;padding:14px 16px;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink2)}
+.kingman{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.kingman .kh{font-weight:600;color:var(--ink);font-size:13px;margin-bottom:6px}
+.kingman .kn{font-size:12.5px;line-height:1.55;color:var(--ink2);margin:6px 0 0;max-width:62em}
 .explain b{color:var(--ink);font-weight:500}
 .explain ul{margin:7px 0 0;padding-left:18px}
 .explain li{margin:3px 0}
@@ -70,6 +73,11 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
  .chartbox{break-inside:avoid;padding:0;background:none;height:96mm}
  .explain{margin-top:2px}
  .leg{font-size:10px;margin:14px 0 4px}
+ .chartbox,#svg{height:90mm}
+ .kingman{margin-top:6px;padding-top:6px;display:flex;gap:10px;align-items:flex-start;break-inside:avoid}
+ .kingman .kh{display:none}
+ .kingman svg{flex:0 0 58mm;max-width:58mm!important}
+ .kingman .kn{font-size:9px;line-height:1.4;margin:0;max-width:none}
 }</style></head><body><div class="wrap">
 <h1 id="h1">Fragmentation and deep work</h1>
 <p class="sub" id="sub"></p>
@@ -116,8 +124,9 @@ const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).tri
 const DISC=["Automation","ETO mechanical","Electrical","Mechanical","HMI","Documentation","Other"];
 const DCOL={"Automation":"--d1","ETO mechanical":"--d2","Electrical":"--d3","Mechanical":"--d4","HMI":"--d5","Documentation":"--d6","Other":"--d7"};
 const QUAD=["Protected","At risk","Churn","Steady"];
-const UTQ=["At or above 85%","Below 85%"];
-const UTCOL={"At or above 85%":"--qProt","Below 85%":"--qChurn"};
+const UTQ=["Below 70%","70 to 85%","At or above 85%"];
+const UTCOL={"Below 70%":"--qChurn","70 to 85%":"--d1","At or above 85%":"--qProt"};
+const KINGMAN=`<div class="kingman"><div class="kh">Why a ceiling exists at all</div><svg viewBox="0 0 330 150" width="100%" style="max-width:360px;display:block" role="img" aria-label="Relative waiting time against utilisation. The curve is flat to about 70 per cent, rises through the 70 to 85 per cent band, and turns near vertical above 85 per cent."><line x1="38" y1="96.0" x2="320" y2="96.0" stroke="var(--line)" stroke-width="1"/><text x="32" y="99.5" text-anchor="end" font-size="10.5" fill="var(--ink3)">5x</text><line x1="38" y1="68.0" x2="320" y2="68.0" stroke="var(--line)" stroke-width="1"/><text x="32" y="71.5" text-anchor="end" font-size="10.5" fill="var(--ink3)">10x</text><line x1="38" y1="40.0" x2="320" y2="40.0" stroke="var(--line)" stroke-width="1"/><text x="32" y="43.5" text-anchor="end" font-size="10.5" fill="var(--ink3)">15x</text><line x1="38" y1="12.0" x2="320" y2="12.0" stroke="var(--line)" stroke-width="1"/><text x="32" y="15.5" text-anchor="end" font-size="10.5" fill="var(--ink3)">20x</text><rect x="158.0" y="12" width="90.0" height="112" fill="var(--d1)" opacity=".07"/><rect x="248.0" y="12" width="72.0" height="112" fill="var(--qRisk)" opacity=".07"/><polyline points="38.0,118.4 44.0,118.2 50.0,117.9 56.0,117.7 62.0,117.4 68.0,117.2 74.0,116.9 80.0,116.6 86.0,116.3 92.0,115.9 98.0,115.6 104.0,115.2 110.0,114.9 116.0,114.5 122.0,114.0 128.0,113.6 134.0,113.1 140.0,112.6 146.0,112.1 152.0,111.5 158.0,110.9 164.0,110.3 170.0,109.6 176.0,108.9 182.0,108.1 188.0,107.2 194.0,106.3 200.0,105.3 206.0,104.1 212.0,102.9 218.0,101.6 224.0,100.1 230.0,98.5 236.0,96.7 242.0,94.6 248.0,92.3 254.0,89.6 260.0,86.5 266.0,82.9 272.0,78.7 278.0,73.6 284.0,67.4 290.0,59.6 296.0,49.6 302.0,36.3 308.0,17.6 314.0,12.0 320.0,12.0" fill="none" stroke="var(--d2)" stroke-width="2" stroke-linejoin="round"/><line x1="38" y1="124" x2="320" y2="124" stroke="var(--ink3)" stroke-width="1"/><line x1="38.0" y1="124" x2="38.0" y2="128" stroke="var(--line)" stroke-width="1"/><text x="38.0" y="140" text-anchor="middle" font-size="10.5" fill="var(--ink3)">50%</text><line x1="158.0" y1="124" x2="158.0" y2="128" stroke="var(--line)" stroke-width="1"/><text x="158.0" y="140" text-anchor="middle" font-size="10.5" fill="var(--ink3)">70%</text><line x1="248.0" y1="124" x2="248.0" y2="128" stroke="var(--line)" stroke-width="1"/><text x="248.0" y="140" text-anchor="middle" font-size="10.5" fill="var(--ink3)">85%</text><line x1="308.0" y1="124" x2="308.0" y2="128" stroke="var(--line)" stroke-width="1"/><text x="308.0" y="140" text-anchor="middle" font-size="10.5" fill="var(--ink3)">95%</text><text x="38" y="22" font-size="10.5" fill="var(--ink3)">relative waiting time</text></svg><p class="kn">Queueing theory gives waiting time as proportional to utilisation divided by one minus utilisation. At 70% that factor is 2.3, at 85% it is 5.7, at 95% it is 19. The curve is nearly flat across the middle and then turns vertical, which is why any system with variable work has a practical ceiling below 100%. Development work is more variable than factory work, so the effect is stronger, not weaker. <b>This curve is about load, and the axis above is not a load measure</b>: booked over available records how completely people fill in their week, and it saturates near 100% whatever the queue. Tested here, it carries almost no relationship to interrupted work (+0.11 across engineers, +0.20 across departments). The queueing argument does attach to the multitasking tab, where the measured optimum and this organisation\u0027s own data agree.</p></div>`;
 const QUADC=["Long tenure, high skill","Long tenure, lower skill","Short tenure, high skill","Short tenure, lower skill"];
 const QCCOL={"Long tenure, high skill":"--qProt","Long tenure, lower skill":"--qChurn","Short tenure, high skill":"--d1","Short tenure, lower skill":"--d4"};
 const QCOL={"Protected":"--qProt","At risk":"--qRisk","Churn":"--qChurn","Steady":"--qSteady"};Object.assign(QCOL,UTCOL);
@@ -126,7 +135,7 @@ const SPEC={
  get A(){const M={
   sw:{x:d=>d.sw, xlab:"Switching: project codes booked per working day", xmin:0.9, vx:2.0, note:"Switching is the mean number of distinct project codes booked on one working day. Deep work is the share of hours on the Product Development and Techno Development catalogues, as against PDAL, order fulfilment and service. The dashed lines at 2.0 a day and 18% cut the field into four. Bubble size is hours booked, which is independent of both axes: against switching r = -0.11, against deep work r = +0.07."},
   pc:{x:d=>d.pc, xlab:"Changes in prioritisation: share of development projects stopped and restarted", xmin:0, vx:25, xstep:10, xpct:true, note:"A change in prioritisation is a development project this person booked, stopped for a whole month or more, then picked up again. Gaps are split by shape: one long gap counts as a likely phase pause, such as a tollgate, a prototype build or a supplier lead time, and is excluded. Repeated gaps, or a single one-month gap, count as an interruption. Across the measured population 266 of 1,221 development projects were interrupted, 380 times in all, with a further 171 single long pauses set aside. The axis is the share of a person's own development projects that were interrupted; the dashed line sits at 25%. This measures something switching does not: the two correlate at r = -0.03."},
-  ut:{x:d=>d.ut, xlab:"Productivity: hours booked against hours available", xmin:40, vx:85, xstep:10, xpct:true, note:"Productivity is the hours this person booked against the hours they were available to work. Available hours come from the Finance productivity workbook, which sets them per cost centre from contractual days and hours a day: 1,512 a year at Octeville, 1,680 at Parma, Mantova and Verona, 1,736 at Pune, 1,800 at Beijing. Each person's figure is scaled by their part-time factor and pro-rated across 217 of the 261 weekdays in 2026. The dashed line sits at 85%, the level Finance reports for the organisation. Read it as directional: 53 people book more than their available hours, which is overtime or a part-time factor recorded as of today rather than averaged over the year, and the denominator here is available hours where Finance uses hours actually present."}}[xmode]||{};
+  ut:{x:d=>d.ut, xlab:"Productivity: hours booked against hours available", xmin:40, vx:85, xb:70, xstep:10, xpct:true, note:"Productivity is the hours this person booked against the hours they were available to work. Available hours come from the Finance productivity workbook, which sets them per cost centre from contractual days and hours a day: 1,512 a year at Octeville, 1,680 at Parma, Mantova and Verona, 1,736 at Pune, 1,800 at Beijing. Each person's figure is scaled by their part-time factor and pro-rated across 217 of the 261 weekdays in 2026. The three bands are below 70%, 70 to 85% and at or above 85%; Finance reports 85% for the organisation. Read the axis as booking completeness, not as load. Queueing theory predicts that a unit running hot queues work, but that prediction does not attach to this measure and does not hold in this data: the correlation between productivity and the interruption rate is +0.11 across these engineers and +0.20 across departments, and the middle band carries the highest interruption rate of the three, not the top one. Booked over available saturates near 100% by construction, because people book their whole week to something. Read it as directional at the top end too: 53 people book more than their available hours, which is overtime or a part-time factor recorded as of today rather than averaged over the year."}}[xmode]||{};
   return Object.assign({y:d=>d.pdtd, size:d=>d.h, col:d=>cssv(QCOL[quadOf(d)]), vy:18,
    ylab:"Deep work: share of hours on PD and TD", sizelab:"Bubble size: hours booked"}, M);},
  C:{x:d=>d.ten, y:d=>d.skill, size:d=>d.h, col:d=>cssv(QCCOL[d.q]||"--d7"),
@@ -135,9 +144,9 @@ const SPEC={
     note:"Every contractor present today, one bubble each. Tenure runs from the hire date in the resource roster to today, rounded to the half year. The dashed lines at three years and skill 4 split the population into four groups. Bubble size is productive hours a year. Contractors book to pooled vendor accounts, never under their own name, so none carries a switching or interruption figure and none appears on the other two tabs. That is a limit of the booking system, not of this roster."},
  B:{x:d=>d.mt, y:d=>d.skill, size:d=>d.sust, col:d=>cssv(DCOL[d.disc]||"--d7"),
     xlab:"Multitasking: development projects carried at once", ylab:"Skill level, 0 to 5",
-    xmin:0, vx:5, vy:null, sizelab:"Bubble size: PDAL and order fulfilment, as a share of that plus PD and TD",
-    note:"Multitasking is the median number of development projects carried inside one month; the dashed line at 5 is where carrying more starts to cost more than it delivers. Skill level is the 0 to 5 rating held in the resource roster, hours-weighted when several people are grouped. Bubble size is PDAL and order fulfilment taken against PD and TD: of the hours on those four catalogues, the share on the first two. Service, line improvement and line conversion sit outside the ratio, which is why it is not simply the complement of the deep-work axis on the other chart. The three dimensions are near-independent: multitasking against skill r = +0.21, multitasking against size r = -0.07, skill against size r = -0.07."}};
-function quadOf(d){if(chart==="A"&&xmode==="ut")return (d.ut>=85?"At or above 85%":"Below 85%");const q=(x,hi)=>x>hi?(d.pdtd>=18?"At risk":"Churn"):(d.pdtd>=18?"Protected":"Steady");if(chart==="A"&&xmode==="pc")return q(d.pc,24.999);return d.quad||q(d.sw,2);}
+    xmin:0, vx:5.16, vy:null, xci:[3.57,6.19], sizelab:"Bubble size: PDAL and order fulfilment, as a share of that plus PD and TD",
+    note:"Multitasking is the median number of development projects carried inside one month. The dashed line sits at 5.16 projects with a shaded band from 3.57 to 6.19: that is the turning point of the inverted U between simultaneous projects and on-time delivery, measured on 9,649 project-month-employee observations inside another equipment manufacturer of comparable size, not a threshold chosen here. This organisation's own working threshold of 5 falls inside the band. In this data each extra development project adds 3.8 points to the share of a person's development projects that get stopped and restarted, across 245 engineers, and the 19 people at or above 5 run a 27.2% interruption rate against 17.6% below it. Skill level is the 0 to 5 rating held in the resource roster, hours-weighted when several people are grouped. Bubble size is PDAL and order fulfilment taken against PD and TD: of the hours on those four catalogues, the share on the first two. Service, line improvement and line conversion sit outside the ratio, which is why it is not simply the complement of the deep-work axis on the other chart. The three dimensions are near-independent: multitasking against skill r = +0.21, multitasking against size r = -0.07, skill against size r = -0.07."}};
+function quadOf(d){if(chart==="A"&&xmode==="ut")return (d.ut>=85?"At or above 85%":(d.ut>=70?"70 to 85%":"Below 70%"));const q=(x,hi)=>x>hi?(d.pdtd>=18?"At risk":"Churn"):(d.pdtd>=18?"Protected":"Steady");if(chart==="A"&&xmode==="pc")return q(d.pc,24.999);return d.quad||q(d.sw,2);}
 function rows(){
  if(chart==="C"){let s=EXT.rows;
   if(filt!=="all")s=s.filter(d=>d.q===filt||d.loc===filt||d.sup===filt);
@@ -149,7 +158,9 @@ function rows(){
  return s;}
 function tiles(){
  const pcm=(chart==="A"&&xmode==="pc"), utm=(chart==="A"&&xmode==="ut"), q=pcm?T.quadpc:T.quad;
- const A=utm?[[T.utn,"engineers with a productivity figure, of "+T.people],  [T.ut.toFixed(1)+"%","hours booked against hours available, all of them together"],  [T.utlo,"below 70%: the hours they book fall well short of their available time"],  [T.uthi,"above 100%: overtime, or a part-time factor recorded as of today"]] :[[T.people,"engineers measured by name"],  [q.Protected||0,pcm?"protected: deep work, priorities held":"in the protected quadrant: deep work, low switching"],  [q["At risk"]||0,pcm?"at risk: deep work, projects repeatedly stopped":"at risk: deep work while being interrupted"],  [q.Churn||0,pcm?"churn: projects stopped and no deep work":"in churn: interrupted and no deep work"]];
+ const ub=DATA.per.filter(d=>d.ut!==null&&d.ut!==undefined);
+ const nb1=ub.filter(d=>d.ut<70).length, nb2=ub.filter(d=>d.ut>=70&&d.ut<85).length, nb3=ub.filter(d=>d.ut>=85).length;
+ const A=utm?[[T.ut.toFixed(1)+"%","hours booked against hours available, all "+T.utn+" measured engineers together"],  [nb1,"below 70%: booked time falls well short of available time"],  [nb2,"70 to 85%: the band Finance reports the organisation around"],  [nb3,"at or above 85%, including "+T.uthi+" above 100%"]] :[[T.people,"engineers measured by name"],  [q.Protected||0,pcm?"protected: deep work, priorities held":"in the protected quadrant: deep work, low switching"],  [q["At risk"]||0,pcm?"at risk: deep work, projects repeatedly stopped":"at risk: deep work while being interrupted"],  [q.Churn||0,pcm?"churn: projects stopped and no deep work":"in churn: interrupted and no deep work"]];
  const B=[[T.skillmean.toFixed(2),"hours-weighted mean skill level, of 5"],[T.people,"engineers, in "+T.teams+" teams and "+T.depts+" departments"],
    ["4.32","mean skill in automation, the highest discipline"],["3.35","mean skill in mechanical, the lowest of the big three"]];
   const qc=EXT.tot.q, C=[[EXT.tot.n,"contractors on site today, of "+EXT.tot.allext+" on the roster"],
@@ -196,7 +207,12 @@ function draw(){
    .forEach(q=>{s+=`<text x="${q[1]}" y="${q[2]}" text-anchor="${q[3]}" font-size="12.5" font-weight="500" fill="${cssv(q[4])}">${q[0]}</text>`;});
  }
  if(chart==="A"&&xmode==="ut"){
-  s+=`<rect x="${M.l}" y="${M.t}" width="${X(sp.vx)-M.l}" height="${Hh-M.b-M.t}" fill="${cssv('--qChurn')}" opacity=".06"/>`;
+  s+=`<rect x="${M.l}" y="${M.t}" width="${X(sp.xb)-M.l}" height="${Hh-M.b-M.t}" fill="${cssv('--qChurn')}" opacity=".085"/>`;
+  s+=`<rect x="${X(sp.xb)}" y="${M.t}" width="${X(sp.vx)-X(sp.xb)}" height="${Hh-M.b-M.t}" fill="${cssv('--d1')}" opacity=".055"/>`;
+ }
+ if(chart==="B"&&sp.xci){
+  s+=`<rect x="${X(sp.xci[0])}" y="${M.t}" width="${X(sp.xci[1])-X(sp.xci[0])}" height="${Hh-M.b-M.t}" fill="${cssv('--qRisk')}" opacity=".055"/>`;
+  s+=`<text x="${(X(sp.xci[0])+X(sp.xci[1]))/2}" y="${Hh-M.b-10}" text-anchor="middle" font-size="12" font-weight="500" fill="${cssv('--ink3')}">measured optimum, 3.6 to 6.2 projects</text>`;
  }
  if(chart==="A"&&xmode!=="ut"){
   s+=`<rect x="${M.l}" y="${M.t}" width="${X(sp.vx)-M.l}" height="${Y(sp.vy)-M.t}" fill="${cssv('--qProt')}" opacity=".05"/>`;
@@ -204,7 +220,7 @@ function draw(){
   s+=`<rect x="${X(sp.vx)}" y="${Y(sp.vy)}" width="${W-M.r-X(sp.vx)}" height="${Hh-M.b-Y(sp.vy)}" fill="${cssv('--qChurn')}" opacity=".06"/>`;
  }
  if(chart==="A"){
-  const qq=(chart==="A"&&xmode==="ut")?[["Below 85%",M.l+10,M.t+17,"start"],["At or above 85%",W-M.r-10,M.t+17,"end"]]
+  const qq=(chart==="A"&&xmode==="ut")?[["Below 70%",M.l+10,M.t+17,"start"],["70 to 85%",(X(sp.xb)+X(sp.vx))/2,M.t+17,"middle"],["At or above 85%",W-M.r-10,M.t+17,"end"]]
    :[["Protected",M.l+10,M.t+17,"start"],["At risk",W-M.r-10,M.t+17,"end"],
             ["Churn",W-M.r-10,Y(sp.vy)+18,"end"],["Steady running",M.l+10,Y(sp.vy)+18,"start"]];
   qq.forEach(q=>{s+=`<text x="${q[1]}" y="${q[2]}" text-anchor="${q[3]}" font-size="12.5" font-weight="500" fill="${cssv(QCOL[q[0]]||'--qSteady')}" opacity=".95">${q[0]}</text>`;});
@@ -217,6 +233,7 @@ function draw(){
  for(let v=Math.ceil(sp.xmin/xstep)*xstep;v<=maxX;v+=xstep){const x=X(v);if(x>W-M.r)break;
   s+=`<text x="${x}" y="${Hh-M.b+20}" text-anchor="middle" font-size="12" fill="${cssv('--ink3')}">${sp.xpct?Math.round(v)+"%":((chart==="B"||chart==="C")?v:v.toFixed(1))}</text>`;}
  if(sp.vx<maxX){s+=`<line x1="${X(sp.vx)}" y1="${M.t}" x2="${X(sp.vx)}" y2="${Hh-M.b}" stroke="${cssv('--qRisk')}" stroke-width="1.4" stroke-dasharray="5 4"/>`;}
+ if(sp.xb!==undefined){s+=`<line x1="${X(sp.xb)}" y1="${M.t}" x2="${X(sp.xb)}" y2="${Hh-M.b}" stroke="${cssv('--qRisk')}" stroke-width="1.4" stroke-dasharray="5 4"/>`;}
  if(sp.vy!==null){s+=`<line x1="${M.l}" y1="${Y(sp.vy)}" x2="${W-M.r}" y2="${Y(sp.vy)}" stroke="${cssv('--qRisk')}" stroke-width="1.4" stroke-dasharray="5 4"/>`;}
  s+=`<line x1="${M.l}" y1="${Hh-M.b}" x2="${W-M.r}" y2="${Hh-M.b}" stroke="${cssv('--ink3')}" stroke-width="1"/>`;
  s+=`<line x1="${M.l}" y1="${M.t}" x2="${M.l}" y2="${Hh-M.b}" stroke="${cssv('--ink3')}" stroke-width="1"/>`;
@@ -245,7 +262,7 @@ const EXPLAIN={
   <li><b>Bottom to top</b> is deep work: the share of their hours on Product Development and Techno Development, as against PDAL, order fulfilment and service. Higher means more new work. The dashed line sits at 18%.</li>
   <li><b>Bubble size</b> is hours booked, so a large bubble is a large slice of the year's effort.</li>
   <li><b>A dark ring</b> marks a team or department that is more than a quarter contractor on the roster, and a thicker ring more than half. Contractors book to pooled vendor accounts, so the ring also shows roughly how much of that unit never appears as a bubble of its own. Rings do not appear in the people view, where everyone shown is internal.</li>
-  <li><b>Colour</b> is the quadrant: <b style="color:var(--qProt)">Protected</b> does deep work without interruption, <b style="color:var(--qRisk)">At risk</b> does deep work while being interrupted, <b style="color:var(--qChurn)">Churn</b> is interrupted with no deep work, <b style="color:var(--qSteady)">Steady running</b> is neither.</li></ul>`,
+  <li>%%COLOUR%%</li></ul>`,
 C:`<b>How to read this chart.</b> Each bubble is one contractor on site today.
   <ul><li><b>Left to right</b> is tenure, the years since their hire date in the roster. The dashed line sits at three years, past which a contractor is embedded rather than a temporary resource.</li>
   <li><b>Bottom to top</b> is their skill level, the same 0 to 5 roster rating used on the other tabs.</li>
@@ -253,7 +270,7 @@ C:`<b>How to read this chart.</b> Each bubble is one contractor on site today.
   <li><b>Colour</b> is the quadrant the two lines imply. <b style="color:var(--qProt)">Long tenure, high skill</b>: years on site and skill 4 or above, capability embedded in all but contract. <b style="color:var(--qChurn)">Long tenure, lower skill</b>: embedded for years without building critical capability. <b style="color:var(--d1)">Short tenure, high skill</b>: skilled and recent, the arrangement working as designed. <b style="color:var(--d4)">Short tenure, lower skill</b>: the most movable work.</li>
   <b>These people carry no switching or multitasking figure</b>, because contractors book to pooled accounts and never under their own name, which is why they appear on this tab only.`,
  B:`<b>How to read this chart.</b> Each bubble is one person, team or department, depending on the view above.
-  <ul><li><b>Left to right</b> is multitasking: how many development projects they carry inside one month. The dashed line sits at 5, where carrying more starts to cost more than it delivers.</li>
+  <ul><li><b>Left to right</b> is multitasking: how many development projects they carry inside one month. The dashed line sits at <b>5.16 projects</b> and the shaded band runs from 3.57 to 6.19. That is not a threshold chosen here: it is the measured turning point of the inverted U between simultaneous projects and on-time delivery, from 9,649 project-month-employee observations across 42 development projects and 580 engineers inside another equipment manufacturer of comparable size (<a href="https://doi.org/10.1002/smj.3443" target="_blank" rel="noopener">Colicev, Hakkarainen and Pedersen 2022</a>). This organisation's own working threshold of 5 falls inside the band. In this organisation's data each extra development project adds <b>3.8 points</b> to the share of a person's development projects that get stopped and restarted, and the 19 people at or above 5 projects run a <b>27.2%</b> interruption rate against <b>17.6%</b> below it.</li>
   <li><b>Bottom to top</b> is skill level, the 0 to 5 rating held in the resource roster. Grouped views are weighted by hours, so a team's position reflects where its hours sit, not a headcount average.</li>
   <li><b>Bubble size</b> is PDAL and order fulfilment measured against PD and TD: of the hours booked to those four catalogues, the share going to the first two. 100% means none of their time reaches new development, 0% means all of it does. Service, line improvement and line conversion are excluded from both sides, so the two always sum to 100.</li>
   <li><b>Colour</b> is the discipline, taken from the roster's simplified position.</li></ul>`};
@@ -265,7 +282,7 @@ function legend(minS,maxS){
  s+=`<span style="color:var(--ink3)">${SPEC[chart].sizelab}: ${f(minS)} to ${f(maxS)}</span>`;
  if(chart!=="C"&&unit!=="per")s+=`<span style="color:var(--ink3)">&nbsp;&nbsp;Dark ring: over 25% contractors, thick ring over 50%</span>`;
  document.getElementById("leg").innerHTML=s;
- document.getElementById("explain").innerHTML=EXPLAIN[chart].replace("%%XAXIS%%",(chart==="A"&&xmode==="ut")?"<b>Left to right</b> is productivity: the hours booked against the hours available, on the Finance workbook's per-site basis. Further right means more of the available time is booked to a project. The dashed line sits at 85%, the level Finance reports for the organisation. People with no figure are hidden in this view: joiners and leavers mid-year, and everyone who books to a pooled account.":(chart==="A"&&xmode==="pc")?"<b>Left to right</b> is changes in prioritisation: the share of their development projects that were stopped for a month or more and then restarted. A single long gap is treated as a likely phase pause, such as a tollgate or a prototype build, and is left out; repeated or one-month gaps count. Further right means priorities moved under them more often. The dashed line sits at 25%.":"<b>Left to right</b> is switching: how many different project codes they book on an average working day. Further right means more fragmented. The dashed line sits at 2.0.");
+ document.getElementById("explain").innerHTML=EXPLAIN[chart].replace("%%XAXIS%%",(chart==="A"&&xmode==="ut")?"<b>Left to right</b> is productivity: the hours booked against the hours available, on the Finance workbook's per-site basis. The three bands are <b style='color:var(--qChurn)'>below 70%</b>, <b style='color:var(--d1)'>70 to 85%</b> and <b style='color:var(--qProt)'>at or above 85%</b>, with 85% the level Finance reports for the organisation. The bands measure how completely people book their week, not how hard the unit is being run, so a band further right is not a band under more pressure. The curve below says why that distinction matters. People with no figure are hidden in this view: joiners and leavers mid-year, and everyone who books to a pooled account.":(chart==="A"&&xmode==="pc")?"<b>Left to right</b> is changes in prioritisation: the share of their development projects that were stopped for a month or more and then restarted. A single long gap is treated as a likely phase pause, such as a tollgate or a prototype build, and is left out; repeated or one-month gaps count. Further right means priorities moved under them more often. The dashed line sits at 25%.":"<b>Left to right</b> is switching: how many different project codes they book on an average working day. Further right means more fragmented. The dashed line sits at 2.0.").replace("%%COLOUR%%",utm?"<b>Colour</b> is the band: <b style=\"color:var(--qChurn)\">below 70%</b>, <b style=\"color:var(--d1)\">70 to 85%</b>, <b style=\"color:var(--qProt)\">at or above 85%</b>. The colours mark where a unit sits, not how well it is doing: a unit in the top band may simply be booking its week completely.":"<b>Colour</b> is the quadrant: <b style=\"color:var(--qProt)\">Protected</b> does deep work without interruption, <b style=\"color:var(--qRisk)\">At risk</b> does deep work while being interrupted, <b style=\"color:var(--qChurn)\">Churn</b> is interrupted with no deep work, <b style=\"color:var(--qSteady)\">Steady running</b> is neither.")+(utm?KINGMAN:"");
 }
 function showTip(e,d){
  if(!d)return;const t=document.getElementById("tip"),box=e.target.closest(".chartbox").getBoundingClientRect();
@@ -315,7 +332,7 @@ function fbtns(){
    const sup=Object.entries(EXT.rows.reduce((a,r)=>(a[r.sup]=(a[r.sup]||0)+1,a),{}))
      .filter(e=>e[1]>=4).sort((a,b)=>b[1]-a[1]).map(e=>e[0]);
    keys=QUADC.concat(sites).concat(sup);}
- else keys=chart==="B"?DISC:QUAD;
+ else keys=chart==="B"?DISC:((chart==="A"&&xmode==="ut")?UTQ:QUAD);
  document.getElementById("fbtns").innerHTML=`<button data-f="all">All</button> `+
   keys.map(k=>`<button data-f="${k}">${k}</button>`).join(" ");
  document.querySelectorAll("#fbtns button").forEach(b=>b.onclick=()=>{filt=b.dataset.f;sync();});
@@ -353,12 +370,13 @@ document.getElementById("bTab").onclick=()=>{tab=!tab;sync();};
 document.querySelectorAll("button[data-t]").forEach(b=>b.onclick=()=>{thr=+b.dataset.t;sync();});
 function buildReport(){
  const UN={per:"People",team:"Teams",dep:"Departments"};
- const ax=chart==="A"?(xmode==="pc"?"Changes in prioritisation":"Switching"):"fixed for this chart";
+ const AXN={sw:"Switching",pc:"Changes in prioritisation",ut:"Productivity: hours booked against hours available, in three bands (below 70%, 70 to 85%, at or above 85%)"};
+ const ax=chart==="A"?AXN[xmode]:"fixed for this chart";
 
  const when=new Date().toLocaleString("en-GB",{dateStyle:"long",timeStyle:"short"});
  const rowsN=rows().length;
  const r=[["View",UN[unit]+", "+rowsN+" plotted"],["Horizontal axis",ax],
-  ["Quadrant filter",filt==="all"?"none":filt],
+  [(chart==="A"&&xmode==="ut")?"Band filter":"Quadrant filter",filt==="all"?"none":filt],
   ["PDAL and OF filter",thr?("under "+thr+"% of PD and TD"):"none"],
 
   ["Source","Engineering YTD hours export, January to October 2026: 65,158 bookings, 423,223 hours, 3,290 project codes"],
