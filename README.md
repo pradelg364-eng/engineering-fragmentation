@@ -131,6 +131,35 @@ barely does, but none reaches significance in an interaction model (p = 0.81, 0.
 and 0.16), and only 19 people sit above the turning point, so the split-half cells
 are too small to call. They are therefore **not** drawn on the charts.
 
+### A load measure that behaves like load
+
+A fourth horizontal axis, **portfolio load**, was added: the number of distinct
+development projects a unit had live in an average month, divided by the number
+of its people who booked development hours in an average month. It is the only
+measure here with a real capacity denominator, and it is the only one that
+behaves the way queueing theory says load should. It tracks the interruption
+rate at rho = +0.54 (p = 0.003) across the 28 teams, and at rho = +0.33
+(p = 0.064) across the 32 departments, where several units hold only one to
+three people and add noise. Booked-over-available manages +0.20 on the same
+outcome.
+
+Across the 25 teams of four or more people, hours-weighted, each extra project
+per engineer goes with 4.9 more points of interrupted development work. Teams at
+or above 1.5 projects per engineer run 24.6% against 19.3% below. Individuals are
+not plotted on this axis, because one person has no capacity denominator of their
+own.
+
+### What separates the middle productivity band
+
+A panel under the productivity chart shows why the three bands are not a load
+effect. Interrupted development work runs 13.2% below 70%, **25.0%** between 70
+and 85%, and 18.9% at or above 85%. A load effect would climb left to right; this
+does not. Multitasking is almost flat across the bands (2.35, 2.70, 2.25), so the
+middle band is not carrying more projects either. What separates it is deep work:
+the middle band puts **7.7%** of its hours on PD and TD against 20.3% in the top
+band, the lowest in the organisation. That is fragmentation, not overload, and it
+takes a different remedy.
+
 ### Limits you should know about
 
 This is **pseudonymised, not anonymous**. Some teams hold only a handful of

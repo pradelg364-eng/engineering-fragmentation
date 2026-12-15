@@ -7905,7 +7905,10 @@
    "unmeas": 20.0,
    "ut": 88.7,
    "utb": 14865,
-   "uta": 16752
+   "uta": 16752,
+   "pl": 1.15,
+   "plp": 10.7,
+   "ple": 9.3
   },
   {
    "name": "Team 02",
@@ -7936,7 +7939,10 @@
    "unmeas": 31.8,
    "ut": 92.4,
    "utb": 25558,
-   "uta": 27654
+   "uta": 27654,
+   "pl": 1.04,
+   "plp": 28.7,
+   "ple": 27.7
   },
   {
    "name": "Team 03",
@@ -7967,7 +7973,10 @@
    "unmeas": 53.8,
    "ut": 78.5,
    "utb": 6355,
-   "uta": 8098
+   "uta": 8098,
+   "pl": 1.06,
+   "plp": 3.5,
+   "ple": 3.3
   },
   {
    "name": "Team 04",
@@ -7998,7 +8007,10 @@
    "unmeas": 31.0,
    "ut": 98.6,
    "utb": 33021,
-   "uta": 33504
+   "uta": 33504,
+   "pl": 0.84,
+   "plp": 23.1,
+   "ple": 27.4
   },
   {
    "name": "Team 05",
@@ -8029,7 +8041,10 @@
    "unmeas": 26.9,
    "ut": 93.6,
    "utb": 20896,
-   "uta": 22336
+   "uta": 22336,
+   "pl": 1.08,
+   "plp": 11.1,
+   "ple": 10.3
   },
   {
    "name": "Team 06",
@@ -8060,7 +8075,10 @@
    "unmeas": 33.3,
    "ut": 86.9,
    "utb": 12017,
-   "uta": 13821
+   "uta": 13821,
+   "pl": 2.06,
+   "plp": 17.3,
+   "ple": 8.4
   },
   {
    "name": "Team 07",
@@ -8091,7 +8109,10 @@
    "unmeas": 46.7,
    "ut": 91.6,
    "utb": 8062,
-   "uta": 8799
+   "uta": 8799,
+   "pl": 1.32,
+   "plp": 9.6,
+   "ple": 7.3
   },
   {
    "name": "Team 08",
@@ -8153,7 +8174,10 @@
    "unmeas": 28.6,
    "ut": 100.0,
    "utb": 6699,
-   "uta": 6702
+   "uta": 6702,
+   "pl": 2.08,
+   "plp": 10.0,
+   "ple": 4.8
   },
   {
    "name": "Team 10",
@@ -8184,7 +8208,10 @@
    "unmeas": 33.3,
    "ut": 91.3,
    "utb": 4589,
-   "uta": 5028
+   "uta": 5028,
+   "pl": 1.4,
+   "plp": 2.3,
+   "ple": 1.7
   },
   {
    "name": "Team 11",
@@ -8215,7 +8242,10 @@
    "unmeas": 50.0,
    "ut": 87.9,
    "utb": 8592,
-   "uta": 9772
+   "uta": 9772,
+   "pl": 1.2,
+   "plp": 5.5,
+   "ple": 4.6
   },
   {
    "name": "Team 12",
@@ -8246,7 +8276,10 @@
    "unmeas": 45.5,
    "ut": 90.0,
    "utb": 6279,
-   "uta": 6980
+   "uta": 6980,
+   "pl": 0.85,
+   "plp": 4.7,
+   "ple": 5.5
   },
   {
    "name": "Team 13",
@@ -8277,7 +8310,10 @@
    "unmeas": 21.4,
    "ut": 86.0,
    "utb": 13213,
-   "uta": 15356
+   "uta": 15356,
+   "pl": 1.1,
+   "plp": 4.3,
+   "ple": 3.9
   },
   {
    "name": "Team 14",
@@ -8308,7 +8344,10 @@
    "unmeas": 0.0,
    "ut": 76.5,
    "utb": 1068,
-   "uta": 1396
+   "uta": 1396,
+   "pl": 2.8,
+   "plp": 2.8,
+   "ple": 1.0
   },
   {
    "name": "Team 15",
@@ -8339,7 +8378,10 @@
    "unmeas": 0.0,
    "ut": 68.9,
    "utb": 1925,
-   "uta": 2792
+   "uta": 2792,
+   "pl": 3.61,
+   "plp": 6.5,
+   "ple": 1.8
   },
   {
    "name": "Team 16",
@@ -8370,7 +8412,10 @@
    "unmeas": 52.2,
    "ut": 73.1,
    "utb": 8579,
-   "uta": 11730
+   "uta": 11730,
+   "pl": 1.57,
+   "plp": 14.8,
+   "ple": 9.4
   },
   {
    "name": "Team 17",
@@ -8401,7 +8446,10 @@
    "unmeas": 50.0,
    "ut": 79.6,
    "utb": 2383,
-   "uta": 2992
+   "uta": 2992,
+   "pl": 2.31,
+   "plp": 3.7,
+   "ple": 1.6
   },
   {
    "name": "Team 18",
@@ -8432,7 +8480,10 @@
    "unmeas": 61.1,
    "ut": 89.4,
    "utb": 6739,
-   "uta": 7542
+   "uta": 7542,
+   "pl": 2.0,
+   "plp": 12.8,
+   "ple": 6.4
   },
   {
    "name": "Team 19",
@@ -8463,7 +8514,10 @@
    "unmeas": 0.0,
    "ut": 81.1,
    "utb": 5098,
-   "uta": 6285
+   "uta": 6285,
+   "pl": 1.65,
+   "plp": 3.8,
+   "ple": 2.3
   },
   {
    "name": "Team 20",
@@ -8494,7 +8548,10 @@
    "unmeas": 33.3,
    "ut": 93.9,
    "utb": 3541,
-   "uta": 3771
+   "uta": 3771,
+   "pl": 1.3,
+   "plp": 3.9,
+   "ple": 3.0
   },
   {
    "name": "Team 21",
@@ -8525,7 +8582,10 @@
    "unmeas": 33.3,
    "ut": 98.6,
    "utb": 9911,
-   "uta": 10056
+   "uta": 10056,
+   "pl": 1.03,
+   "plp": 7.2,
+   "ple": 7.0
   },
   {
    "name": "Team 22",
@@ -8556,7 +8616,10 @@
    "unmeas": 40.0,
    "ut": 89.5,
    "utb": 7495,
-   "uta": 8376
+   "uta": 8376,
+   "pl": 1.32,
+   "plp": 7.9,
+   "ple": 6.0
   },
   {
    "name": "Team 23",
@@ -8587,7 +8650,10 @@
    "unmeas": 43.5,
    "ut": 81.8,
    "utb": 14052,
-   "uta": 17175
+   "uta": 17175,
+   "pl": 1.61,
+   "plp": 18.0,
+   "ple": 11.2
   },
   {
    "name": "Team 24",
@@ -8618,7 +8684,10 @@
    "unmeas": 0.0,
    "ut": 96.8,
    "utb": 8109,
-   "uta": 8376
+   "uta": 8376,
+   "pl": 1.1,
+   "plp": 3.4,
+   "ple": 3.1
   },
   {
    "name": "Team 25",
@@ -8649,7 +8718,10 @@
    "unmeas": 28.6,
    "ut": 97.1,
    "utb": 9487,
-   "uta": 9772
+   "uta": 9772,
+   "pl": 1.28,
+   "plp": 12.2,
+   "ple": 9.5
   },
   {
    "name": "Team 26",
@@ -8680,7 +8752,10 @@
    "unmeas": 14.3,
    "ut": 71.7,
    "utb": 5007,
-   "uta": 6980
+   "uta": 6980,
+   "pl": 1.65,
+   "plp": 5.1,
+   "ple": 3.1
   },
   {
    "name": "Team 27",
@@ -8711,7 +8786,10 @@
    "unmeas": 11.1,
    "ut": 87.2,
    "utb": 6942,
-   "uta": 7959
+   "uta": 7959,
+   "pl": 2.88,
+   "plp": 20.7,
+   "ple": 7.2
   },
   {
    "name": "Team 28",
@@ -8742,7 +8820,10 @@
    "unmeas": 16.7,
    "ut": 94.4,
    "utb": 5270,
-   "uta": 5584
+   "uta": 5584,
+   "pl": 2.57,
+   "plp": 11.3,
+   "ple": 4.4
   },
   {
    "name": "Team 29",
@@ -8773,7 +8854,10 @@
    "unmeas": 0.0,
    "ut": 81.5,
    "utb": 12185,
-   "uta": 14960
+   "uta": 14960,
+   "pl": 1.28,
+   "plp": 8.2,
+   "ple": 6.4
   }
  ],
  "dep": [
@@ -8806,7 +8890,10 @@
    "unmeas": 54.8,
    "ut": 89.5,
    "utb": 11248,
-   "uta": 12570
+   "uta": 12570,
+   "pl": 1.84,
+   "plp": 24.1,
+   "ple": 13.1
   },
   {
    "name": "Architecture and Module Owner (Octeville 2)",
@@ -8837,7 +8924,10 @@
    "unmeas": 5.9,
    "ut": 94.9,
    "utb": 14310,
-   "uta": 15084
+   "uta": 15084,
+   "pl": 1.16,
+   "plp": 16.9,
+   "ple": 14.6
   },
   {
    "name": "Automation - HLI-HMI",
@@ -8868,7 +8958,10 @@
    "unmeas": 41.7,
    "ut": 84.4,
    "utb": 6368,
-   "uta": 7542
+   "uta": 7542,
+   "pl": 1.3,
+   "plp": 7.4,
+   "ple": 5.7
   },
   {
    "name": "Automation 4.0",
@@ -8899,7 +8992,10 @@
    "unmeas": 0.0,
    "ut": 87.0,
    "utb": 2188,
-   "uta": 2514
+   "uta": 2514,
+   "pl": 1.5,
+   "plp": 3.0,
+   "ple": 2.0
   },
   {
    "name": "B&S - CTO Equipment & Line Improvement",
@@ -8930,7 +9026,10 @@
    "unmeas": 22.2,
    "ut": 90.2,
    "utb": 7936,
-   "uta": 8799
+   "uta": 8799,
+   "pl": 1.09,
+   "plp": 4.8,
+   "ple": 4.4
   },
   {
    "name": "B&S - CTO Global Technical Documentation",
@@ -8961,7 +9060,10 @@
    "unmeas": 0.0,
    "ut": 50.6,
    "utb": 2543,
-   "uta": 5028
+   "uta": 5028,
+   "pl": 1.0,
+   "plp": 2.1,
+   "ple": 2.1
   },
   {
    "name": "B&S - Documentation",
@@ -8992,7 +9094,10 @@
    "unmeas": 16.7,
    "ut": 95.4,
    "utb": 5995,
-   "uta": 6285
+   "uta": 6285,
+   "pl": 1.36,
+   "plp": 6.4,
+   "ple": 4.7
   },
   {
    "name": "BEA Overwrapping",
@@ -9023,7 +9128,10 @@
    "unmeas": 40.0,
    "ut": 93.9,
    "utb": 3541,
-   "uta": 3771
+   "uta": 3771,
+   "pl": 1.3,
+   "plp": 3.9,
+   "ple": 3.0
   },
   {
    "name": "Beijing - CTO Engineering",
@@ -9054,7 +9162,10 @@
    "unmeas": 0.0,
    "ut": 83.7,
    "utb": 5006,
-   "uta": 5984
+   "uta": 5984,
+   "pl": 1.66,
+   "plp": 5.3,
+   "ple": 3.2
   },
   {
    "name": "Beijing - CTO Engineering EOL",
@@ -9085,7 +9196,10 @@
    "unmeas": 0.0,
    "ut": 80.0,
    "utb": 7179,
-   "uta": 8976
+   "uta": 8976,
+   "pl": 1.78,
+   "plp": 5.7,
+   "ple": 3.2
   },
   {
    "name": "Blowers Automation",
@@ -9116,7 +9230,10 @@
    "unmeas": 36.8,
    "ut": 89.6,
    "utb": 11266,
-   "uta": 12570
+   "uta": 12570,
+   "pl": 1.19,
+   "plp": 12.8,
+   "ple": 10.8
   },
   {
    "name": "Blowers Electrical",
@@ -9147,7 +9264,10 @@
    "unmeas": 57.9,
    "ut": 86.1,
    "utb": 7573,
-   "uta": 8799
+   "uta": 8799,
+   "pl": 2.07,
+   "plp": 15.3,
+   "ple": 7.4
   },
   {
    "name": "CTO Equipment & LI (Parma)",
@@ -9178,7 +9298,10 @@
    "unmeas": 35.3,
    "ut": 86.0,
    "utb": 13213,
-   "uta": 15356
+   "uta": 15356,
+   "pl": 1.1,
+   "plp": 4.3,
+   "ple": 3.9
   },
   {
    "name": "CTO Equipment & LI (Verona)",
@@ -9209,7 +9332,10 @@
    "unmeas": 0.0,
    "ut": 87.9,
    "utb": 3681,
-   "uta": 4188
+   "uta": 4188,
+   "pl": 1.69,
+   "plp": 2.2,
+   "ple": 1.3
   },
   {
    "name": "CTO Equipment & LI (Mantova)",
@@ -9240,7 +9366,10 @@
    "unmeas": 72.7,
    "ut": 79.6,
    "utb": 3335,
-   "uta": 4188
+   "uta": 4188,
+   "pl": 1.44,
+   "plp": 3.6,
+   "ple": 2.5
   },
   {
    "name": "CTO Equipment & LI EOL",
@@ -9271,7 +9400,10 @@
    "unmeas": 27.3,
    "ut": 93.8,
    "utb": 10471,
-   "uta": 11168
+   "uta": 11168,
+   "pl": 1.21,
+   "plp": 5.7,
+   "ple": 4.7
   },
   {
    "name": "Design management Overwrapping",
@@ -9302,7 +9434,10 @@
    "unmeas": 0.0,
    "ut": 98.6,
    "utb": 9911,
-   "uta": 10056
+   "uta": 10056,
+   "pl": 1.03,
+   "plp": 7.2,
+   "ple": 7.0
   },
   {
    "name": "EPI-AE VR TUN AUTO",
@@ -9333,7 +9468,10 @@
    "unmeas": 14.3,
    "ut": 73.3,
    "utb": 3068,
-   "uta": 4188
+   "uta": 4188,
+   "pl": 1.91,
+   "plp": 4.4,
+   "ple": 2.3
   },
   {
    "name": "EPI-DES EOL PC PACK",
@@ -9364,7 +9502,10 @@
    "unmeas": 28.6,
    "ut": 97.1,
    "utb": 9487,
-   "uta": 9772
+   "uta": 9772,
+   "pl": 1.28,
+   "plp": 12.2,
+   "ple": 9.5
   },
   {
    "name": "Equipment and Services Engineering (Parma 1)",
@@ -9395,7 +9536,10 @@
    "unmeas": 29.0,
    "ut": 94.3,
    "utb": 23686,
-   "uta": 25128
+   "uta": 25128,
+   "pl": 1.18,
+   "plp": 15.3,
+   "ple": 13.0
   },
   {
    "name": "Equipment and Services Engineering (Mantova 1)",
@@ -9426,7 +9570,10 @@
    "unmeas": 20.0,
    "ut": 99.9,
    "utb": 5579,
-   "uta": 5584
+   "uta": 5584,
+   "pl": 2.08,
+   "plp": 8.3,
+   "ple": 4.0
   },
   {
    "name": "Equipment and Services Engineering (Parma 2)",
@@ -9457,7 +9604,10 @@
    "unmeas": 33.3,
    "ut": 89.9,
    "utb": 7530,
-   "uta": 8376
+   "uta": 8376,
+   "pl": 1.35,
+   "plp": 6.9,
+   "ple": 5.1
   },
   {
    "name": "Equipment and Services Engineering (Parma 3)",
@@ -9488,7 +9638,10 @@
    "unmeas": 46.7,
    "ut": 80.7,
    "utb": 6757,
-   "uta": 8376
+   "uta": 8376,
+   "pl": 0.74,
+   "plp": 5.3,
+   "ple": 7.2
   },
   {
    "name": "Equipment and Services Engineering (Verona)",
@@ -9519,7 +9672,10 @@
    "unmeas": 14.3,
    "ut": 69.4,
    "utb": 1939,
-   "uta": 2792
+   "uta": 2792,
+   "pl": 1.12,
+   "plp": 1.1,
+   "ple": 1.0
   },
   {
    "name": "Equipment and Services Engineering (Mantova 2)",
@@ -9550,7 +9706,10 @@
    "unmeas": 33.3,
    "ut": 86.7,
    "utb": 8468,
-   "uta": 9772
+   "uta": 9772,
+   "pl": 2.36,
+   "plp": 17.5,
+   "ple": 7.4
   },
   {
    "name": "Equipment and Services Engineering (Parma 4)",
@@ -9581,7 +9740,10 @@
    "unmeas": 15.0,
    "ut": 86.0,
    "utb": 18001,
-   "uta": 20940
+   "uta": 20940,
+   "pl": 1.12,
+   "plp": 13.0,
+   "ple": 11.6
   },
   {
    "name": "Lab Innovation",
@@ -9612,7 +9774,10 @@
    "unmeas": 36.4,
    "ut": 86.9,
    "utb": 8495,
-   "uta": 9772
+   "uta": 9772,
+   "pl": 1.42,
+   "plp": 9.8,
+   "ple": 6.9
   },
   {
    "name": "PC Filling Design (Parma)",
@@ -9643,7 +9808,10 @@
    "unmeas": 27.5,
    "ut": 98.6,
    "utb": 33021,
-   "uta": 33504
+   "uta": 33504,
+   "pl": 0.84,
+   "plp": 23.1,
+   "ple": 27.4
   },
   {
    "name": "PC Filling Design (Verona)",
@@ -9674,7 +9842,10 @@
    "unmeas": 46.7,
    "ut": 85.2,
    "utb": 9517,
-   "uta": 11168
+   "uta": 11168,
+   "pl": 1.2,
+   "plp": 6.6,
+   "ple": 5.5
   },
   {
    "name": "Prod Care Automation",
@@ -9705,7 +9876,10 @@
    "unmeas": 0.0,
    "ut": 88.1,
    "utb": 2460,
-   "uta": 2792
+   "uta": 2792,
+   "pl": 2.85,
+   "plp": 5.7,
+   "ple": 2.0
   },
   {
    "name": "Product Customisation",
@@ -9736,7 +9910,10 @@
    "unmeas": 25.0,
    "ut": 75.4,
    "utb": 2843,
-   "uta": 3771
+   "uta": 3771,
+   "pl": 1.0,
+   "plp": 1.0,
+   "ple": 1.0
   },
   {
    "name": "Beijing Engineering",
@@ -9767,7 +9944,10 @@
    "unmeas": 50.0,
    "ut": 79.6,
    "utb": 2383,
-   "uta": 2992
+   "uta": 2992,
+   "pl": 2.31,
+   "plp": 3.7,
+   "ple": 1.6
   }
  ],
  "disc": [
