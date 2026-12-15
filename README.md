@@ -160,6 +160,40 @@ the middle band puts **7.7%** of its hours on PD and TD against 20.3% in the top
 band, the lowest in the organisation. That is fragmentation, not overload, and it
 takes a different remedy.
 
+### The change queue (work in progress)
+
+A fourth tab, badged **work in progress**, applies the same queueing argument to
+the engineering change backlog, where arrivals, capacity and waiting time are all
+measured rather than inferred. Source: the ECO master data repository built from
+the weekly SAP extractions W27 to W44 2026, 94,341 backlog rows across 14 weekly
+snapshots and 9,253 released changes carrying a measured lead time.
+
+**All four change queues run past a load of 1.0.** Arrivals against release
+capacity: 1.18, 1.45, 1.04 and 1.03. Two of them exceed capacity in 71% and 86%
+of weeks. A system past 1.0 has no stable waiting time, which is why the curves
+on that tab are Kingman's formula calibrated with each queue's own measured
+variability rather than a line fitted to points.
+
+**The variability term is the finding.** Kingman multiplies the queue by
+(ca²+cs²)/2, which is 1.0 for a textbook queue. Measured here it is 18.3 and 14.7
+on the two largest queues, 4.9 and 1.2 on the others. Arrival variability is low
+everywhere, 0.29 to 0.48; the whole penalty is on the service side.
+
+**The tail is not a type of work.** Splitting lead time by family, reason code,
+activity or site does not reduce the spread. It is items nobody unblocks: the
+slowest 1% of released changes carry 42.8% of all waiting days, the slowest 5%
+carry 73.6%. A 90-day escalation cap would touch 3.8% of changes, remove 51% of
+all waiting days, and cut the variability factor from 14.7 to 2.5 on the largest
+queue. Separately, 70% of the open backlog has had no status movement in over a
+year, and 94% of those never left the first status.
+
+**Read it with the caveat the tab carries in red.** This is the load of the change
+stream, not of the teams. Capacity there is what the stream releases; the people
+servicing it also carry order work, development and service. Change work is not
+booked separately anywhere: only 0.3% of the 423,223 booked engineering hours
+carry a change-shaped label. So these figures count items and must never be added
+to the hours and capacity figures on the other three tabs.
+
 ### Limits you should know about
 
 This is **pseudonymised, not anonymous**. Some teams hold only a handful of
