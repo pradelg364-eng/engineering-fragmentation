@@ -29,7 +29,12 @@
    "unmeas": 0.0,
    "ut": 90.1,
    "utb": 1258,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E081",
@@ -60,7 +65,12 @@
    "unmeas": 0.0,
    "ut": 91.6,
    "utb": 1280,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E142",
@@ -91,7 +101,12 @@
    "unmeas": 0.0,
    "ut": 109.8,
    "utb": 1534,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E054",
@@ -122,7 +137,12 @@
    "unmeas": 0.0,
    "ut": 87.3,
    "utb": 1219,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability G"
   },
   {
    "name": "E007",
@@ -153,7 +173,12 @@
    "unmeas": 0.0,
    "ut": 107.0,
    "utb": 1494,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E010",
@@ -184,7 +209,12 @@
    "unmeas": 0.0,
    "ut": 98.2,
    "utb": 1372,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E011",
@@ -215,7 +245,12 @@
    "unmeas": 0.0,
    "ut": 102.1,
    "utb": 1426,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability F"
   },
   {
    "name": "E015",
@@ -246,7 +281,12 @@
    "unmeas": 0.0,
    "ut": 90.1,
    "utb": 1258,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E016",
@@ -277,7 +317,12 @@
    "unmeas": 0.0,
    "ut": 86.9,
    "utb": 1213,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E018",
@@ -308,7 +353,12 @@
    "unmeas": 0.0,
    "ut": 98.7,
    "utb": 1378,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E022",
@@ -339,7 +389,12 @@
    "unmeas": 0.0,
    "ut": 67.3,
    "utb": 940,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E023",
@@ -370,7 +425,12 @@
    "unmeas": 0.0,
    "ut": 72.7,
    "utb": 1015,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E027",
@@ -401,7 +461,12 @@
    "unmeas": 0.0,
    "ut": 110.9,
    "utb": 1549,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E028",
@@ -432,7 +497,12 @@
    "unmeas": 0.0,
    "ut": 60.8,
    "utb": 849,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E034",
@@ -463,7 +533,12 @@
    "unmeas": 0.0,
    "ut": 83.8,
    "utb": 1170,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E039",
@@ -494,7 +569,12 @@
    "unmeas": 0.0,
    "ut": 73.7,
    "utb": 1029,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E042",
@@ -525,7 +605,12 @@
    "unmeas": 0.0,
    "ut": 93.4,
    "utb": 1305,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E043",
@@ -556,7 +641,12 @@
    "unmeas": 0.0,
    "ut": 76.3,
    "utb": 1066,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E044",
@@ -587,7 +677,12 @@
    "unmeas": 0.0,
    "ut": 90.7,
    "utb": 1266,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E045",
@@ -618,7 +713,12 @@
    "unmeas": 0.0,
    "ut": 94.8,
    "utb": 1324,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E048",
@@ -649,7 +749,12 @@
    "unmeas": 0.0,
    "ut": 101.1,
    "utb": 1412,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E069",
@@ -680,7 +785,12 @@
    "unmeas": 0.0,
    "ut": 90.3,
    "utb": 1261,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E075",
@@ -711,7 +821,12 @@
    "unmeas": 0.0,
    "ut": 83.5,
    "utb": 1166,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability F"
   },
   {
    "name": "E083",
@@ -742,7 +857,12 @@
    "unmeas": 0.0,
    "ut": 69.5,
    "utb": 970,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E087",
@@ -773,7 +893,12 @@
    "unmeas": 0.0,
    "ut": 34.2,
    "utb": 478,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability E"
   },
   {
    "name": "E088",
@@ -804,7 +929,12 @@
    "unmeas": 0.0,
    "ut": 101.9,
    "utb": 1424,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E091",
@@ -835,7 +965,12 @@
    "unmeas": 0.0,
    "ut": 87.1,
    "utb": 1216,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E147",
@@ -866,7 +1001,12 @@
    "unmeas": 0.0,
    "ut": 48.8,
    "utb": 681,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability E"
   },
   {
    "name": "E148",
@@ -897,7 +1037,12 @@
    "unmeas": 0.0,
    "ut": 99.3,
    "utb": 1387,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E154",
@@ -928,7 +1073,12 @@
    "unmeas": 0.0,
    "ut": 70.2,
    "utb": 980,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E156",
@@ -959,7 +1109,12 @@
    "unmeas": 0.0,
    "ut": 84.5,
    "utb": 1180,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E164",
@@ -990,7 +1145,12 @@
    "unmeas": 0.0,
    "ut": 71.6,
    "utb": 1000,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability F"
   },
   {
    "name": "E165",
@@ -1021,7 +1181,12 @@
    "unmeas": 0.0,
    "ut": 104.3,
    "utb": 1456,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability E"
   },
   {
    "name": "E166",
@@ -1052,7 +1217,12 @@
    "unmeas": 0.0,
    "ut": 86.3,
    "utb": 1205,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E169",
@@ -1083,7 +1253,12 @@
    "unmeas": 0.0,
    "ut": 78.5,
    "utb": 1096,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E176",
@@ -1114,7 +1289,12 @@
    "unmeas": 0.0,
    "ut": 89.5,
    "utb": 1250,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E180",
@@ -1145,7 +1325,12 @@
    "unmeas": 0.0,
    "ut": 71.6,
    "utb": 999,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E186",
@@ -1207,7 +1392,12 @@
    "unmeas": 0.0,
    "ut": 93.0,
    "utb": 1299,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E192",
@@ -1238,7 +1428,12 @@
    "unmeas": 0.0,
    "ut": 98.1,
    "utb": 1370,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E196",
@@ -1269,7 +1464,12 @@
    "unmeas": 0.0,
    "ut": 92.3,
    "utb": 1289,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability H"
   },
   {
    "name": "E201",
@@ -1300,7 +1500,12 @@
    "unmeas": 0.0,
    "ut": 93.8,
    "utb": 1310,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E206",
@@ -1331,7 +1536,12 @@
    "unmeas": 0.0,
    "ut": 98.9,
    "utb": 1381,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Senior designers kept Pivotal by HR",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E208",
@@ -1362,7 +1572,12 @@
    "unmeas": 0.0,
    "ut": 88.1,
    "utb": 1230,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability F"
   },
   {
    "name": "E218",
@@ -1393,7 +1608,12 @@
    "unmeas": 0.0,
    "ut": 90.9,
    "utb": 1269,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E230",
@@ -1424,7 +1644,12 @@
    "unmeas": 0.0,
    "ut": 76.1,
    "utb": 1063,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E239",
@@ -1455,7 +1680,12 @@
    "unmeas": 0.0,
    "ut": 96.6,
    "utb": 1349,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E240",
@@ -1486,7 +1716,12 @@
    "unmeas": 0.0,
    "ut": 67.9,
    "utb": 948,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability F"
   },
   {
    "name": "E107",
@@ -1517,7 +1752,12 @@
    "unmeas": 0.0,
    "ut": 74.6,
    "utb": 1042,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability F"
   },
   {
    "name": "E146",
@@ -1548,7 +1788,12 @@
    "unmeas": 0.0,
    "ut": 95.9,
    "utb": 1340,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E162",
@@ -1579,7 +1824,12 @@
    "unmeas": 0.0,
    "ut": 108.2,
    "utb": 1510,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability A"
   },
   {
    "name": "E226",
@@ -1610,7 +1860,12 @@
    "unmeas": 0.0,
    "ut": 75.3,
    "utb": 1052,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability F"
   },
   {
    "name": "E235",
@@ -1641,7 +1896,12 @@
    "unmeas": 0.0,
    "ut": 75.9,
    "utb": 1059,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability F"
   },
   {
    "name": "E050",
@@ -1672,7 +1932,12 @@
    "unmeas": 0.0,
    "ut": 99.7,
    "utb": 1392,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E103",
@@ -1703,7 +1968,12 @@
    "unmeas": 0.0,
    "ut": 97.8,
    "utb": 1366,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E035",
@@ -1734,7 +2004,12 @@
    "unmeas": 0.0,
    "ut": 97.2,
    "utb": 1221,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E060",
@@ -1765,7 +2040,12 @@
    "unmeas": 0.0,
    "ut": 59.0,
    "utb": 741,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E062",
@@ -1796,7 +2076,12 @@
    "unmeas": 0.0,
    "ut": 21.3,
    "utb": 268,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E070",
@@ -1858,7 +2143,12 @@
    "unmeas": 0.0,
    "ut": 86.9,
    "utb": 1092,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E072",
@@ -1889,7 +2179,12 @@
    "unmeas": 0.0,
    "ut": 77.8,
    "utb": 978,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E130",
@@ -1920,7 +2215,12 @@
    "unmeas": 0.0,
    "ut": 18.3,
    "utb": 230,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E125",
@@ -1951,7 +2251,12 @@
    "unmeas": 0.0,
    "ut": 84.9,
    "utb": 1067,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E126",
@@ -1982,7 +2287,12 @@
    "unmeas": 0.0,
    "ut": 86.7,
    "utb": 1089,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability E"
   },
   {
    "name": "E127",
@@ -2013,7 +2323,12 @@
    "unmeas": 0.0,
    "ut": 89.6,
    "utb": 1126,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E129",
@@ -2044,7 +2359,12 @@
    "unmeas": 0.0,
    "ut": 78.3,
    "utb": 984,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E139",
@@ -2075,7 +2395,12 @@
    "unmeas": 0.0,
    "ut": 71.6,
    "utb": 900,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Senior designers kept Pivotal by HR",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E170",
@@ -2106,7 +2431,12 @@
    "unmeas": 0.0,
    "ut": 75.4,
    "utb": 947,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E185",
@@ -2137,7 +2467,12 @@
    "unmeas": 0.0,
    "ut": 89.5,
    "utb": 1125,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E193",
@@ -2168,7 +2503,12 @@
    "unmeas": 0.0,
    "ut": 90.7,
    "utb": 1140,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E213",
@@ -2199,7 +2539,12 @@
    "unmeas": 0.0,
    "ut": 94.5,
    "utb": 1188,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 4 holders of critical capabilities",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E232",
@@ -2230,7 +2575,12 @@
    "unmeas": 0.0,
    "ut": 107.7,
    "utb": 1353,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E234",
@@ -2261,7 +2611,12 @@
    "unmeas": 0.0,
    "ut": 100.1,
    "utb": 1258,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E242",
@@ -2292,7 +2647,12 @@
    "unmeas": 0.0,
    "ut": 99.9,
    "utb": 1256,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E080",
@@ -2323,7 +2683,12 @@
    "unmeas": 0.0,
    "ut": 101.7,
    "utb": 1279,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E124",
@@ -2354,7 +2719,12 @@
    "unmeas": 0.0,
    "ut": 90.6,
    "utb": 1139,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E248",
@@ -2385,7 +2755,12 @@
    "unmeas": 0.0,
    "ut": 94.0,
    "utb": 1182,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E149",
@@ -2416,7 +2791,12 @@
    "unmeas": 0.0,
    "ut": 84.4,
    "utb": 1061,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E190",
@@ -2447,7 +2827,12 @@
    "unmeas": 0.0,
    "ut": 101.0,
    "utb": 1270,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E073",
@@ -2478,7 +2863,12 @@
    "unmeas": 0.0,
    "ut": 69.3,
    "utb": 871,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E064",
@@ -2509,7 +2899,12 @@
    "unmeas": 0.0,
    "ut": 99.4,
    "utb": 1249,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E032",
@@ -2540,7 +2935,12 @@
    "unmeas": 0.0,
    "ut": 101.6,
    "utb": 1277,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E160",
@@ -2571,7 +2971,12 @@
    "unmeas": 0.0,
    "ut": 91.6,
    "utb": 1152,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E220",
@@ -2602,7 +3007,12 @@
    "unmeas": 0.0,
    "ut": 62.3,
    "utb": 782,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E051",
@@ -2633,7 +3043,12 @@
    "unmeas": 0.0,
    "ut": 97.7,
    "utb": 1227,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E215",
@@ -2664,7 +3079,12 @@
    "unmeas": 0.0,
    "ut": 79.1,
    "utb": 994,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E099",
@@ -2695,7 +3115,12 @@
    "unmeas": 0.0,
    "ut": 100.5,
    "utb": 1263,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E167",
@@ -2726,7 +3151,12 @@
    "unmeas": 0.0,
    "ut": 102.1,
    "utb": 1284,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E059",
@@ -2757,7 +3187,12 @@
    "unmeas": 0.0,
    "ut": 97.4,
    "utb": 1224,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E117",
@@ -2788,7 +3223,12 @@
    "unmeas": 0.0,
    "ut": 66.3,
    "utb": 834,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E252",
@@ -2819,7 +3259,12 @@
    "unmeas": 0.0,
    "ut": 87.9,
    "utb": 1316,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E249",
@@ -2850,7 +3295,12 @@
    "unmeas": 0.0,
    "ut": 69.2,
    "utb": 967,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E061",
@@ -2881,7 +3331,12 @@
    "unmeas": 0.0,
    "ut": 91.6,
    "utb": 1279,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability F"
   },
   {
    "name": "E047",
@@ -2912,7 +3367,12 @@
    "unmeas": 0.0,
    "ut": 57.0,
    "utb": 795,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E108",
@@ -2943,7 +3403,12 @@
    "unmeas": 0.0,
    "ut": 89.9,
    "utb": 1130,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E133",
@@ -2974,7 +3439,12 @@
    "unmeas": 0.0,
    "ut": 104.5,
    "utb": 1314,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E122",
@@ -3005,7 +3475,12 @@
    "unmeas": 0.0,
    "ut": 100.3,
    "utb": 1400,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E233",
@@ -3036,7 +3511,12 @@
    "unmeas": 0.0,
    "ut": 105.8,
    "utb": 1478,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E123",
@@ -3067,7 +3547,12 @@
    "unmeas": 0.0,
    "ut": 85.4,
    "utb": 1073,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E171",
@@ -3098,7 +3583,12 @@
    "unmeas": 0.0,
    "ut": 93.7,
    "utb": 1309,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E106",
@@ -3129,7 +3619,12 @@
    "unmeas": 0.0,
    "ut": 94.8,
    "utb": 1324,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E177",
@@ -3160,7 +3655,12 @@
    "unmeas": 0.0,
    "ut": 102.2,
    "utb": 1427,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E019",
@@ -3191,7 +3691,12 @@
    "unmeas": 0.0,
    "ut": 94.4,
    "utb": 1187,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E184",
@@ -3222,7 +3727,12 @@
    "unmeas": 0.0,
    "ut": 102.1,
    "utb": 1283,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E131",
@@ -3253,7 +3763,12 @@
    "unmeas": 0.0,
    "ut": 55.5,
    "utb": 697,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E207",
@@ -3284,7 +3799,12 @@
    "unmeas": 0.0,
    "ut": 98.8,
    "utb": 1380,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability H"
   },
   {
    "name": "E245",
@@ -3315,7 +3835,12 @@
    "unmeas": 0.0,
    "ut": 87.6,
    "utb": 1310,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E241",
@@ -3346,7 +3871,12 @@
    "unmeas": 0.0,
    "ut": 101.6,
    "utb": 1419,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E140",
@@ -3377,7 +3907,12 @@
    "unmeas": 0.0,
    "ut": 84.6,
    "utb": 1265,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E253",
@@ -3408,7 +3943,12 @@
    "unmeas": 0.0,
    "ut": 65.5,
    "utb": 980,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Regional-local",
+   "critc": "Important",
+   "critg": "Layout, PME and regional support",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E214",
@@ -3439,7 +3979,12 @@
    "unmeas": 0.0,
    "ut": 84.1,
    "utb": 1175,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E046",
@@ -3470,7 +4015,12 @@
    "unmeas": 0.0,
    "ut": 85.3,
    "utb": 1191,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E210",
@@ -3501,7 +4051,12 @@
    "unmeas": 0.0,
    "ut": 90.7,
    "utb": 1140,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E144",
@@ -3532,7 +4087,12 @@
    "unmeas": 0.0,
    "ut": 98.7,
    "utb": 1477,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": "Capability F"
   },
   {
    "name": "E194",
@@ -3563,7 +4123,12 @@
    "unmeas": 0.0,
    "ut": 99.1,
    "utb": 1245,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability D"
   },
   {
    "name": "E097",
@@ -3594,7 +4159,12 @@
    "unmeas": 0.0,
    "ut": 98.2,
    "utb": 1234,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E112",
@@ -3625,7 +4195,12 @@
    "unmeas": 0.0,
    "ut": 88.6,
    "utb": 1113,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E247",
@@ -3656,7 +4231,12 @@
    "unmeas": 0.0,
    "ut": 63.7,
    "utb": 953,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Regional-local",
+   "critc": "Important",
+   "critg": "Layout, PME and regional support",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E203",
@@ -3687,7 +4267,12 @@
    "unmeas": 0.0,
    "ut": 91.6,
    "utb": 1279,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability F"
   },
   {
    "name": "E076",
@@ -3718,7 +4303,12 @@
    "unmeas": 0.0,
    "ut": 85.8,
    "utb": 1198,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability F"
   },
   {
    "name": "E221",
@@ -3749,7 +4339,12 @@
    "unmeas": 0.0,
    "ut": 69.9,
    "utb": 976,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E187",
@@ -3780,7 +4375,12 @@
    "unmeas": 0.0,
    "ut": 65.5,
    "utb": 915,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E040",
@@ -3811,7 +4411,12 @@
    "unmeas": 0.0,
    "ut": 108.2,
    "utb": 1512,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E179",
@@ -3842,7 +4447,12 @@
    "unmeas": 0.0,
    "ut": 96.9,
    "utb": 1354,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E161",
@@ -3873,7 +4483,12 @@
    "unmeas": 0.0,
    "ut": 95.4,
    "utb": 1332,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E092",
@@ -3904,7 +4519,12 @@
    "unmeas": 0.0,
    "ut": 95.5,
    "utb": 1333,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E153",
@@ -3935,7 +4555,12 @@
    "unmeas": 0.0,
    "ut": 63.3,
    "utb": 884,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E174",
@@ -3966,7 +4591,12 @@
    "unmeas": 0.0,
    "ut": 106.2,
    "utb": 1483,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E155",
@@ -3997,7 +4627,12 @@
    "unmeas": 0.0,
    "ut": 66.9,
    "utb": 934,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": "Capability F"
   },
   {
    "name": "E145",
@@ -4028,7 +4663,12 @@
    "unmeas": 0.0,
    "ut": 104.3,
    "utb": 1457,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 4 holders of critical capabilities",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability F"
   },
   {
    "name": "E067",
@@ -4059,7 +4699,12 @@
    "unmeas": 0.0,
    "ut": 99.4,
    "utb": 1249,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E224",
@@ -4090,7 +4735,12 @@
    "unmeas": 0.0,
    "ut": 71.0,
    "utb": 1061,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Regional-local",
+   "critc": "Important",
+   "critg": "Layout, PME and regional support",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E238",
@@ -4121,7 +4771,12 @@
    "unmeas": 0.0,
    "ut": 90.7,
    "utb": 1267,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Senior designers kept Pivotal by HR",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E009",
@@ -4152,7 +4807,12 @@
    "unmeas": 0.0,
    "ut": 79.3,
    "utb": 1107,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E090",
@@ -4183,7 +4843,12 @@
    "unmeas": 0.0,
    "ut": 83.5,
    "utb": 1167,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E086",
@@ -4214,7 +4879,12 @@
    "unmeas": 0.0,
    "ut": 66.2,
    "utb": 925,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E013",
@@ -4245,7 +4915,12 @@
    "unmeas": 0.0,
    "ut": 98.8,
    "utb": 1380,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E137",
@@ -4276,7 +4951,12 @@
    "unmeas": 0.0,
    "ut": 92.3,
    "utb": 1289,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E172",
@@ -4307,7 +4987,12 @@
    "unmeas": 0.0,
    "ut": 108.9,
    "utb": 1521,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E222",
@@ -4338,7 +5023,12 @@
    "unmeas": 0.0,
    "ut": 92.1,
    "utb": 1286,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E021",
@@ -4369,7 +5059,12 @@
    "unmeas": 0.0,
    "ut": 88.9,
    "utb": 1242,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E231",
@@ -4400,7 +5095,12 @@
    "unmeas": 0.0,
    "ut": 92.1,
    "utb": 1287,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E041",
@@ -4431,7 +5131,12 @@
    "unmeas": 0.0,
    "ut": 94.2,
    "utb": 1316,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E077",
@@ -4462,7 +5167,12 @@
    "unmeas": 0.0,
    "ut": 45.9,
    "utb": 641,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E199",
@@ -4493,7 +5203,12 @@
    "unmeas": 0.0,
    "ut": 103.1,
    "utb": 1440,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E005",
@@ -4524,7 +5239,12 @@
    "unmeas": 0.0,
    "ut": 97.0,
    "utb": 1219,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E026",
@@ -4555,7 +5275,12 @@
    "unmeas": 0.0,
    "ut": 98.0,
    "utb": 1232,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E093",
@@ -4586,7 +5311,12 @@
    "unmeas": 0.0,
    "ut": 102.5,
    "utb": 1432,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability H"
   },
   {
    "name": "E100",
@@ -4617,7 +5347,12 @@
    "unmeas": 0.0,
    "ut": 89.6,
    "utb": 1126,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E246",
@@ -4648,7 +5383,12 @@
    "unmeas": 0.0,
    "ut": 88.8,
    "utb": 1241,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E120",
@@ -4679,7 +5419,12 @@
    "unmeas": 0.0,
    "ut": 94.0,
    "utb": 1182,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E036",
@@ -4710,7 +5455,12 @@
    "unmeas": 0.0,
    "ut": 90.2,
    "utb": 1260,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E063",
@@ -4741,7 +5491,12 @@
    "unmeas": 0.0,
    "ut": 76.5,
    "utb": 1068,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Outside the matrix",
+   "critc": "Outside the matrix",
+   "critg": "Engineering management (outside the matrix)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E074",
@@ -4772,7 +5527,12 @@
    "unmeas": 0.0,
    "ut": 99.9,
    "utb": 1256,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E188",
@@ -4803,7 +5563,12 @@
    "unmeas": 0.0,
    "ut": 81.6,
    "utb": 1140,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E200",
@@ -4834,7 +5599,12 @@
    "unmeas": 0.0,
    "ut": 98.3,
    "utb": 1372,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E037",
@@ -4865,7 +5635,12 @@
    "unmeas": 0.0,
    "ut": 106.9,
    "utb": 1493,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E025",
@@ -4896,7 +5671,12 @@
    "unmeas": 0.0,
    "ut": 95.0,
    "utb": 1327,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E058",
@@ -4927,7 +5707,12 @@
    "unmeas": 0.0,
    "ut": 100.5,
    "utb": 1404,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E030",
@@ -4958,7 +5743,12 @@
    "unmeas": 0.0,
    "ut": 79.9,
    "utb": 1116,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E254",
@@ -4989,7 +5779,12 @@
    "unmeas": 0.0,
    "ut": 93.0,
    "utb": 1392,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Regional-local",
+   "critc": "Important",
+   "critg": "Layout, PME and regional support",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E244",
@@ -5020,7 +5815,12 @@
    "unmeas": 0.0,
    "ut": 98.7,
    "utb": 1477,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E085",
@@ -5051,7 +5851,12 @@
    "unmeas": 0.0,
    "ut": 98.7,
    "utb": 1379,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E079",
@@ -5082,7 +5887,12 @@
    "unmeas": 0.0,
    "ut": 98.6,
    "utb": 1377,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E157",
@@ -5113,7 +5923,12 @@
    "unmeas": 0.0,
    "ut": 97.4,
    "utb": 1360,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E225",
@@ -5144,7 +5959,12 @@
    "unmeas": 0.0,
    "ut": 102.1,
    "utb": 1425,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E038",
@@ -5175,7 +5995,12 @@
    "unmeas": 0.0,
    "ut": 106.7,
    "utb": 1490,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E114",
@@ -5206,7 +6031,12 @@
    "unmeas": 0.0,
    "ut": 97.8,
    "utb": 1366,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E098",
@@ -5237,7 +6067,12 @@
    "unmeas": 0.0,
    "ut": 95.6,
    "utb": 1335,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability F"
   },
   {
    "name": "E229",
@@ -5268,7 +6103,12 @@
    "unmeas": 0.0,
    "ut": 107.6,
    "utb": 1503,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E118",
@@ -5299,7 +6139,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E191",
@@ -5330,7 +6175,12 @@
    "unmeas": 0.0,
    "ut": 79.6,
    "utb": 1000,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E158",
@@ -5361,7 +6211,12 @@
    "unmeas": 0.0,
    "ut": 26.4,
    "utb": 332,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability E"
   },
   {
    "name": "E182",
@@ -5392,7 +6247,12 @@
    "unmeas": 0.0,
    "ut": 86.8,
    "utb": 1212,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E094",
@@ -5423,7 +6283,12 @@
    "unmeas": 0.0,
    "ut": 88.8,
    "utb": 1116,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E014",
@@ -5454,7 +6319,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E237",
@@ -5485,7 +6355,12 @@
    "unmeas": 0.0,
    "ut": 85.1,
    "utb": 1188,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E068",
@@ -5516,7 +6391,12 @@
    "unmeas": 0.0,
    "ut": 69.6,
    "utb": 972,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E205",
@@ -5547,7 +6427,12 @@
    "unmeas": 0.0,
    "ut": 81.5,
    "utb": 1024,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E128",
@@ -5578,7 +6463,12 @@
    "unmeas": 0.0,
    "ut": 92.8,
    "utb": 1166,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E143",
@@ -5609,7 +6499,12 @@
    "unmeas": 0.0,
    "ut": 82.5,
    "utb": 1036,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E243",
@@ -5640,7 +6535,12 @@
    "unmeas": 0.0,
    "ut": 105.9,
    "utb": 1479,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Senior designers kept Pivotal by HR",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E102",
@@ -5671,7 +6571,12 @@
    "unmeas": 0.0,
    "ut": 91.6,
    "utb": 1280,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E084",
@@ -5702,7 +6607,12 @@
    "unmeas": 0.0,
    "ut": 106.3,
    "utb": 1336,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E104",
@@ -5733,7 +6643,12 @@
    "unmeas": 0.0,
    "ut": 88.4,
    "utb": 1110,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E136",
@@ -5764,7 +6679,12 @@
    "unmeas": 0.0,
    "ut": 96.4,
    "utb": 1212,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E211",
@@ -5795,7 +6715,12 @@
    "unmeas": 0.0,
    "ut": 98.2,
    "utb": 1372,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E057",
@@ -5826,7 +6751,12 @@
    "unmeas": 0.0,
    "ut": 94.1,
    "utb": 1315,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability H"
   },
   {
    "name": "E216",
@@ -5857,7 +6787,12 @@
    "unmeas": 0.0,
    "ut": 104.2,
    "utb": 1310,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E008",
@@ -5888,7 +6823,12 @@
    "unmeas": 0.0,
    "ut": 79.6,
    "utb": 1000,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E135",
@@ -5919,7 +6859,12 @@
    "unmeas": 0.0,
    "ut": 87.4,
    "utb": 1099,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E033",
@@ -5950,7 +6895,12 @@
    "unmeas": 0.0,
    "ut": 76.3,
    "utb": 959,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 4 holders of critical capabilities",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E116",
@@ -5981,7 +6931,12 @@
    "unmeas": 0.0,
    "ut": 83.4,
    "utb": 1048,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E209",
@@ -6012,7 +6967,12 @@
    "unmeas": 0.0,
    "ut": 94.2,
    "utb": 1315,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 4 holders of critical capabilities",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E111",
@@ -6043,7 +7003,12 @@
    "unmeas": 0.0,
    "ut": 111.0,
    "utb": 1395,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E017",
@@ -6074,7 +7039,12 @@
    "unmeas": 0.0,
    "ut": 104.3,
    "utb": 1311,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability D"
   },
   {
    "name": "E065",
@@ -6105,7 +7075,12 @@
    "unmeas": 0.0,
    "ut": 88.3,
    "utb": 1110,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E121",
@@ -6136,7 +7111,12 @@
    "unmeas": 0.0,
    "ut": 100.7,
    "utb": 1265,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E178",
@@ -6198,7 +7178,12 @@
    "unmeas": 0.0,
    "ut": 97.2,
    "utb": 1358,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E031",
@@ -6229,7 +7214,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E105",
@@ -6260,7 +7250,12 @@
    "unmeas": 0.0,
    "ut": 101.1,
    "utb": 1411,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E181",
@@ -6291,7 +7286,12 @@
    "unmeas": 0.0,
    "ut": 97.4,
    "utb": 1224,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E096",
@@ -6322,7 +7322,12 @@
    "unmeas": 0.0,
    "ut": 100.7,
    "utb": 1266,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability E"
   },
   {
    "name": "E056",
@@ -6353,7 +7358,12 @@
    "unmeas": 0.0,
    "ut": 95.5,
    "utb": 1200,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E055",
@@ -6384,7 +7394,12 @@
    "unmeas": 0.0,
    "ut": 92.6,
    "utb": 1294,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E003",
@@ -6415,7 +7430,12 @@
    "unmeas": 0.0,
    "ut": 68.6,
    "utb": 958,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": "Capability F"
   },
   {
    "name": "E236",
@@ -6446,7 +7466,12 @@
    "unmeas": 0.0,
    "ut": 102.5,
    "utb": 1432,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E219",
@@ -6477,7 +7502,12 @@
    "unmeas": 0.0,
    "ut": 105.3,
    "utb": 1471,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E006",
@@ -6508,7 +7538,12 @@
    "unmeas": 0.0,
    "ut": 96.5,
    "utb": 1347,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E212",
@@ -6539,7 +7574,12 @@
    "unmeas": 0.0,
    "ut": 103.3,
    "utb": 1443,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": "Capability F"
   },
   {
    "name": "E012",
@@ -6570,7 +7610,12 @@
    "unmeas": 0.0,
    "ut": 111.7,
    "utb": 1403,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E202",
@@ -6601,7 +7646,12 @@
    "unmeas": 0.0,
    "ut": 106.1,
    "utb": 1482,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E197",
@@ -6632,7 +7682,12 @@
    "unmeas": 0.0,
    "ut": 103.5,
    "utb": 1445,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E066",
@@ -6663,7 +7718,12 @@
    "unmeas": 0.0,
    "ut": 96.4,
    "utb": 1346,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability A"
   },
   {
    "name": "E152",
@@ -6694,7 +7754,12 @@
    "unmeas": 0.0,
    "ut": 102.1,
    "utb": 1425,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E095",
@@ -6725,7 +7790,12 @@
    "unmeas": 0.0,
    "ut": 85.9,
    "utb": 1200,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 4 holders of critical capabilities",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability C"
   },
   {
    "name": "E134",
@@ -6756,7 +7826,12 @@
    "unmeas": 0.0,
    "ut": 116.0,
    "utb": 1458,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability B"
   },
   {
    "name": "E113",
@@ -6787,7 +7862,12 @@
    "unmeas": 0.0,
    "ut": 110.6,
    "utb": 1544,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": null
   },
   {
    "name": "E173",
@@ -6818,7 +7898,12 @@
    "unmeas": 0.0,
    "ut": 94.9,
    "utb": 1326,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E198",
@@ -6849,7 +7934,12 @@
    "unmeas": 0.0,
    "ut": 105.2,
    "utb": 1469,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E109",
@@ -6880,7 +7970,12 @@
    "unmeas": 0.0,
    "ut": 106.9,
    "utb": 1492,
-   "uta": 1396
+   "uta": 1396,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": "Capability F"
   },
   {
    "name": "E024",
@@ -6911,7 +8006,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Module / LOB owners",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": null
   },
   {
    "name": "E132",
@@ -6942,7 +8042,12 @@
    "unmeas": 0.0,
    "ut": 73.9,
    "utb": 928,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability E"
   },
   {
    "name": "E204",
@@ -6973,7 +8078,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E250",
@@ -7004,7 +8114,12 @@
    "unmeas": 0.0,
    "ut": 63.7,
    "utb": 954,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "critr": "Contract out non-core; standardize, automate",
+   "cap": "Capability F"
   },
   {
    "name": "E228",
@@ -7035,7 +8150,12 @@
    "unmeas": 0.0,
    "ut": 77.6,
    "utb": 975,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E020",
@@ -7066,7 +8186,12 @@
    "unmeas": 0.0,
    "ut": 103.1,
    "utb": 1295,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability E"
   },
   {
    "name": "E251",
@@ -7097,7 +8222,12 @@
    "unmeas": 0.0,
    "ut": 95.6,
    "utb": 1430,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Senior CTO configuration (L4-5)",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E138",
@@ -7128,7 +8258,12 @@
    "unmeas": 0.0,
    "ut": 63.7,
    "utb": 953,
-   "uta": 1496
+   "uta": 1496,
+   "crit": "Important / Regional-local",
+   "critc": "Important",
+   "critg": "Layout, PME and regional support",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E053",
@@ -7159,7 +8294,12 @@
    "unmeas": 0.0,
    "ut": 112.4,
    "utb": 1413,
-   "uta": 1257
+   "uta": 1257,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Senior designers kept Pivotal by HR",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E052",
@@ -7190,7 +8330,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "critr": "No outsourcing; succession and knowledge retention",
+   "cap": "Capability G"
   },
   {
    "name": "E029",
@@ -7221,7 +8366,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E223",
@@ -7252,7 +8402,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E049",
@@ -7283,7 +8438,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability C"
   },
   {
    "name": "E101",
@@ -7314,7 +8474,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E110",
@@ -7345,7 +8510,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E004",
@@ -7376,7 +8546,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E151",
@@ -7407,7 +8582,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability A"
   },
   {
    "name": "E082",
@@ -7438,7 +8618,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E183",
@@ -7469,7 +8654,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E217",
@@ -7500,7 +8690,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "critr": "No outsourcing; global succession pipeline",
+   "cap": null
   },
   {
    "name": "E175",
@@ -7531,7 +8726,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Automation commissioning, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E195",
@@ -7562,7 +8762,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E141",
@@ -7593,7 +8798,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E227",
@@ -7624,7 +8834,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E150",
@@ -7655,7 +8870,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability E"
   },
   {
    "name": "E078",
@@ -7686,7 +8906,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability F"
   },
   {
    "name": "E168",
@@ -7717,7 +8942,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability H"
   },
   {
    "name": "E115",
@@ -7748,7 +8978,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "critr": "Max 30% outsourcing; build local pipeline",
+   "cap": null
   },
   {
    "name": "E119",
@@ -7810,7 +9045,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability E"
   },
   {
    "name": "E159",
@@ -7841,7 +9081,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": null
   },
   {
    "name": "E089",
@@ -7872,7 +9117,12 @@
    "unmeas": 0.0,
    "ut": null,
    "utb": 0,
-   "uta": 0
+   "uta": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "critr": "Multi-site / CoE model; global talent pool",
+   "cap": "Capability B"
   }
  ],
  "team": [
@@ -7908,7 +9158,11 @@
    "uta": 16752,
    "pl": 1.15,
    "plp": 10.7,
-   "ple": 9.3
+   "ple": 9.3,
+   "critc": "Pivotal",
+   "critn": 12,
+   "critmix": "9 pivotal / 3 important",
+   "critpiv": 75.0
   },
   {
    "name": "Team 02",
@@ -7942,7 +9196,11 @@
    "uta": 27654,
    "pl": 1.04,
    "plp": 28.7,
-   "ple": 27.7
+   "ple": 27.7,
+   "critc": "Important",
+   "critn": 29,
+   "critmix": "13 pivotal / 16 important",
+   "critpiv": 45.0
   },
   {
    "name": "Team 03",
@@ -7976,7 +9234,11 @@
    "uta": 8098,
    "pl": 1.06,
    "plp": 3.5,
-   "ple": 3.3
+   "ple": 3.3,
+   "critc": "Foundational",
+   "critn": 6,
+   "critmix": "4 foundational / 2 outside the matrix",
+   "critpiv": 0.0
   },
   {
    "name": "Team 04",
@@ -8010,7 +9272,11 @@
    "uta": 33504,
    "pl": 0.84,
    "plp": 23.1,
-   "ple": 27.4
+   "ple": 27.4,
+   "critc": "Important",
+   "critn": 29,
+   "critmix": "7 pivotal / 19 important / 3 outside the matrix",
+   "critpiv": 24.0
   },
   {
    "name": "Team 05",
@@ -8044,7 +9310,11 @@
    "uta": 22336,
    "pl": 1.08,
    "plp": 11.1,
-   "ple": 10.3
+   "ple": 10.3,
+   "critc": "Important",
+   "critn": 19,
+   "critmix": "6 pivotal / 13 important",
+   "critpiv": 32.0
   },
   {
    "name": "Team 06",
@@ -8078,7 +9348,11 @@
    "uta": 13821,
    "pl": 2.06,
    "plp": 17.3,
-   "ple": 8.4
+   "ple": 8.4,
+   "critc": "Important",
+   "critn": 11,
+   "critmix": "2 pivotal / 8 important / 1 outside the matrix",
+   "critpiv": 18.0
   },
   {
    "name": "Team 07",
@@ -8112,7 +9386,11 @@
    "uta": 8799,
    "pl": 1.32,
    "plp": 9.6,
-   "ple": 7.3
+   "ple": 7.3,
+   "critc": "Pivotal",
+   "critn": 8,
+   "critmix": "4 pivotal / 4 important",
+   "critpiv": 50.0
   },
   {
    "name": "Team 08",
@@ -8143,7 +9421,11 @@
    "unmeas": 0.0,
    "ut": 84.4,
    "utb": 1061,
-   "uta": 1257
+   "uta": 1257,
+   "critc": "Foundational",
+   "critn": 1,
+   "critmix": "1 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Team 09",
@@ -8177,7 +9459,11 @@
    "uta": 6702,
    "pl": 2.08,
    "plp": 10.0,
-   "ple": 4.8
+   "ple": 4.8,
+   "critc": "Pivotal",
+   "critn": 5,
+   "critmix": "3 pivotal / 2 important",
+   "critpiv": 60.0
   },
   {
    "name": "Team 10",
@@ -8211,7 +9497,11 @@
    "uta": 5028,
    "pl": 1.4,
    "plp": 2.3,
-   "ple": 1.7
+   "ple": 1.7,
+   "critc": "Important",
+   "critn": 4,
+   "critmix": "3 important / 1 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Team 11",
@@ -8245,7 +9535,11 @@
    "uta": 9772,
    "pl": 1.2,
    "plp": 5.5,
-   "ple": 4.6
+   "ple": 4.6,
+   "critc": "Important",
+   "critn": 7,
+   "critmix": "2 pivotal / 5 important",
+   "critpiv": 29.0
   },
   {
    "name": "Team 12",
@@ -8279,7 +9573,11 @@
    "uta": 6980,
    "pl": 0.85,
    "plp": 4.7,
-   "ple": 5.5
+   "ple": 5.5,
+   "critc": "Important",
+   "critn": 6,
+   "critmix": "2 pivotal / 4 important",
+   "critpiv": 33.0
   },
   {
    "name": "Team 13",
@@ -8313,7 +9611,11 @@
    "uta": 15356,
    "pl": 1.1,
    "plp": 4.3,
-   "ple": 3.9
+   "ple": 3.9,
+   "critc": "Important",
+   "critn": 11,
+   "critmix": "6 important / 5 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Team 14",
@@ -8347,7 +9649,11 @@
    "uta": 1396,
    "pl": 2.8,
    "plp": 2.8,
-   "ple": 1.0
+   "ple": 1.0,
+   "critc": "Outside the matrix",
+   "critn": 1,
+   "critmix": "1 outside the matrix",
+   "critpiv": 0.0
   },
   {
    "name": "Team 15",
@@ -8381,7 +9687,11 @@
    "uta": 2792,
    "pl": 3.61,
    "plp": 6.5,
-   "ple": 1.8
+   "ple": 1.8,
+   "critc": "Outside the matrix",
+   "critn": 2,
+   "critmix": "2 outside the matrix",
+   "critpiv": 0.0
   },
   {
    "name": "Team 16",
@@ -8415,7 +9725,11 @@
    "uta": 11730,
    "pl": 1.57,
    "plp": 14.8,
-   "ple": 9.4
+   "ple": 9.4,
+   "critc": "Important",
+   "critn": 10,
+   "critmix": "3 pivotal / 6 important / 1 outside the matrix",
+   "critpiv": 30.0
   },
   {
    "name": "Team 17",
@@ -8449,7 +9763,11 @@
    "uta": 2992,
    "pl": 2.31,
    "plp": 3.7,
-   "ple": 1.6
+   "ple": 1.6,
+   "critc": "Important",
+   "critn": 2,
+   "critmix": "2 important",
+   "critpiv": 0.0
   },
   {
    "name": "Team 18",
@@ -8483,7 +9801,11 @@
    "uta": 7542,
    "pl": 2.0,
    "plp": 12.8,
-   "ple": 6.4
+   "ple": 6.4,
+   "critc": "Important",
+   "critn": 7,
+   "critmix": "3 pivotal / 4 important",
+   "critpiv": 43.0
   },
   {
    "name": "Team 19",
@@ -8517,7 +9839,11 @@
    "uta": 6285,
    "pl": 1.65,
    "plp": 3.8,
-   "ple": 2.3
+   "ple": 2.3,
+   "critc": "Foundational",
+   "critn": 5,
+   "critmix": "1 important / 4 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Team 20",
@@ -8551,7 +9877,11 @@
    "uta": 3771,
    "pl": 1.3,
    "plp": 3.9,
-   "ple": 3.0
+   "ple": 3.0,
+   "critc": "Pivotal",
+   "critn": 4,
+   "critmix": "2 pivotal / 2 important",
+   "critpiv": 50.0
   },
   {
    "name": "Team 21",
@@ -8585,7 +9915,11 @@
    "uta": 10056,
    "pl": 1.03,
    "plp": 7.2,
-   "ple": 7.0
+   "ple": 7.0,
+   "critc": "Pivotal",
+   "critn": 8,
+   "critmix": "5 pivotal / 3 important",
+   "critpiv": 62.0
   },
   {
    "name": "Team 22",
@@ -8619,7 +9953,11 @@
    "uta": 8376,
    "pl": 1.32,
    "plp": 7.9,
-   "ple": 6.0
+   "ple": 6.0,
+   "critc": "Important",
+   "critn": 6,
+   "critmix": "2 pivotal / 4 important",
+   "critpiv": 33.0
   },
   {
    "name": "Team 23",
@@ -8653,7 +9991,11 @@
    "uta": 17175,
    "pl": 1.61,
    "plp": 18.0,
-   "ple": 11.2
+   "ple": 11.2,
+   "critc": "Foundational",
+   "critn": 13,
+   "critmix": "13 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Team 24",
@@ -8687,7 +10029,11 @@
    "uta": 8376,
    "pl": 1.1,
    "plp": 3.4,
-   "ple": 3.1
+   "ple": 3.1,
+   "critc": "Foundational",
+   "critn": 6,
+   "critmix": "2 important / 4 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Team 25",
@@ -8721,7 +10067,11 @@
    "uta": 9772,
    "pl": 1.28,
    "plp": 12.2,
-   "ple": 9.5
+   "ple": 9.5,
+   "critc": "Important",
+   "critn": 10,
+   "critmix": "3 pivotal / 7 important",
+   "critpiv": 30.0
   },
   {
    "name": "Team 26",
@@ -8755,7 +10105,11 @@
    "uta": 6980,
    "pl": 1.65,
    "plp": 5.1,
-   "ple": 3.1
+   "ple": 3.1,
+   "critc": "Important",
+   "critn": 6,
+   "critmix": "2 pivotal / 4 important",
+   "critpiv": 33.0
   },
   {
    "name": "Team 27",
@@ -8789,7 +10143,11 @@
    "uta": 7959,
    "pl": 2.88,
    "plp": 20.7,
-   "ple": 7.2
+   "ple": 7.2,
+   "critc": "Pivotal",
+   "critn": 7,
+   "critmix": "5 pivotal / 2 outside the matrix",
+   "critpiv": 71.0
   },
   {
    "name": "Team 28",
@@ -8823,7 +10181,11 @@
    "uta": 5584,
    "pl": 2.57,
    "plp": 11.3,
-   "ple": 4.4
+   "ple": 4.4,
+   "critc": "Pivotal",
+   "critn": 5,
+   "critmix": "3 pivotal / 2 important",
+   "critpiv": 60.0
   },
   {
    "name": "Team 29",
@@ -8857,7 +10219,11 @@
    "uta": 14960,
    "pl": 1.28,
    "plp": 8.2,
-   "ple": 6.4
+   "ple": 6.4,
+   "critc": "Important",
+   "critn": 10,
+   "critmix": "7 important / 3 foundational",
+   "critpiv": 0.0
   }
  ],
  "dep": [
@@ -8893,7 +10259,11 @@
    "uta": 12570,
    "pl": 1.84,
    "plp": 24.1,
-   "ple": 13.1
+   "ple": 13.1,
+   "critc": "Pivotal",
+   "critn": 14,
+   "critmix": "10 pivotal / 4 important",
+   "critpiv": 71.0
   },
   {
    "name": "Architecture and Module Owner (Octeville 2)",
@@ -8927,7 +10297,11 @@
    "uta": 15084,
    "pl": 1.16,
    "plp": 16.9,
-   "ple": 14.6
+   "ple": 14.6,
+   "critc": "Important",
+   "critn": 15,
+   "critmix": "3 pivotal / 12 important",
+   "critpiv": 20.0
   },
   {
    "name": "Automation - HLI-HMI",
@@ -8961,7 +10335,11 @@
    "uta": 7542,
    "pl": 1.3,
    "plp": 7.4,
-   "ple": 5.7
+   "ple": 5.7,
+   "critc": "Important",
+   "critn": 7,
+   "critmix": "1 pivotal / 6 important",
+   "critpiv": 14.0
   },
   {
    "name": "Automation 4.0",
@@ -8995,7 +10373,11 @@
    "uta": 2514,
    "pl": 1.5,
    "plp": 3.0,
-   "ple": 2.0
+   "ple": 2.0,
+   "critc": "Pivotal",
+   "critn": 2,
+   "critmix": "1 pivotal / 1 important",
+   "critpiv": 50.0
   },
   {
    "name": "B&S - CTO Equipment & Line Improvement",
@@ -9029,7 +10411,11 @@
    "uta": 8799,
    "pl": 1.09,
    "plp": 4.8,
-   "ple": 4.4
+   "ple": 4.4,
+   "critc": "Important",
+   "critn": 7,
+   "critmix": "4 important / 2 foundational / 1 outside the matrix",
+   "critpiv": 0.0
   },
   {
    "name": "B&S - CTO Global Technical Documentation",
@@ -9063,7 +10449,11 @@
    "uta": 5028,
    "pl": 1.0,
    "plp": 2.1,
-   "ple": 2.1
+   "ple": 2.1,
+   "critc": "Foundational",
+   "critn": 4,
+   "critmix": "3 foundational / 1 outside the matrix",
+   "critpiv": 0.0
   },
   {
    "name": "B&S - Documentation",
@@ -9097,7 +10487,11 @@
    "uta": 6285,
    "pl": 1.36,
    "plp": 6.4,
-   "ple": 4.7
+   "ple": 4.7,
+   "critc": "Foundational",
+   "critn": 5,
+   "critmix": "5 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "BEA Overwrapping",
@@ -9131,7 +10525,11 @@
    "uta": 3771,
    "pl": 1.3,
    "plp": 3.9,
-   "ple": 3.0
+   "ple": 3.0,
+   "critc": "Pivotal",
+   "critn": 4,
+   "critmix": "2 pivotal / 2 important",
+   "critpiv": 50.0
   },
   {
    "name": "Beijing - CTO Engineering",
@@ -9165,7 +10563,11 @@
    "uta": 5984,
    "pl": 1.66,
    "plp": 5.3,
-   "ple": 3.2
+   "ple": 3.2,
+   "critc": "Foundational",
+   "critn": 4,
+   "critmix": "1 important / 3 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Beijing - CTO Engineering EOL",
@@ -9199,7 +10601,11 @@
    "uta": 8976,
    "pl": 1.78,
    "plp": 5.7,
-   "ple": 3.2
+   "ple": 3.2,
+   "critc": "Important",
+   "critn": 6,
+   "critmix": "6 important",
+   "critpiv": 0.0
   },
   {
    "name": "Blowers Automation",
@@ -9233,7 +10639,11 @@
    "uta": 12570,
    "pl": 1.19,
    "plp": 12.8,
-   "ple": 10.8
+   "ple": 10.8,
+   "critc": "Pivotal",
+   "critn": 11,
+   "critmix": "6 pivotal / 4 important / 1 outside the matrix",
+   "critpiv": 55.0
   },
   {
    "name": "Blowers Electrical",
@@ -9267,7 +10677,11 @@
    "uta": 8799,
    "pl": 2.07,
    "plp": 15.3,
-   "ple": 7.4
+   "ple": 7.4,
+   "critc": "Important",
+   "critn": 8,
+   "critmix": "3 pivotal / 4 important / 1 outside the matrix",
+   "critpiv": 38.0
   },
   {
    "name": "CTO Equipment & LI (Parma)",
@@ -9301,7 +10715,11 @@
    "uta": 15356,
    "pl": 1.1,
    "plp": 4.3,
-   "ple": 3.9
+   "ple": 3.9,
+   "critc": "Important",
+   "critn": 11,
+   "critmix": "6 important / 5 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "CTO Equipment & LI (Verona)",
@@ -9335,7 +10753,11 @@
    "uta": 4188,
    "pl": 1.69,
    "plp": 2.2,
-   "ple": 1.3
+   "ple": 1.3,
+   "critc": "Foundational",
+   "critn": 3,
+   "critmix": "3 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "CTO Equipment & LI (Mantova)",
@@ -9369,7 +10791,11 @@
    "uta": 4188,
    "pl": 1.44,
    "plp": 3.6,
-   "ple": 2.5
+   "ple": 2.5,
+   "critc": "Foundational",
+   "critn": 3,
+   "critmix": "3 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "CTO Equipment & LI EOL",
@@ -9403,7 +10829,11 @@
    "uta": 11168,
    "pl": 1.21,
    "plp": 5.7,
-   "ple": 4.7
+   "ple": 4.7,
+   "critc": "Foundational",
+   "critn": 8,
+   "critmix": "2 important / 6 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Design management Overwrapping",
@@ -9437,7 +10867,11 @@
    "uta": 10056,
    "pl": 1.03,
    "plp": 7.2,
-   "ple": 7.0
+   "ple": 7.0,
+   "critc": "Pivotal",
+   "critn": 8,
+   "critmix": "5 pivotal / 3 important",
+   "critpiv": 62.0
   },
   {
    "name": "EPI-AE VR TUN AUTO",
@@ -9471,7 +10905,11 @@
    "uta": 4188,
    "pl": 1.91,
    "plp": 4.4,
-   "ple": 2.3
+   "ple": 2.3,
+   "critc": "Important",
+   "critn": 4,
+   "critmix": "4 important",
+   "critpiv": 0.0
   },
   {
    "name": "EPI-DES EOL PC PACK",
@@ -9505,7 +10943,11 @@
    "uta": 9772,
    "pl": 1.28,
    "plp": 12.2,
-   "ple": 9.5
+   "ple": 9.5,
+   "critc": "Important",
+   "critn": 10,
+   "critmix": "3 pivotal / 7 important",
+   "critpiv": 30.0
   },
   {
    "name": "Equipment and Services Engineering (Parma 1)",
@@ -9539,7 +10981,11 @@
    "uta": 25128,
    "pl": 1.18,
    "plp": 15.3,
-   "ple": 13.0
+   "ple": 13.0,
+   "critc": "Important",
+   "critn": 22,
+   "critmix": "9 pivotal / 13 important",
+   "critpiv": 41.0
   },
   {
    "name": "Equipment and Services Engineering (Mantova 1)",
@@ -9573,7 +11019,11 @@
    "uta": 5584,
    "pl": 2.08,
    "plp": 8.3,
-   "ple": 4.0
+   "ple": 4.0,
+   "critc": "Pivotal",
+   "critn": 4,
+   "critmix": "2 pivotal / 1 important / 1 outside the matrix",
+   "critpiv": 50.0
   },
   {
    "name": "Equipment and Services Engineering (Parma 2)",
@@ -9607,7 +11057,11 @@
    "uta": 8376,
    "pl": 1.35,
    "plp": 6.9,
-   "ple": 5.1
+   "ple": 5.1,
+   "critc": "Important",
+   "critn": 6,
+   "critmix": "1 pivotal / 5 important",
+   "critpiv": 17.0
   },
   {
    "name": "Equipment and Services Engineering (Parma 3)",
@@ -9641,7 +11095,11 @@
    "uta": 8376,
    "pl": 0.74,
    "plp": 5.3,
-   "ple": 7.2
+   "ple": 7.2,
+   "critc": "Important",
+   "critn": 7,
+   "critmix": "2 pivotal / 4 important / 1 outside the matrix",
+   "critpiv": 29.0
   },
   {
    "name": "Equipment and Services Engineering (Verona)",
@@ -9675,7 +11133,11 @@
    "uta": 2792,
    "pl": 1.12,
    "plp": 1.1,
-   "ple": 1.0
+   "ple": 1.0,
+   "critc": "Pivotal",
+   "critn": 2,
+   "critmix": "2 pivotal",
+   "critpiv": 100.0
   },
   {
    "name": "Equipment and Services Engineering (Mantova 2)",
@@ -9709,7 +11171,11 @@
    "uta": 9772,
    "pl": 2.36,
    "plp": 17.5,
-   "ple": 7.4
+   "ple": 7.4,
+   "critc": "Pivotal",
+   "critn": 8,
+   "critmix": "4 pivotal / 3 important / 1 outside the matrix",
+   "critpiv": 50.0
   },
   {
    "name": "Equipment and Services Engineering (Parma 4)",
@@ -9743,7 +11209,11 @@
    "uta": 20940,
    "pl": 1.12,
    "plp": 13.0,
-   "ple": 11.6
+   "ple": 11.6,
+   "critc": "Pivotal",
+   "critn": 16,
+   "critmix": "11 pivotal / 5 important",
+   "critpiv": 69.0
   },
   {
    "name": "Lab Innovation",
@@ -9777,7 +11247,11 @@
    "uta": 9772,
    "pl": 1.42,
    "plp": 9.8,
-   "ple": 6.9
+   "ple": 6.9,
+   "critc": "Important",
+   "critn": 7,
+   "critmix": "2 pivotal / 4 important / 1 outside the matrix",
+   "critpiv": 29.0
   },
   {
    "name": "PC Filling Design (Parma)",
@@ -9811,7 +11285,11 @@
    "uta": 33504,
    "pl": 0.84,
    "plp": 23.1,
-   "ple": 27.4
+   "ple": 27.4,
+   "critc": "Important",
+   "critn": 29,
+   "critmix": "7 pivotal / 19 important / 3 outside the matrix",
+   "critpiv": 24.0
   },
   {
    "name": "PC Filling Design (Verona)",
@@ -9845,7 +11323,11 @@
    "uta": 11168,
    "pl": 1.2,
    "plp": 6.6,
-   "ple": 5.5
+   "ple": 5.5,
+   "critc": "Important",
+   "critn": 8,
+   "critmix": "2 pivotal / 5 important / 1 outside the matrix",
+   "critpiv": 25.0
   },
   {
    "name": "Prod Care Automation",
@@ -9879,7 +11361,11 @@
    "uta": 2792,
    "pl": 2.85,
    "plp": 5.7,
-   "ple": 2.0
+   "ple": 2.0,
+   "critc": "Foundational",
+   "critn": 2,
+   "critmix": "2 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Product Customisation",
@@ -9913,7 +11399,11 @@
    "uta": 3771,
    "pl": 1.0,
    "plp": 1.0,
-   "ple": 1.0
+   "ple": 1.0,
+   "critc": "Foundational",
+   "critn": 3,
+   "critmix": "3 foundational",
+   "critpiv": 0.0
   },
   {
    "name": "Beijing Engineering",
@@ -9947,7 +11437,11 @@
    "uta": 2992,
    "pl": 2.31,
    "plp": 3.7,
-   "ple": 1.6
+   "ple": 1.6,
+   "critc": "Important",
+   "critn": 2,
+   "critmix": "2 important",
+   "critpiv": 0.0
   }
  ],
  "disc": [

@@ -49,6 +49,50 @@ order fulfilment, taken against development. Colour is discipline.
 bubble size is productive hours. The dashed lines at three years and skill 4
 split the roster into four groups.
 
+## Criticality: the 3x3 workforce matrix
+
+A colour toggle on the first three tabs recolours every bubble by the
+distinctiveness column of the 3x3 workforce matrix (Foundational / Important /
+Pivotal, against a proximity row of Plant / Regional-local / Global). The
+placement comes from the November 2026 workforce matrix built for the HR
+knowledge-management stream, not from this analysis. **250 of the 254** measured
+engineers and **89 of the 93** externals carry a proposed cell; anyone without one
+is drawn hollow rather than given a colour. In the team and department views the
+colour is the column holding most of that unit's placed people, with the full mix
+in the tooltip. Critical capability names are coded here as Capability A to H.
+
+The framework's own rules, carried in the tooltip, are: Foundational, standardize,
+automate or contract out; Important, at most 30% outsourcing with internal
+oversight; Pivotal, no outsourcing, retain ownership, secure succession and
+knowledge retention.
+
+**The framework says protect the Pivotal people. The hours say they are the least
+protected.**
+
+| Column | People | Multitasking | Interruption | Deep work | Switching |
+|---|---:|---:|---:|---:|---:|
+| Pivotal | 76 | **2.78** | **22.3%** | 23.2% | 1.23 |
+| Important | 127 | 1.81 | 16.6% | 18.4% | 1.23 |
+| Foundational | 35 | 1.61 | 11.1% | 4.6% | 2.10 |
+
+Against everyone else, the Pivotal group carries more simultaneous projects
+(p = 0.0001) and has more development work stopped and restarted (p = 0.020). Ten
+of the 76 sit at or above five projects, past the measured turning point on the
+multitasking tab. The worst cell is Pivotal / Plant, the 40 module and LOB owners
+and key experts: 3.10 projects and 24.1% interruption, the highest of any cell.
+They do get more deep work than average, so their time is not being taken away, it
+is being split.
+
+Nine externals sit in Pivotal cells, where the framework rule is no outsourcing;
+seven are with one supplier at one site, all at skill 5, with tenures of 3 to 14
+years. The externals tab reaches eight of those nine by a different route, on
+tenure and skill alone. Two unrelated methods landing on the same people is the
+strongest form that argument takes.
+
+Two limits. Four internals and four externals have no placement. Only 83 of the
+250 carry a named critical capability, and six of the fourteen capabilities were
+not traceable in HR data at all, so capability is a filter here and not a census.
+
 ## What the catalogues are
 
 Every hour booked in 2026 is charged to one of seven catalogues. **The four
