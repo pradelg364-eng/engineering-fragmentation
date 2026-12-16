@@ -321,6 +321,25 @@ Both print buttons on that tab use the browser's print dialog. **Print this
 card** gives one A4 landscape page; all 61 cards fit a single page each. **Print
 every card** gives the lot as a 61-page pack, one unit to a page, teams first.
 
+## The named version, behind sign-in
+
+This site is pseudonymised. The real names exist, but they are not in this file
+and not in this repository: they sit in a Postgres table behind row-level
+security, released only to a browser holding a valid session whose email address
+is on an explicit access list.
+
+On the hosted copy at `engineering-fragmentation.lovable.app` a **Show real
+names** button asks for an email address and sends a one-time sign-in link. The
+link returns to the page, the page asks the database for the name mapping, and
+if the address is on the list the codes are replaced in place: charts, tooltips,
+tables, the 61 unit cards and the CSV exports. If the address is not on the
+list, the request returns nothing and the page says so. The button is hidden on
+this GitHub copy, because sign-in links are only allowed to return to the hosted
+domain.
+
+Pay rates and contractor costs are not in the database at all, under any
+sign-in. They stay off the web entirely.
+
 ## Downloading the reports
 
 The sixth tab, **Reports**, serves every view on the site as a finished PDF, so
