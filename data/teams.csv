@@ -1,0 +1,30 @@
+﻿Name;Site;Group;Discipline;Measured by name;Headcount;Contractors;Contractor share %;Not in hours system %;Mean skill;Switching a day;Multitasking;Prioritisation changes %;Deep work PD+TD %;Order fulfilment %;PDAL and OF share %;Productivity %;Hours booked;Hours available;Portfolio load;Projects live a month;People booking development;Hours;Project codes;Dominant criticality;People placed;Criticality mix;Share pivotal %
+Team 01;Parma;Automation, electrical, HMI;Automation;12;15;3;20.0;20.0;4.38;1.05;1.5;14.3;13.0;37.1;85.9;88.7;14865;16752;1.15;10.7;9.3;14868;127;Pivotal;12;9 pivotal / 3 important;75.0
+Team 02;Octeville;Design and mechanical;ETO mechanical;30;44;12;27.3;31.8;3.71;1.0;2.0;23.3;50.1;5.5;49.9;92.4;25558;27654;1.04;28.7;27.7;32633;272;Important;29;13 pivotal / 16 important;45.0
+Team 03;Mantova;CTO and documentation;Mechanical;6;13;5;38.5;53.8;3.5;1.6;1.25;11.8;0.5;71.1;99.5;78.5;6355;8098;1.06;3.5;3.3;6356;511;Foundational;6;4 foundational / 2 outside the matrix;0.0
+Team 04;Parma;Design and mechanical;ETO mechanical;29;42;13;31.0;31.0;3.97;1.01;2.0;24.4;20.4;12.6;79.6;98.6;33021;33504;0.84;23.1;27.4;37190;333;Important;29;7 pivotal / 19 important / 3 outside the matrix;24.0
+Team 05;Parma;Automation, electrical, HMI;Automation;19;26;4;15.4;26.9;4.0;1.04;1.0;17.9;12.1;60.6;86.7;93.6;20896;22336;1.08;11.1;10.3;22121;427;Important;19;6 pivotal / 13 important;32.0
+Team 06;Parma;Automation, electrical, HMI;Electrical;12;18;5;27.8;33.3;3.95;1.13;2.0;26.1;7.6;50.9;92.4;86.9;12017;13821;2.06;17.3;8.4;13719;312;Important;11;2 pivotal / 8 important / 1 outside the matrix;18.0
+Team 07;Octeville;Automation, electrical, HMI;Automation;8;15;6;40.0;46.7;4.59;1.0;2.0;27.8;10.0;21.0;89.9;91.6;8062;8799;1.32;9.6;7.3;8522;132;Pivotal;8;4 pivotal / 4 important;50.0
+Team 08;Octeville;CTO and documentation;Other;1;1;0;0.0;0.0;3.0;5.29;0.0;0.0;0.0;100.0;100.0;84.4;1061;1257;;;;1061;179;Foundational;1;1 foundational;0.0
+Team 09;Octeville;Automation, electrical, HMI;Automation;5;7;1;14.3;28.6;4.01;1.05;2.0;27.3;37.9;3.9;62.1;100.0;6699;6702;2.08;10.0;4.8;6700;33;Pivotal;5;3 pivotal / 2 important;60.0
+Team 10;Octeville;CTO and documentation;Mechanical;4;6;2;33.3;33.3;3.78;4.79;1.5;50.0;0.1;84.4;99.9;91.3;4589;5028;1.4;2.3;1.7;4590;901;Important;4;3 important / 1 foundational;0.0
+Team 11;Verona;Design and mechanical;ETO mechanical;7;14;7;50.0;50.0;3.82;1.07;1.0;11.8;2.3;42.1;97.7;87.9;8592;9772;1.2;5.5;4.6;8593;63;Important;7;2 pivotal / 5 important;29.0
+Team 12;Parma;Automation, electrical, HMI;HMI;6;11;5;45.5;45.5;4.11;1.02;1.25;11.8;12.2;4.1;87.8;90.0;6279;6980;0.85;4.7;5.5;7242;29;Important;6;2 pivotal / 4 important;33.0
+Team 13;Parma;CTO and documentation;Mechanical;11;14;3;21.4;21.4;3.71;1.24;1.0;17.4;0.3;89.8;99.7;86.0;13213;15356;1.1;4.3;3.9;13214;566;Important;11;6 important / 5 foundational;0.0
+Team 14;Parma;Automation, electrical, HMI;Automation;1;1;0;0.0;0.0;5.0;1.0;3.0;37.5;5.2;0.0;94.8;76.5;1068;1396;2.8;2.8;1.0;1068;8;Outside the matrix;1;1 outside the matrix;0.0
+Team 15;Mantova;Design and mechanical;ETO mechanical;2;2;0;0.0;0.0;4.02;1.17;3.0;29.2;8.9;13.3;91.1;68.9;1925;2792;3.61;6.5;1.8;1925;35;Outside the matrix;2;2 outside the matrix;0.0
+Team 16;Octeville;Automation, electrical, HMI;HMI;11;23;10;43.5;52.2;3.7;1.0;2.0;24.6;13.7;5.2;86.3;73.1;8579;11730;1.57;14.8;9.4;10035;127;Important;10;3 pivotal / 6 important / 1 outside the matrix;30.0
+Team 17;Beijing;CTO and documentation;Electrical;2;4;0;0.0;50.0;3.0;1.36;2.25;18.2;0.0;0.0;100.0;79.6;2383;2992;2.31;3.7;1.6;2550;13;Important;2;2 important;0.0
+Team 18;Octeville;Automation, electrical, HMI;Electrical;7;18;11;61.1;61.1;4.16;1.33;3.0;28.6;27.9;17.1;72.1;89.4;6739;7542;2.0;12.8;6.4;7284;128;Important;7;3 pivotal / 4 important;43.0
+Team 19;Octeville;CTO and documentation;Other;5;5;0;0.0;0.0;3.13;2.37;1.0;11.8;4.3;34.5;95.1;81.1;5098;6285;1.65;3.8;2.3;5099;815;Foundational;5;1 important / 4 foundational;0.0
+Team 20;Octeville;Automation, electrical, HMI;Automation;4;6;2;33.3;33.3;4.59;1.01;1.25;15.4;33.2;27.9;66.8;93.9;3541;3771;1.3;3.9;3.0;3665;45;Pivotal;4;2 pivotal / 2 important;50.0
+Team 21;Octeville;Design and mechanical;ETO mechanical;8;12;4;33.3;33.3;3.53;1.2;2.0;20.6;20.5;36.0;79.5;98.6;9911;10056;1.03;7.2;7.0;9913;138;Pivotal;8;5 pivotal / 3 important;62.0
+Team 22;Mantova;Design and mechanical;ETO mechanical;6;10;4;40.0;40.0;3.57;1.04;1.0;22.6;19.3;6.2;80.7;89.5;7495;8376;1.32;7.9;6.0;7497;48;Important;6;2 pivotal / 4 important;33.0
+Team 23;Octeville;CTO and documentation;Documentation;13;23;8;34.8;43.5;3.22;1.35;2.0;21.0;7.2;19.9;92.8;81.8;14052;17175;1.61;18.0;11.2;14056;1753;Foundational;13;13 foundational;0.0
+Team 24;Parma;CTO and documentation;Mechanical;6;6;0;0.0;0.0;3.26;1.24;1.0;16.7;12.6;75.7;87.4;96.8;8109;8376;1.1;3.4;3.1;8111;156;Foundational;6;2 important / 4 foundational;0.0
+Team 25;Parma;Design and mechanical;ETO mechanical;10;14;4;28.6;28.6;3.36;1.04;1.25;7.5;26.6;14.0;73.4;97.1;9487;9772;1.28;12.2;9.5;13531;70;Important;10;3 pivotal / 7 important;30.0
+Team 26;Verona;Automation, electrical, HMI;Automation;6;7;1;14.3;14.3;4.03;1.04;1.0;14.3;0.8;40.4;98.5;71.7;5007;6980;1.65;5.1;3.1;5880;95;Important;6;2 pivotal / 4 important;33.0
+Team 27;Octeville;Automation, electrical, HMI;Automation;8;9;1;11.1;11.1;4.74;1.0;2.0;31.1;23.0;11.2;76.9;87.2;6942;7959;2.88;20.7;7.2;8258;107;Pivotal;7;5 pivotal / 2 outside the matrix;71.0
+Team 28;Mantova;Automation, electrical, HMI;Automation;5;6;1;16.7;16.7;4.31;1.2;4.0;25.0;51.2;8.9;48.5;94.4;5270;5584;2.57;11.3;4.4;5803;201;Pivotal;5;3 pivotal / 2 important;60.0
+Team 29;Beijing;CTO and documentation;Mechanical;10;10;0;0.0;0.0;2.95;1.12;2.0;14.9;0.0;61.3;100.0;81.5;12185;14960;1.28;8.2;6.4;12186;339;Important;10;7 important / 3 foundational;0.0

@@ -5,3 +5,9 @@
 *.pkl
 *.docx
 *.pptx
+
+# the four generated, pseudonymised exports are deliberate and safe
+!data/people.csv
+!data/teams.csv
+!data/departments.csv
+!data/externals.csv

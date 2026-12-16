@@ -1,0 +1,94 @@
+﻿Code;Vendor;Site;Department;Team;Discipline;Skill;Tenure years;Productive hours;Action;In 2027 plan;Criticality cell;Criticality class;Criticality group;Critical capability
+X001;Vendor A;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;3.0;1.0;1400;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X002;Vendor G;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;4.0;0.5;1400;Short tenure, high skill;1;Important / Plant;Important;Mechanical ETO, level 4;
+X003;Vendor C;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;3.5;3.5;1400;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X004;Vendor F;Mantova;CTO & Industrial Engineering;Team 03;Other;2.0;1.0;1500;Short tenure, lower skill;1;;;;
+X005;Vendor I;Parma;Engineering (Parma 2);Team 25;ETO mechanical;3.0;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X006;Vendor S;Octeville;Automation - HLI-HMI;Team 16;HMI;4.0;12.0;1400;Long tenure, high skill;1;Important / Plant;Important;HMI software, level 4;Capability E
+X019;Vendor M;Parma;CTO Equipment & LI (Parma);Team 13;Mechanical;2.0;1.0;750;Short tenure, lower skill;1;Foundational / Global;Foundational;CTO configuration, level 1-3;
+X007;Vendor E;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;3.0;2.0;1400;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X008;Vendor E;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;3.5;1.0;1400;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X009;Vendor M;Parma;Engineering (Parma 1);Team 04;ETO mechanical;3.0;5.0;750;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X010;Vendor T;Verona;Engineering (Verona);Team 11;ETO mechanical;4.0;5.0;1500;Long tenure, high skill;1;Important / Plant;Important;Mechanical ETO, level 4;
+X011;Vendor H;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;3.0;5.0;1400;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X015;Vendor S;Octeville;Blowers Automation;Team 07;Automation;5.0;7.0;1400;Long tenure, high skill;0;Pivotal / Global;Pivotal;Software platform architects (L5);
+X045;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;5.0;14.0;1400;Long tenure, high skill;1;Pivotal / Plant;Pivotal;Level 5 mechanical and electrical key experts;Capability D
+X016;Vendor C;Mantova;CTO & Industrial Engineering;Team 23;Documentation;3.0;1.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;Documentation and master data, EU;Capability F
+X017;Vendor M;Parma;CTO Equipment & LI (Parma);Team 04;ETO mechanical;4.5;5.0;1500;Long tenure, high skill;1;Pivotal / Plant;Pivotal;Level 5 mechanical and electrical key experts;
+X012;Vendor M;Parma;CTO Equipment & LI (Parma);Team 04;ETO mechanical;3.0;0.5;1500;Short tenure, lower skill;0;Important / Global;Important;Mechanical ETO, level 1-3;
+X018;Vendor Y;Parma;Engineering (Parma 2);Team 25;ETO mechanical;3.0;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X021;Vendor D;Parma;Equipment and Services Engineering (Parma 2);Team 06;Electrical;3.0;0.5;1500;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X013;Vendor J;Parma;Equipment and Services Engineering (Parma 1);Team 05;Automation;3.0;0.0;1500;Short tenure, lower skill;1;Important / Global;Important;Automation software, level 1-3;Capability A
+X022;Vendor J;Parma;Equipment and Services Engineering (Parma 1);Team 05;Automation;3.0;7.0;1500;Long tenure, lower skill;1;Important / Global;Important;Automation software, level 1-3;
+X023;Vendor X;Parma;CTO Equipment & LI EOL;Team 23;Documentation;2.0;1.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;Documentation and master data, EU;
+X024;Vendor B;Parma;Equipment and Services Engineering (Parma 2);Team 06;Electrical;3.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X025;Vendor F;Verona;Engineering (Verona);Team 11;ETO mechanical;3.5;1.0;1500;Short tenure, lower skill;0;Important / Global;Important;Mechanical ETO, level 1-3;Capability H
+X026;Vendor F;Parma;Equipment and Services Engineering (Parma 1);Team 05;Automation;3.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;Automation software, level 1-3;
+X027;Vendor AB;Parma;Engineering (Parma 1);Team 04;ETO mechanical;3.0;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability H
+X029;Vendor M;Parma;Engineering (Parma 1);Team 04;ETO mechanical;3.0;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X032;Vendor F;Parma;Equipment and Services Engineering (Parma 3);Team 12;HMI;2.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;HMI software, level 1-3;Capability E
+X033;Vendor F;Parma;Equipment and Services Engineering (Parma 3);Team 12;HMI;2.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;HMI software, level 1-3;Capability A
+X035;Vendor S;Octeville;Automation - HLI-HMI;Team 16;HMI;5.0;11.5;1400;Long tenure, high skill;1;Pivotal / Global;Pivotal;Software platform architects (L5);Capability E
+X036;Vendor F;Parma;Equipment and Services Engineering (Parma 1);Team 09;Automation;3.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;Automation software, level 1-3;Capability A
+X037;Vendor O;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;3.5;1.0;1400;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X092;Vendor AA;Parma;CTO Equipment & LI (Parma);Team 13;Electrical;2.0;2.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;CTO configuration, level 1-3;
+X038;Vendor L;Parma;Engineering (Parma 1);Team 04;ETO mechanical;3.0;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability H
+X039;Vendor S;Octeville;Blowers Automation;Team 07;Automation;5.0;14.0;1400;Long tenure, high skill;1;Pivotal / Global;Pivotal;Software platform architects (L5);
+X040;Vendor W;Pune;Design;Team unassigned;Mechanical;2.0;3.5;1200;Long tenure, lower skill;1;Important / Global;Important;India hub design (L1-4);
+X041;Vendor AB;Parma;Engineering (Parma 1);Team 04;ETO mechanical;4.0;5.0;1500;Long tenure, high skill;1;Important / Plant;Important;Mechanical ETO, level 4;Capability H
+X042;Vendor I;Parma;Equipment and Services Engineering (Parma 4);Team 01;HMI;4.0;12.0;1500;Long tenure, high skill;1;Important / Plant;Important;HMI software, level 4;Capability E
+X043;Vendor M;Parma;Engineering (Parma 1);Team 04;ETO mechanical;3.5;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability A
+X044;Vendor Z;Reichstett;Mechanical;Team unassigned;ETO mechanical;3.5;1.5;1500;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability A
+X063;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;3.0;3.0;1400;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;Capability D
+X047;Vendor AA;Parma;Equipment and Services Engineering (Parma 1);Team 05;Automation;2.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;Automation software, level 1-3;
+X087;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;4.0;15.0;1400;Long tenure, high skill;1;Important / Plant;Important;Electrical design, level 4;
+X048;Vendor AA;Parma;CTO Equipment & LI (Parma);Team 23;Documentation;4.0;1.0;1500;Short tenure, high skill;1;Foundational / Global;Foundational;Documentation and master data, EU;
+X014;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;3.0;3.5;1400;Long tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X030;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;3.0;4.0;1400;Long tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X050;Vendor U;Mantova;Engineering (Mantova);Team 22;ETO mechanical;3.0;2.0;1500;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability F
+X051;Vendor AA;Parma;Equipment and Services Engineering (Parma 1);Team 27;Automation;4.0;7.0;700;Long tenure, high skill;1;Important / Global;Important;Automation software, level 1-3;
+X053;Vendor P;Octeville;B&S - CTO Equipment & Line Improvement;Team 10;Electrical;2.0;2.0;1400;Short tenure, lower skill;1;Foundational / Global;Foundational;CTO configuration, level 1-3;
+X055;Vendor F;Mantova;Equipment and Services Engineering (Mantova 2);Team 16;HMI;3.0;3.0;1500;Short tenure, lower skill;1;Important / Global;Important;HMI software, level 1-3;Capability F
+X056;Vendor J;Parma;Equipment and Services Engineering (Parma 3);Team 12;HMI;3.0;12.0;1500;Long tenure, lower skill;1;Important / Global;Important;HMI software, level 1-3;Capability E
+X057;Vendor C;Octeville;Architecture and Module Owner (Octeville 1);Team 02;ETO mechanical;4.0;5.0;1400;Long tenure, high skill;1;Important / Plant;Important;Mechanical ETO, level 4;Capability D
+X058;Vendor F;Parma;Equipment and Services Engineering (Parma 3);Team 12;HMI;3.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;HMI software, level 1-3;Capability A
+X052;Vendor U;Mantova;Engineering (Mantova);Team 22;ETO mechanical;3.0;1.0;650;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability F
+X059;Vendor N;Mantova;Engineering (Mantova);Team 22;ETO mechanical;3.5;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability F
+X060;Vendor S;Octeville;Blowers Automation;Team 07;Automation;5.0;7.0;1400;Long tenure, high skill;1;Pivotal / Global;Pivotal;Software platform architects (L5);
+X061;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;3.0;1.0;1400;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X062;Vendor F;Parma;Equipment and Services Engineering (Parma 3);Team 12;HMI;4.0;3.0;750;Short tenure, high skill;1;Important / Plant;Important;HMI software, level 4;Capability A
+X085;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;3.0;1.0;1400;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X064;Vendor T;Verona;Engineering (Verona);Team 11;ETO mechanical;3.0;2.0;1500;Short tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability H
+X065;Vendor F;Mantova;Equipment and Services Engineering (Mantova 2);Team 01;HMI;3.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;HMI software, level 1-3;Capability F
+X066;Vendor L;Parma;Engineering (Parma 1);Team 04;ETO mechanical;3.0;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability H
+X068;Vendor AB;Parma;CTO Equipment & LI (Parma);Team 13;Mechanical;3.0;2.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;CTO configuration, level 1-3;
+X069;Vendor K;Mantova;CTO & Industrial Engineering;Team 23;Documentation;3.0;1.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;Documentation and master data, EU;Capability F
+X070;Vendor V;Reichstett;Mechanical;Team 23;Documentation;3.0;2.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;Documentation and master data, EU;
+X071;Vendor K;Mantova;CTO & Industrial Engineering;Team 03;Other;3.0;2.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;CTO configuration, level 1-3;Capability F
+X072;Vendor B;Parma;Equipment and Services Engineering (Parma 2);Team 06;Electrical;3.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X073;Vendor L;Parma;Engineering (Parma 1);Team 04;ETO mechanical;3.0;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability H
+X074;Vendor Y;Parma;Engineering (Parma 2);Team 25;ETO mechanical;3.0;5.0;900;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;
+X075;Vendor I;Parma;Equipment and Services Engineering (Parma 4);Team 16;HMI;4.0;7.0;1500;Long tenure, high skill;1;Important / Plant;Important;HMI software, level 4;Capability E
+X076;Vendor U;Mantova;Engineering (Mantova);Team 22;ETO mechanical;5.0;5.0;1500;Long tenure, high skill;1;Pivotal / Plant;Pivotal;Level 5 mechanical and electrical key experts;Capability F
+X077;Vendor Y;Parma;Engineering (Parma 1);Team 04;ETO mechanical;2.5;5.0;1500;Long tenure, lower skill;1;Important / Global;Important;Mechanical ETO, level 1-3;Capability A
+X078;Vendor S;Octeville;Automation - HLI-HMI;Team 16;HMI;4.0;17.0;1400;Long tenure, high skill;1;Important / Plant;Important;HMI software, level 4;Capability E
+X079;Vendor Z;Reichstett;Automation;Team 06;Electrical;2.0;2.0;1500;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;Capability A
+X080;Vendor Q;Parma;Engineering (Parma 1);Team 04;ETO mechanical;4.0;5.0;1500;Long tenure, high skill;1;Important / Plant;Important;Mechanical ETO, level 4;Capability A
+X081;Vendor H;Octeville;Architecture and Module Owner (Octeville 1);Team 21;ETO mechanical;3.0;0.5;1400;Short tenure, lower skill;0;;;;
+X082;Vendor R;Parma;Equipment and Services Engineering (Parma 4);Team 01;HMI;4.0;7.0;1500;Long tenure, high skill;1;Important / Plant;Important;HMI software, level 4;Capability E
+X084;Vendor S;Octeville;Blowers Automation;Team 07;Automation;5.0;3.0;1400;Short tenure, high skill;1;Pivotal / Global;Pivotal;Software platform architects (L5);Capability D
+X031;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;2.0;0.5;1400;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X086;Vendor F;Verona;Engineering (Verona);Team 11;ETO mechanical;3.5;1.0;1500;Short tenure, lower skill;1;;;;
+X049;Vendor S;Octeville;Blowers Electrical;Team 18;Electrical;2.0;1.0;1400;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;
+X088;Vendor S;Octeville;Blowers Automation;Team 07;Automation;5.0;7.0;1400;Long tenure, high skill;1;Pivotal / Global;Pivotal;Software platform architects (L5);
+X089;Vendor K;Mantova;CTO & Industrial Engineering;Team 03;Other;2.0;2.0;1500;Short tenure, lower skill;1;Foundational / Global;Foundational;CTO configuration, level 1-3;Capability F
+X090;Vendor AA;Mantova;Equipment and Services Engineering (Mantova 2);Team 06;Electrical;2.0;1.0;1500;Short tenure, lower skill;1;Important / Global;Important;Electrical design, level 1-3;Capability F
+X091;Vendor S;Octeville;Automation - HLI-HMI;Team 16;HMI;3.0;2.0;1400;Short tenure, lower skill;1;Important / Global;Important;HMI software, level 1-3;Capability E
+X093;Vendor L;Mantova;CTO & Industrial Engineering;Team 03;Other;2.0;2.0;900;Short tenure, lower skill;1;Foundational / Global;Foundational;CTO configuration, level 1-3;Capability F
+X020;Vendor X;Parma;CTO Equipment & LI EOL;Team 23;Documentation;3.0;1.0;1500;Short tenure, lower skill;0;;;;
+X054;Vendor W;Pune;Design;Team unassigned;Other;2.0;2.0;1200;Short tenure, lower skill;1;Foundational / Global;Foundational;India hub documentation and master data;
+X067;Vendor W;Pune;Mdm Doc Cal (pool);Team unassigned;Documentation;1.0;1.0;1100;Short tenure, lower skill;1;Foundational / Global;Foundational;India hub documentation and master data;
+X046;Vendor W;Pune;Auto Pool (pool);Team unassigned;Automation;1.0;1.0;1200;Short tenure, lower skill;1;Important / Global;Important;India hub design (L1-4);
+X028;Vendor W;Pune;Elec Pool (pool);Team unassigned;Electrical;1.0;1.0;200;Short tenure, lower skill;1;Important / Global;Important;India hub design (L1-4);
+X034;Vendor P;Octeville;B&S - CTO Equipment & Line Improvement;Team 10;Electrical;2.0;1.0;1400;Short tenure, lower skill;0;Foundational / Global;Foundational;CTO configuration, level 1-3;
+X083;Vendor S;Octeville;Architecture and Module Owner (Octeville 2);Team 02;ETO mechanical;3.5;0.5;1400;Short tenure, lower skill;0;Important / Global;Important;Mechanical ETO, level 1-3;
