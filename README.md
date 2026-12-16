@@ -321,6 +321,21 @@ Both print buttons on that tab use the browser's print dialog. **Print this
 card** gives one A4 landscape page; all 61 cards fit a single page each. **Print
 every card** gives the lot as a 61-page pack, one unit to a page, teams first.
 
+## Downloading the reports
+
+The sixth tab, **Reports**, serves every view on the site as a finished PDF, so
+nothing depends on a working print dialog.
+
+- **61 team and department cards**, one A4 landscape page each, under `reports/cards/`
+- **All_61_cards.pdf**, the same 61 as one pack, teams first
+- **7 chart views** as they print from their own tab, with the details block and method notes
+- **4 CSVs** under `data/`: people, teams, departments and contractors
+
+Every file is pseudonymised exactly as the page is: people as codes, teams and
+departments numbered, vendors lettered, and no pay rates or costs anywhere.
+Department, site and discipline wording is kept, because that is what makes the
+figures readable.
+
 ## Reading the rings and exporting
 
 A dark ring round a bubble marks a team or department that is more than a quarter
