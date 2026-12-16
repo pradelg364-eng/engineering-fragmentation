@@ -11,7 +11,11 @@
    "ten": 1.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X002",
@@ -24,7 +28,11 @@
    "ten": 0.5,
    "h": 1400,
    "q": "Short tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "cap": null
   },
   {
    "name": "X003",
@@ -37,7 +45,11 @@
    "ten": 3.5,
    "h": 1400,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X004",
@@ -50,7 +62,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": null,
+   "critc": null,
+   "critg": null,
+   "cap": null
   },
   {
    "name": "X005",
@@ -63,7 +79,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X006",
@@ -76,7 +96,11 @@
    "ten": 12.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "cap": "Capability E"
   },
   {
    "name": "X019",
@@ -89,7 +113,11 @@
    "ten": 1.0,
    "h": 750,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": null
   },
   {
    "name": "X007",
@@ -102,7 +130,11 @@
    "ten": 2.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X008",
@@ -115,7 +147,11 @@
    "ten": 1.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X009",
@@ -128,7 +164,11 @@
    "ten": 5.0,
    "h": 750,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X010",
@@ -141,7 +181,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "cap": null
   },
   {
    "name": "X011",
@@ -154,7 +198,11 @@
    "ten": 5.0,
    "h": 1400,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X015",
@@ -167,7 +215,11 @@
    "ten": 7.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 0
+   "y27": 0,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "cap": null
   },
   {
    "name": "X045",
@@ -180,7 +232,11 @@
    "ten": 14.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "cap": "Capability D"
   },
   {
    "name": "X016",
@@ -193,7 +249,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "cap": "Capability F"
   },
   {
    "name": "X017",
@@ -206,7 +266,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "cap": null
   },
   {
    "name": "X012",
@@ -219,7 +283,11 @@
    "ten": 0.5,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 0
+   "y27": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X018",
@@ -232,7 +300,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X021",
@@ -245,7 +317,11 @@
    "ten": 0.5,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X013",
@@ -258,7 +334,11 @@
    "ten": 0.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X022",
@@ -271,7 +351,11 @@
    "ten": 7.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "cap": null
   },
   {
    "name": "X023",
@@ -284,7 +368,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "cap": null
   },
   {
    "name": "X024",
@@ -297,7 +385,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X025",
@@ -310,7 +402,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 0
+   "y27": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability H"
   },
   {
    "name": "X026",
@@ -323,7 +419,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "cap": null
   },
   {
    "name": "X027",
@@ -336,7 +436,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability H"
   },
   {
    "name": "X029",
@@ -349,7 +453,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X032",
@@ -362,7 +470,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "cap": "Capability E"
   },
   {
    "name": "X033",
@@ -375,7 +487,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X035",
@@ -388,7 +504,11 @@
    "ten": 11.5,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "cap": "Capability E"
   },
   {
    "name": "X036",
@@ -401,7 +521,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X037",
@@ -414,7 +538,11 @@
    "ten": 1.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X092",
@@ -427,7 +555,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": null
   },
   {
    "name": "X038",
@@ -440,7 +572,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability H"
   },
   {
    "name": "X039",
@@ -453,7 +589,11 @@
    "ten": 14.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "cap": null
   },
   {
    "name": "X040",
@@ -466,7 +606,11 @@
    "ten": 3.5,
    "h": 1200,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "India hub design (L1-4)",
+   "cap": null
   },
   {
    "name": "X041",
@@ -479,7 +623,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "cap": "Capability H"
   },
   {
    "name": "X042",
@@ -492,7 +640,11 @@
    "ten": 12.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "cap": "Capability E"
   },
   {
    "name": "X043",
@@ -505,7 +657,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X044",
@@ -518,7 +674,11 @@
    "ten": 1.5,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X063",
@@ -531,7 +691,11 @@
    "ten": 3.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": "Capability D"
   },
   {
    "name": "X047",
@@ -544,7 +708,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "cap": null
   },
   {
    "name": "X087",
@@ -557,7 +725,11 @@
    "ten": 15.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Electrical design, level 4",
+   "cap": null
   },
   {
    "name": "X048",
@@ -570,7 +742,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "cap": null
   },
   {
    "name": "X014",
@@ -583,7 +759,11 @@
    "ten": 3.5,
    "h": 1400,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X030",
@@ -596,7 +776,11 @@
    "ten": 4.0,
    "h": 1400,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X050",
@@ -609,7 +793,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X051",
@@ -622,7 +810,11 @@
    "ten": 7.0,
    "h": 700,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Automation software, level 1-3",
+   "cap": null
   },
   {
    "name": "X053",
@@ -635,7 +827,11 @@
    "ten": 2.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": null
   },
   {
    "name": "X055",
@@ -648,7 +844,11 @@
    "ten": 3.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X056",
@@ -661,7 +861,11 @@
    "ten": 12.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "cap": "Capability E"
   },
   {
    "name": "X057",
@@ -674,7 +878,11 @@
    "ten": 5.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "cap": "Capability D"
   },
   {
    "name": "X058",
@@ -687,7 +895,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X052",
@@ -700,7 +912,11 @@
    "ten": 1.0,
    "h": 650,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X059",
@@ -713,7 +929,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X060",
@@ -726,7 +946,11 @@
    "ten": 7.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "cap": null
   },
   {
    "name": "X061",
@@ -739,7 +963,11 @@
    "ten": 1.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X062",
@@ -752,7 +980,11 @@
    "ten": 3.0,
    "h": 750,
    "q": "Short tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "cap": "Capability A"
   },
   {
    "name": "X085",
@@ -765,7 +997,11 @@
    "ten": 1.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X064",
@@ -778,7 +1014,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability H"
   },
   {
    "name": "X065",
@@ -791,7 +1031,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X066",
@@ -804,7 +1048,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability H"
   },
   {
    "name": "X068",
@@ -817,7 +1065,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": null
   },
   {
    "name": "X069",
@@ -830,7 +1082,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "cap": "Capability F"
   },
   {
    "name": "X070",
@@ -843,7 +1099,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "Documentation and master data, EU",
+   "cap": null
   },
   {
    "name": "X071",
@@ -856,7 +1116,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X072",
@@ -869,7 +1133,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X073",
@@ -882,7 +1150,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability H"
   },
   {
    "name": "X074",
@@ -895,7 +1167,11 @@
    "ten": 5.0,
    "h": 900,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   },
   {
    "name": "X075",
@@ -908,7 +1184,11 @@
    "ten": 7.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "cap": "Capability E"
   },
   {
    "name": "X076",
@@ -921,7 +1201,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Plant",
+   "critc": "Pivotal",
+   "critg": "Level 5 mechanical and electrical key experts",
+   "cap": "Capability F"
   },
   {
    "name": "X077",
@@ -934,7 +1218,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X078",
@@ -947,7 +1235,11 @@
    "ten": 17.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "cap": "Capability E"
   },
   {
    "name": "X079",
@@ -960,7 +1252,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": "Capability A"
   },
   {
    "name": "X080",
@@ -973,7 +1269,11 @@
    "ten": 5.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 4",
+   "cap": "Capability A"
   },
   {
    "name": "X081",
@@ -986,7 +1286,11 @@
    "ten": 0.5,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 0
+   "y27": 0,
+   "crit": null,
+   "critc": null,
+   "critg": null,
+   "cap": null
   },
   {
    "name": "X082",
@@ -999,7 +1303,11 @@
    "ten": 7.0,
    "h": 1500,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Plant",
+   "critc": "Important",
+   "critg": "HMI software, level 4",
+   "cap": "Capability E"
   },
   {
    "name": "X084",
@@ -1012,7 +1320,11 @@
    "ten": 3.0,
    "h": 1400,
    "q": "Short tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "cap": "Capability D"
   },
   {
    "name": "X031",
@@ -1025,7 +1337,11 @@
    "ten": 0.5,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X086",
@@ -1038,7 +1354,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": null,
+   "critc": null,
+   "critg": null,
+   "cap": null
   },
   {
    "name": "X049",
@@ -1051,7 +1371,11 @@
    "ten": 1.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": null
   },
   {
    "name": "X088",
@@ -1064,7 +1388,11 @@
    "ten": 7.0,
    "h": 1400,
    "q": "Long tenure, high skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Pivotal / Global",
+   "critc": "Pivotal",
+   "critg": "Software platform architects (L5)",
+   "cap": null
   },
   {
    "name": "X089",
@@ -1077,7 +1405,11 @@
    "ten": 2.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X090",
@@ -1090,7 +1422,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Electrical design, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X091",
@@ -1103,7 +1439,11 @@
    "ten": 2.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "HMI software, level 1-3",
+   "cap": "Capability E"
   },
   {
    "name": "X093",
@@ -1116,7 +1456,11 @@
    "ten": 2.0,
    "h": 900,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": "Capability F"
   },
   {
    "name": "X020",
@@ -1129,7 +1473,11 @@
    "ten": 1.0,
    "h": 1500,
    "q": "Short tenure, lower skill",
-   "y27": 0
+   "y27": 0,
+   "crit": null,
+   "critc": null,
+   "critg": null,
+   "cap": null
   },
   {
    "name": "X054",
@@ -1142,7 +1490,11 @@
    "ten": 2.0,
    "h": 1200,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "India hub documentation and master data",
+   "cap": null
   },
   {
    "name": "X067",
@@ -1155,7 +1507,11 @@
    "ten": 1.0,
    "h": 1100,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "India hub documentation and master data",
+   "cap": null
   },
   {
    "name": "X046",
@@ -1168,7 +1524,11 @@
    "ten": 1.0,
    "h": 1200,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "India hub design (L1-4)",
+   "cap": null
   },
   {
    "name": "X028",
@@ -1181,7 +1541,11 @@
    "ten": 1.0,
    "h": 200,
    "q": "Short tenure, lower skill",
-   "y27": 1
+   "y27": 1,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "India hub design (L1-4)",
+   "cap": null
   },
   {
    "name": "X034",
@@ -1194,7 +1558,11 @@
    "ten": 1.0,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 0
+   "y27": 0,
+   "crit": "Foundational / Global",
+   "critc": "Foundational",
+   "critg": "CTO configuration, level 1-3",
+   "cap": null
   },
   {
    "name": "X083",
@@ -1207,7 +1575,11 @@
    "ten": 0.5,
    "h": 1400,
    "q": "Short tenure, lower skill",
-   "y27": 0
+   "y27": 0,
+   "crit": "Important / Global",
+   "critc": "Important",
+   "critg": "Mechanical ETO, level 1-3",
+   "cap": null
   }
  ],
  "tot": {

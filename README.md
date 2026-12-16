@@ -279,6 +279,48 @@ per-person rows accordingly.
 Site names are real. The company is not named anywhere, but the set of sites
 would let an industry reader work out which organisation this is.
 
+## The team and department view
+
+The fifth tab turns the page round: instead of one measure across every unit, it
+shows one unit across every measure. Pick a team or a department from the
+selector, or click any bubble on the other tabs to open the card for the unit it
+belongs to.
+
+A card carries four blocks, eleven measures in all. **Fragmentation**: switching,
+changes in prioritisation, multitasking. **Dedication**: deep work on PD and TD,
+and the share of the four catalogues that goes on PDAL and order fulfilment.
+**Load and capacity**: productivity and portfolio load. **Staffing and risk**:
+contractor share of headcount, share of people outside the hours system, mean
+skill level, and the share of measured people sitting in pivotal cells of the 3x3
+matrix.
+
+Each measure gets a strip rather than a bare number, because a number alone
+answers "what is it" and not "is that bad". The strip places every one of the 29
+teams, or 32 departments, as a tick on a line, marks the median with a solid
+upright and each threshold with a dashed red one, and puts this unit on it as a
+filled dot. The dot is green or red by the side of the last threshold it falls
+on, and blue where the measure has no threshold to fall either side of. Beside
+it sits the median and the unit's rank.
+
+Under the strips, a **what to raise** block fires off the thresholds already used
+on the charts: a contractor sitting in a pivotal cell, which the workforce
+framework does not allow at all; a contractor share above the framework's 30%
+ceiling; portfolio load at or above 1.5 projects per development engineer;
+anyone carrying 5 or more development projects at once; and any pivotal person
+below the 18% deep-work line, named. A **read with care** block carries the
+caveats that would otherwise be invisible: units where more than half the people
+are outside the hours system, units with fewer than four people measured by name,
+units with no portfolio load at all, and the gap between the headcount file's
+121 contractor positions and the roster's 93 people on site.
+
+Then the people, by name, with their own switching, multitasking, prioritisation
+changes, deep work and productivity, and the contractors attached to the unit
+with tenure, skill, 3x3 cell and group.
+
+Both print buttons on that tab use the browser's print dialog. **Print this
+card** gives one A4 landscape page; all 61 cards fit a single page each. **Print
+every card** gives the lot as a 61-page pack, one unit to a page, teams first.
+
 ## Reading the rings and exporting
 
 A dark ring round a bubble marks a team or department that is more than a quarter
